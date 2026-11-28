@@ -229,3 +229,34 @@ def atty_card(a):
     if page:
         return f'<a class="card pa-card atty" href="{page}">{inner}<span class="more">View profile &rarr;</span></a>'
     return f'<div class="card atty">{inner}</div>'
+
+
+# Third-party profiles. Used ONLY in hidden structured data (schema.org sameAs), never shown on the page.
+SAME_AS = {
+    'ishmael': ['https://walterjpink.com/ishmael-g-a-pink/',
+                'https://www.linkedin.com/in/ishmael-pink-846963137/',
+                'https://lawyers.justia.com/lawyer/ishmael-gabriel-ali-pink-1578900',
+                'https://mytexasdefenselawyer.com/attorney-profiles/ishmael-gabriel-ali-pink-24110870',
+                'https://www.instagram.com/ishmael_ali_pink/'],
+    'augustin': ['https://walterjpink.com/augustin-t-pink/',
+                 'https://www.avvo.com/attorneys/77056-tx-augustin-pink-207748.html',
+                 'https://lawyers.justia.com/lawyer/augustin-tyrone-pink-209004',
+                 'https://www.experience.com/reviews/augustin-12051025',
+                 'https://www.martindale.com/attorney/mr-augustin-tyrone-pink-2131463/',
+                 'https://www.lawyers.com/houston/texas/augustin-tyrone-pink-2131463-a/',
+                 'https://www.lawyer.com/augustin-pink-tyrone.html'],
+    'clement': ['https://walterjpink.com/clement-b-pink/',
+                'https://whoswhopr.com/2020/07/top-attorney-clement-b-pink/',
+                'https://lawyers.justia.com/lawyer/clement-b-pink-208269',
+                'https://www.experience.com/reviews/clement-12336536',
+                'https://referlex.com/attorney/a248f523-6edc-42d8-a05b-0d3a1014bbcb',
+                'https://www.martindale.com/attorney/mr-clement-bernard-pink-1667671/',
+                'https://www.avvo.com/attorneys/77056-tx-clement-pink-52739.html',
+                'https://www.lawyers.com/houston/texas/clement-bernard-pink-1667671-a/',
+                'https://lawyers.findlaw.com/texas/houston/4684596_1/'],
+    # firm-level listings for Walter J. Pink & Associates, PC
+    'wjp': ['https://walterjpink.com/',
+            'https://www.attorneyatlaw.com/firms/walter-j-pink-associates-pc',
+            'https://walter-j-pink-associates-pc.wheree.com/',
+            'https://reviews.birdeye.com/walter-j-pink-associates-177751434893398'],
+}

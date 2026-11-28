@@ -133,9 +133,9 @@ def reviews_html():
 
 
 PAGES = [
-    P('index', 'Home', 'PinkDefense: Houston and Fort Bend County criminal defense, DWI, white-collar and federal defense attorneys. Affiliate of Walter J. Pink & Pink Law Enterprises. Free consultation: (832) 979-0882.',
+    P('index', 'Home', 'Texas Tough criminal defense attorneys in Houston, Harris and Fort Bend County. Three generations of Pink trial lawyers. Free consultation: (832) 979-0882.',
       body=HOME_BODY, faq=HOME_FAQ, kind='home'),
-    P('practice-areas', 'Criminal Defense Practice Areas', 'Houston and Fort Bend County criminal defense practice areas: DWI, drugs, assault, family violence, sex crimes, theft, white-collar, weapons, federal crimes and expunctions.',
+    P('practice-areas', 'Criminal Defense Practice Areas', 'Houston and Fort Bend criminal defense practice areas: DWI, drugs, assault, family violence, healthcare fraud, theft, white-collar and federal crimes.',
       body=PRACTICE_BODY, kind='info', h1='Houston & Fort Bend Criminal Defense'),
     P('about', 'About PinkDefense', 'PinkDefense is a Houston law practice and affiliate of Walter J. Pink & Associates, PC and Pink Law Enterprises, continuing a 50-year Pink family legacy in Texas courts.',
       body=ABOUT_BODY, kind='info', schema_type='AboutPage'),

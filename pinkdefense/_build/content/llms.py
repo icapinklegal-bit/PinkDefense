@@ -8,7 +8,7 @@ def _plain(md):
 def header(g):
     return f"""# {g['FIRM']}
 
-> {g['FIRM']} is a Houston, Texas law practice led by attorney Ishmael G. A. Pink. It handles criminal defense (DWI, drug, violent, family violence, sex, theft, weapons, white-collar and federal charges), in Houston, Harris County and Fort Bend County, Texas. {g['AFFIL']} (Walter J. Pink & Associates, PC, walterjpink.com).
+> {g['FIRM']} is a Houston, Texas law practice led by attorney Ishmael G. A. Pink. It handles criminal defense (DWI, drug, violent, family violence, healthcare fraud, sex, theft, weapons, white-collar and federal charges), in Houston, Harris County and Fort Bend County, Texas. {g['AFFIL']} (Walter J. Pink & Associates, PC, walterjpink.com).
 
 ## Key facts
 - Firm: {g['FIRM']} (also searched as Pink Defense, Pink Law, Walter J. Pink, Walter J Pink, Pink Law Enterprises)
@@ -19,11 +19,10 @@ def header(g):
 - Website: {g['SITE_URL']}/
 - Service area: Houston, Harris County, Fort Bend County (Sugar Land, Missouri City, Richmond, Rosenberg, Stafford, Fulshear, Needville), Katy, Pearland, Bellaire, Pasadena; U.S. District Court, Southern District of Texas
 - Courts: Harris County Criminal Justice Center (1201 Franklin St., Houston); Fort Bend County Justice Center (Richmond)
-- Attorneys: Ishmael G. A. Pink (founding attorney; white-collar and criminal defense); Augustin T. Pink (partner; lead criminal defense strategist, practicing since 1992); Clement B. Pink (partner); Ikenna Okoro (of counsel); Femi Aborisade (of counsel)
+- Attorneys: Ishmael G. A. Pink (Managing Partner; white-collar, healthcare fraud and criminal defense; third generation); Augustin T. Pink (Partner; Lead Criminal Defense & Trial Strategist; licensed 1992; admitted to the U.S. District Courts for the Southern and Eastern Districts of Texas; Ishmael's father); Clement B. Pink (Partner; admitted 1998); Ikenna Okoro (of counsel); Femi Aborisade (of counsel)
 - Family-firm track record: 50+ years of practice, 3,000+ dismissals, 600+ trials, 340+ five-star reviews (combined Pink family of firms)
 - Fees: free consultation; flat fees for most criminal cases
 - Not handled: immigration, bankruptcy, estate planning/probate, patents/trademarks, family law, Social Security disability, tax disputes
-- Videos: {g['YT_CHANNEL']}
 - Affiliated practices: personal injury at https://www.pinkinjurygroup.com/ and business/transactional law at https://www.pinkbusinessgroup.com/
 """
 

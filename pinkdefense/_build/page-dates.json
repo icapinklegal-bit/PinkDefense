@@ -1,0 +1,1352 @@
+{
+ "about": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "2537de1b246dbf4b629ebe6d036c4ffc"
+ },
+ "alcohol-offenses": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "e357620e6cc3c69e6351fbd747abe2fe"
+ },
+ "alcohol-offenses/furnishing-alcohol-to-minors": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "d737bf2ec78a2bf6f6f252032801d10d"
+ },
+ "alcohol-offenses/minor-in-consumption": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "1db1a62b6ae64551d49671edcd860324"
+ },
+ "alcohol-offenses/minor-in-possession": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "ca966e1511b42be6fe04f1c7eaac8751"
+ },
+ "alcohol-offenses/minor-in-possession/underage-drinking": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "c13a0c3731bf6c187ceaf9fc03348110"
+ },
+ "alcohol-offenses/misrepresentation-of-age": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "2eaa8d05eb2f6e7e8b87f55952841be1"
+ },
+ "alcohol-offenses/possession-of-a-fictitious-license": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "5be947e14ed42c75d8b8387d92cdd2fa"
+ },
+ "alcohol-offenses/possession-of-fake-id": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "ed4acc483723b7421efb7b2908174068"
+ },
+ "alcohol-offenses/public-intoxication": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "de1cdf4323ea1fb886da2b11e4be9f49"
+ },
+ "arrests": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "836a2715746f483dc9e455bb511cab55"
+ },
+ "arrests/evading-arrest-or-detention": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "09f85d14d5afe8d4d73596e215807fc7"
+ },
+ "arrests/failure-to-identify": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "eb9e820eeef31ae41cf6f38a6b864374"
+ },
+ "arrests/fleeing-or-eluding": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "263cb489fe06237c83e85e0a38c22be6"
+ },
+ "arrests/interference-with-public-duties": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "9a3fad5f99eb41c294c8dad1e518a6f5"
+ },
+ "arrests/resisting-arrest": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "6c255c6e68704ad7ae38d5b0e1c7fd09"
+ },
+ "arrests/search-and-seizures": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "f7e95ae19f41fd6df7a4bd1db9d1f607"
+ },
+ "arrests/spring-break-arrests": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "2eeb80600962bf6d9158e0ef07007288"
+ },
+ "attorneys": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "604d88d9de312e0e6230e31f7e8292ae"
+ },
+ "attorneys/augustin-t-pink": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "4a2d5286bc99dc034237b0ce8ce8deb7"
+ },
+ "attorneys/femi-aborisade": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "03b39cfcf43334294bbab06fff054b05"
+ },
+ "attorneys/ikenna-okoro": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "7e599abc726b79e74d369e466a299c1c"
+ },
+ "attorneys/ishmael-pink": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "288a73435a90f7a7739c4494a4e1a223"
+ },
+ "case-results": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "45e806b5233208dc09d2ea4a1fcad3e8"
+ },
+ "contact": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "99893c699899002e8339204a6beca45b"
+ },
+ "disclaimer": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "495571b3957134fd1c96d5f78c49264a"
+ },
+ "domestic-family-violence": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "7aac2542541596619d74251d6dac0b29"
+ },
+ "domestic-family-violence/abandoning-or-endangering-a-child": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "f0af2b6edecc4375f00139a1c486f353"
+ },
+ "domestic-family-violence/assault-by-strangulation": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "96754966cca600c0cd8ce6e589ff3fb7"
+ },
+ "domestic-family-violence/child-abuse-and-injury-to-a-child": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "22dc7f107523c514eaa7851b81bbca0e"
+ },
+ "domestic-family-violence/continuous-family-violence": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "f4573fc554ebf180eb661cb50bbed3dd"
+ },
+ "domestic-family-violence/defending-women-charged-with-domestic-violence": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "dd67bf0212126dd65adc5a3b9908da44"
+ },
+ "domestic-family-violence/dismissing-a-family-violence-charge": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "53e3154d38d72bde2c48860dbde9c7d3"
+ },
+ "domestic-family-violence/domestic-assault": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "c558203e38df59cdc8dd713952130839"
+ },
+ "domestic-family-violence/domestic-violence-faqs": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "f0931d75ba629d60f53d46ad0caa5201"
+ },
+ "domestic-family-violence/elder-neglect": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "6857bdb1877cce269831b780ef1b28fd"
+ },
+ "domestic-family-violence/expunging-domestic-violence": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "2ebe741ba9caaefd47cc666288c82606"
+ },
+ "domestic-family-violence/injury-to-elderly-or-disabled-individual": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "8f39ae5a0b1f93183416fe3c36fc8801"
+ },
+ "domestic-family-violence/interference-with-emergency-call": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "deb32469be1b307ab6a03426cc373261"
+ },
+ "domestic-family-violence/protective-order-hearings": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "fc30f780cbd06a94be00802f16f0389f"
+ },
+ "domestic-family-violence/violation-of-protective-order": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "5fc3d0cead7694de1bc42767807d37eb"
+ },
+ "drug-charges": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "fd0e713fd9ba90e5a482cf7703b7ae1f"
+ },
+ "drug-charges/diversion-of-controlled-substance": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "dfc73024a3703876642f0ade399091ed"
+ },
+ "drug-charges/drug-trafficking": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "05eb6514d57675bb93350355b975a25a"
+ },
+ "drug-charges/opioid-possession": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "2741cb57cdef0dee05794284410f1e4f"
+ },
+ "drug-charges/possession-in-a-drug-free-zone": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "9ae2b0226c518747474af3667b4fed34"
+ },
+ "drug-charges/possession-of-a-controlled-substance": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "42856efb0ae335df011ebbf538788f25"
+ },
+ "drug-charges/possession-of-a-dangerous-drug": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "a5589930103480cd803e7f0eeb1bdd37"
+ },
+ "drug-charges/possession-of-adderall": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "643aefaf67b943823d7dafaf27f8cf67"
+ },
+ "drug-charges/possession-of-cocaine": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "ccecdceee323fd5d021b4130e8a037dd"
+ },
+ "drug-charges/possession-of-drug-paraphernalia": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "78d488896e03a77948fd782193c84863"
+ },
+ "drug-charges/possession-of-ecstasy": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "d4a0a3f510919ac9afb1a388341232d4"
+ },
+ "drug-charges/possession-of-fentanyl": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "a75405b61b32ce57666745950b17573c"
+ },
+ "drug-charges/possession-of-heroin": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "8b17fd4b84f89d4cee2c01d845432079"
+ },
+ "drug-charges/possession-of-methamphetamine": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "7c8ed856f100fd0aec27a72dc0f3a8b5"
+ },
+ "drug-charges/possession-of-mushrooms": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "13bf117474d69654f04f5dca7cab1a3b"
+ },
+ "drug-charges/possession-of-synthetic-marijuana": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "5cfb30c96d3199c438aa5aa0d58ccbea"
+ },
+ "drug-charges/possession-of-xanax": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "0830eed12441e2e79b1f932a7401d656"
+ },
+ "drug-charges/possession-with-intent-to-distribute": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "7650176788b5c9e672138f2551ecea11"
+ },
+ "drug-charges/prescription-drug-fraud": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "3a377ecd55503e7a0f712ae44f1d4e56"
+ },
+ "drug-charges/state-jail-felony-drug-charges": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "a8c803822aa49ec0c9219b5443cab068"
+ },
+ "drug-charges/texas-penalty-groups": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "4601aba09f176b850375146c34a90d20"
+ },
+ "dwi-dui": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "dc67549d263445e83def158b3b65a2f3"
+ },
+ "dwi-dui/administrative-license-revocation-hearing": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "4ef219dfd324477d12f82cb094828a91"
+ },
+ "dwi-dui/auto-brewery-syndrome-in-texas-dwi-cases": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "f3e6cfe197e2f5f0ccd1dc2f98473e32"
+ },
+ "dwi-dui/breathalyzers": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "e76e39f65fed5ade4af1c5b0244c9342"
+ },
+ "dwi-dui/bwi": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "2ed6d05a81453797e7e33688b9686ac8"
+ },
+ "dwi-dui/commercial-dwi": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "8d44860737e40689193eb7c08dca5015"
+ },
+ "dwi-dui/cost-of-a-dwi": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "11b3288ba7166b4d8136b3cd3074e286"
+ },
+ "dwi-dui/defending-women": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "676eede4c73a6484293b3d8d37b9f76c"
+ },
+ "dwi-dui/drug-related-dwi": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "c9529a0368535fa2fa2794c2703d576d"
+ },
+ "dwi-dui/dui-manslaughter": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "3dd3bc524d75545cd1c4a29dd7b8df01"
+ },
+ "dwi-dui/dwi-and-unlawful-possession-of-a-weapon": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "41f32517db9b31c1a13160e246a4de7f"
+ },
+ "dwi-dui/dwi-blood-tests": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "f601aa96c74d109f8f2d49452159ac2f"
+ },
+ "dwi-dui/dwi-court-program": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "644fb63195f06affe1d0a698e43965d1"
+ },
+ "dwi-dui/dwi-deferred-adjudication": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "2bdd1887e763029eed57cac72a3fb8c6"
+ },
+ "dwi-dui/dwi-faq": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "785bc69943592d6433acc0e1db177b56"
+ },
+ "dwi-dui/dwi-penalties": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "5244555090b0f2531e8b62647b417cec"
+ },
+ "dwi-dui/dwi-pre-trial-diversion-program": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "143e383c7e7cc4efd42263639c08b445"
+ },
+ "dwi-dui/dwi-probation": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "a9fe66bfd64ee3b0e1f954df7a68e2c6"
+ },
+ "dwi-dui/dwi-process": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "2e5d1ac1ab10989159d10c91044044b2"
+ },
+ "dwi-dui/dwi-reduction-and-dismissal": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "65d11d83880413417c2b3574b603f1e6"
+ },
+ "dwi-dui/dwi-terms": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "44ee7f1d459d03c9781c805c96560f4b"
+ },
+ "dwi-dui/dwi-test-refusal-and-implied-consent": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "9e90f6a3316a2b4a94b211c2f9d6d554"
+ },
+ "dwi-dui/dwi-with-0-15-bac": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "c9ddfba2fac952351ec46e58641204bb"
+ },
+ "dwi-dui/dwi-with-child-passenger": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "406d48c916e8a383d583f662f5324588"
+ },
+ "dwi-dui/dwi-with-property-damage": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "80820c0478897ad1387e06809da602fe"
+ },
+ "dwi-dui/expunging-dwi-records": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "e149f1357e58928debf01c93486fe30f"
+ },
+ "dwi-dui/felony-dwi": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "e363c44d3afeeb2f917dc2cda3759e54"
+ },
+ "dwi-dui/field-sobriety-test": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "2218d93cecea6f797fc0c3924c139605"
+ },
+ "dwi-dui/first-dwi": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "aac6859be19a3cce033c5ad620d6c6d0"
+ },
+ "dwi-dui/flying-while-intoxicated": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "17015e2ddfca1e1f5c68dc386c973a85"
+ },
+ "dwi-dui/houston-police-department": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "8b4259d8b6af165df50c92c9c484ddc3"
+ },
+ "dwi-dui/ignition-interlock-devices": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "24b52f171e76e02c8add4aee4077030b"
+ },
+ "dwi-dui/intoxication-assault": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "010c83966dc946891410fd70a780b00a"
+ },
+ "dwi-dui/marijuana-dwi": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "c3153dde8b86a9231b3af6860525a3e0"
+ },
+ "dwi-dui/misdemeanor-dwi-process": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "530cc006f94e2a7666e09a2dae1e1ad3"
+ },
+ "dwi-dui/obstruction-of-a-highway": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "48527d9efc6540d941d019713205ed06"
+ },
+ "dwi-dui/occupational-drivers-license": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "8e0646a09837aacdcfd0097ffc779a96"
+ },
+ "dwi-dui/prescription-dwi": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "1870edbbb679aa3b09dcdf1f00a1e4b7"
+ },
+ "dwi-dui/professional-licenses": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "0e771a4e34065f201e67e499496b67de"
+ },
+ "dwi-dui/professional-licenses/active-military-members-charged-with-dwi": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "2feaba128d311a3e2f6fbb7928e03923"
+ },
+ "dwi-dui/professional-licenses/medical-license-revocation": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "b7f9cf38d0fb1cd13d010a5e27e2be28"
+ },
+ "dwi-dui/professional-licenses/nursing-license-revocation": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "a59a5300bf44945120ba490cf3c13376"
+ },
+ "dwi-dui/professional-licenses/pilot-license-revocation": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "17947bd2107126bbd388a0214c7bd726"
+ },
+ "dwi-dui/professional-licenses/teaching-certification-revocation": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "7ab05bc4a71793facc4631f8fd992964"
+ },
+ "dwi-dui/scram-and-alcohol-monitoring": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "6cfebc041fb5a6ef4d7972999b4db31f"
+ },
+ "dwi-dui/sealing-dwi-records": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "9dfef1bf12aab9eaef37a74819637cbd"
+ },
+ "dwi-dui/second-dwi": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "0046c17d2e7f90bfff5941f0f02bcd07"
+ },
+ "dwi-dui/student-dwi": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "475b3e1c7884ec28acb7f004a3051bc0"
+ },
+ "dwi-dui/third-or-subsequent-dwi": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "decf71b4a9912f9b2530d1caab7f34e8"
+ },
+ "dwi-dui/under-the-limit-dwi": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "4040c05581c8242696be2e6e7258bff3"
+ },
+ "dwi-dui/underage-dwi": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "fd36f4a00f313fcc7398d8cbfd795d15"
+ },
+ "expunctions-record-sealing": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "a516fd1fbafc60a7aed298cbccc99634"
+ },
+ "expunctions-record-sealing/expunction-and-record-sealing-faqs": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "92d136f8453e3aa6de10b10ae3448a9c"
+ },
+ "expunctions-record-sealing/expunction-process": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "229505662f2f6e7fd6325da2ad24062f"
+ },
+ "expunctions-record-sealing/expunction-vs-nondisclosure": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "39e443f0fffd8e86d3f42eba042dfff0"
+ },
+ "expunctions-record-sealing/expunctions-after-a-pretrial-diversion-program": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "20529f2cbff99050cc6a7e8181745315"
+ },
+ "expunctions-record-sealing/expunging-unlawful-carry-of-a-firearm": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "b578b2a384490e73c7b8dbfeb0be7d5d"
+ },
+ "expunctions-record-sealing/impact-of-arrest-on-grad-school": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "c93cfcd683728134c8c3d72b9216ebd5"
+ },
+ "expunctions-record-sealing/sealing-criminal-records": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "22090b6f644debf0cd87ed0ce18124b9"
+ },
+ "federal-crimes": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "367caf617f0332b748277075d3daea55"
+ },
+ "federal-crimes/federal-drug-conspiracy": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "c28ef573dc5145cd63a4f87957c8c4ed"
+ },
+ "federal-crimes/federal-firearm-charges": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "fed8e55f3b96f59b78ae90f118fd23d5"
+ },
+ "federal-crimes/federal-fraud": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "de0f5162238392ab3fb1354c5fba1070"
+ },
+ "federal-crimes/federal-investigations-target-letters": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "2afb3924fcb88842b494321a8e635d06"
+ },
+ "federal-crimes/federal-sentencing": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "4e837bfdd5d423a144ab931d06e9bda6"
+ },
+ "felonies": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "864bb8b5d77026ed6ac5367e74273b71"
+ },
+ "felonies/first-degree-felony": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "748ea7903841916b5d356b7817a8664e"
+ },
+ "felonies/second-degree-felony": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "d00dba3491682e0d6d3bb57d313c9b85"
+ },
+ "felonies/state-jail-felony": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "bac34fb16dc68b36fc47470aa4d8bc9f"
+ },
+ "felonies/third-degree-felony": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "06a01286717f051fb1fe4dc19a034617"
+ },
+ "first-time-offenders": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "224def6d59e9884464a29229c851a40a"
+ },
+ "frequently-asked-question-faq": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "d8797106d084e1a1fa78dac82f13b7ab"
+ },
+ "healthcare-fraud": {
+  "modified": "2026-11-28",
+  "published": "2026-11-28",
+  "sig": "d1925e3871f1ea5baa7d6a4fc95b7dfe"
+ },
+ "index": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "d958441a6879d70529b4fef6600f6af2"
+ },
+ "jail-release": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "73bd2a367a716139bf342fc2b5805646"
+ },
+ "jail-release/conditions-of-bond": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "f40a87995efa1ac9e38b3dccf96e407c"
+ },
+ "jail-release/loved-one-in-jail": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "4c514747f2b976044a46d9fd21505cf8"
+ },
+ "jail-release/personal-recognizance-bond": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "7643a426d21e73a059925483ac7aa2fd"
+ },
+ "locations": {
+  "modified": "2026-11-28",
+  "published": "2026-11-28",
+  "sig": "e41af488a851585fdb65141824086ddd"
+ },
+ "locations/bellaire-criminal-defense-lawyer": {
+  "modified": "2026-11-28",
+  "published": "2026-11-28",
+  "sig": "bf39a659f9aef5231911da4e0b9fcf29"
+ },
+ "locations/fulshear-criminal-defense-lawyer": {
+  "modified": "2026-11-28",
+  "published": "2026-11-28",
+  "sig": "bc4ea40244832c84a4ccd7508313eb08"
+ },
+ "locations/galleria-uptown-criminal-defense-lawyer": {
+  "modified": "2026-11-28",
+  "published": "2026-11-28",
+  "sig": "ae3178c017acc63737311533c44af184"
+ },
+ "locations/katy-criminal-defense-lawyer": {
+  "modified": "2026-11-28",
+  "published": "2026-11-28",
+  "sig": "0e5a14c4084f225a812f6f0d56dc1e27"
+ },
+ "locations/missouri-city-criminal-defense-lawyer": {
+  "modified": "2026-11-28",
+  "published": "2026-11-28",
+  "sig": "b75b66b3c0408b47f521e9e9304f732b"
+ },
+ "locations/pasadena-criminal-defense-lawyer": {
+  "modified": "2026-11-28",
+  "published": "2026-11-28",
+  "sig": "b2e5adbe690e6a1c13f6fd8a938228b4"
+ },
+ "locations/pearland-criminal-defense-lawyer": {
+  "modified": "2026-11-28",
+  "published": "2026-11-28",
+  "sig": "9ca1167161b1f937583c0663b0db77f8"
+ },
+ "locations/richmond-criminal-defense-lawyer": {
+  "modified": "2026-11-28",
+  "published": "2026-11-28",
+  "sig": "fcd354189972c8771ba315ae49afdc09"
+ },
+ "locations/rosenberg-criminal-defense-lawyer": {
+  "modified": "2026-11-28",
+  "published": "2026-11-28",
+  "sig": "c2d215990485f2d24e56d46beb140bf0"
+ },
+ "locations/stafford-criminal-defense-lawyer": {
+  "modified": "2026-11-28",
+  "published": "2026-11-28",
+  "sig": "e6ab225e703dc6a6eb7b0078c1be9c99"
+ },
+ "locations/sugar-land-criminal-defense-lawyer": {
+  "modified": "2026-11-28",
+  "published": "2026-11-28",
+  "sig": "f3743205de079e7e3cd568c47e2b8609"
+ },
+ "marijuana-defense": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "647bf900765bf524876067dae4cb9ffd"
+ },
+ "marijuana-defense/cite-and-release": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "a70d1ac068d010cf8e50cb70c3381659"
+ },
+ "marijuana-defense/marijuana-cultivation-and-growhouses": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "e8921f8dbaa92497f0307c5c0e6b1060"
+ },
+ "marijuana-defense/marijuana-distribution": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "24970f9c0dbe54ae80fa3bff37f231a8"
+ },
+ "marijuana-defense/possession-of-marijuana": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "eff337d2f086343315eb462b82933899"
+ },
+ "marijuana-defense/possession-of-thc-oil": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "c9bc0faae2c79250eabad9bcfcbb24a6"
+ },
+ "misdemeanors": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "0a663f9c517b72c6387457641eac035d"
+ },
+ "misdemeanors/class-a-misdemeanor": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "c7c5534a520e14de9c9a33ac5d648d0b"
+ },
+ "misdemeanors/class-b-misdemeanor": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "4b9aa386842a16ec91723f5d35bd147b"
+ },
+ "misdemeanors/class-c-misdemeanor": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "e49a9c5ed9e8e9e11752651c95fc630e"
+ },
+ "other-practices": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "fb6cefe08b62ef47ba63b325981d8759"
+ },
+ "out-of-county-offenders": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "2d2d3d9fd2a74ce369518d2e398add71"
+ },
+ "practice-areas": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "8271b35af3dd6340ea24a42caa771d34"
+ },
+ "privacy-policy": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "1a06ec0e5fd9a28ff1e9a438f6126c6f"
+ },
+ "probation-violations": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "26b52f74f6814fdedc9aef8f7a63daf1"
+ },
+ "resources": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "bce7982b38a09ba2faceddea94ffe125"
+ },
+ "serious-traffic-offenses": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "08b423748cbf9749f02c1943958d2285"
+ },
+ "serious-traffic-offenses/accidents-involving-vehicles": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "9fa776c2973db5aebe0c184d14fbf642"
+ },
+ "serious-traffic-offenses/driving-while-license-invalid-or-suspended": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "037a2dd66bd334cf8c8b99f5bc42486d"
+ },
+ "serious-traffic-offenses/duty-on-striking-fixture": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "4856867def5c0ff8caeafbc424a6cdcb"
+ },
+ "serious-traffic-offenses/duty-on-striking-unattended-vehicle": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "1279036ffc314f49770c586ae4877b5a"
+ },
+ "serious-traffic-offenses/evading-arrest-in-vehicle": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "331b1c5ee7d93c22011e77ec4f0670ed"
+ },
+ "serious-traffic-offenses/failing-to-stop": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "764e5321616a12cdc8c4381731512c64"
+ },
+ "serious-traffic-offenses/failing-to-stop/injury-or-death": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "18455450cb6badd74e117d5a8bb7d847"
+ },
+ "serious-traffic-offenses/motor-vehicle-accidents-involving-injury": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "bafb44809b12329c95e5295638efdf50"
+ },
+ "serious-traffic-offenses/racing": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "a136114472ebf39ffe1e7382602ac3dd"
+ },
+ "serious-traffic-offenses/reckless-driving": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "773d7aeca2afd420490584754c384a14"
+ },
+ "sex-crimes": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "b74d35e1713a394a4b3cbdc50cc39145"
+ },
+ "sex-crimes/child-pornography": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "e2d964352409e9c5b74e96e40de0d685"
+ },
+ "sex-crimes/improper-relationship-between-educator-and-student": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "11e5b11e59fd2ad1243fd273a90c9810"
+ },
+ "sex-crimes/indecency-with-a-child": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "dbe5548189e3d218853002016bb349f8"
+ },
+ "sex-crimes/indecent-assault": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "951c1d8ef258d34499bdc4bb0b7dd41e"
+ },
+ "sex-crimes/indecent-exposure": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "2ef69b9b5a4be30469aa0dddf217af46"
+ },
+ "sex-crimes/invasive-visual-recording": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "f49b8310f93b05eaa276e4823f399d08"
+ },
+ "sex-crimes/online-solicitation-of-a-minor": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "c8f7156ca3d4c4a35dc4eb8987f64456"
+ },
+ "sex-crimes/promotion-of-child-pornography": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "65e6cf04ae6225f20c3cd1bf76e380bf"
+ },
+ "sex-crimes/prostitution": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "83fb8f1fc76ed5da46a4f2d725b12759"
+ },
+ "sex-crimes/public-lewdness": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "3665f14730669d3ad4933942f2fed37a"
+ },
+ "sex-crimes/sexual-assault": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "bc05107d2d4f3f99a552ce44666813fc"
+ },
+ "sex-crimes/sexual-assault-of-a-child": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "c1c2c6e489247e92e63549c409aece44"
+ },
+ "sex-crimes/sexually-oriented-businesses": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "4f4dff3c8a59e3f91a4e2dfd3429e57f"
+ },
+ "sex-crimes/statutory-rape": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "95f580f686bdddab7d0c9d50372d89c8"
+ },
+ "sex-crimes/unlawful-disclosure-or-promotion-of-intimate-material-revenge-porn": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "aa1c65f11436965aba0b91532c5140e6"
+ },
+ "site-map": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "18183b25d28d367f49e476814da37cb8"
+ },
+ "student-defense": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "482329c25d014098263843f8b79c4253"
+ },
+ "student-defense/false-alarm-or-report": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "b1d346f3a22689135f2dc29396cd4226"
+ },
+ "student-defense/hazing": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "237a2ddd2c954a8f0c4c2dd0323d09eb"
+ },
+ "student-defense/note-to-parents": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "c9143a630cdb6139c7122a324ac2995c"
+ },
+ "student-defense/university-disciplinary-hearings": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "17be94d5c20140008776e84ea6183d0b"
+ },
+ "terms-and-conditions": {
+  "modified": "2026-11-28",
+  "published": "2026-11-28",
+  "sig": "05116cb9520dd7b6e064e0f021337cf3"
+ },
+ "testimonials": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "df32d595dbb6a43b537f85df38b72395"
+ },
+ "texas-criminal-process": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "dcf2fb4e8fe4dbeeaaceaebba7ecabab"
+ },
+ "texas-criminal-process/deferred-adjudication": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "1c6137f0eb88f7a3e77e4ad6fa42328e"
+ },
+ "texas-criminal-process/early-termination-of-deferred-adjudication": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "1a5b02cba81894249b4ece59709e1fed"
+ },
+ "texas-criminal-process/early-termination-of-probation": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "8d5e3f23c8e4ee1f0ecd817980be3287"
+ },
+ "texas-criminal-process/failure-to-appear": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "1cfc1a20b143d92076b8013e09374420"
+ },
+ "texas-criminal-process/perjury": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "5c625f4e092fa1402d7b52a1de2cd9c5"
+ },
+ "texas-criminal-process/statute-of-limitations": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "0da7b0df5d04016eda9532a1de0c65c4"
+ },
+ "texas-criminal-process/walk-through-arrests": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "07a21386f1ffb5bbd1d6a4a678ac98de"
+ },
+ "texas-criminal-process/warrants": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "3453132b4c67cd8a24bf51cc0844e921"
+ },
+ "texas-criminal-process/warrants/clearing-warrants": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "1ea825a75c52eb5fba67c32965ac8943"
+ },
+ "thank-you": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "fbb5e8639e13c8fde36cd30fd552085d"
+ },
+ "theft-property-crimes": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "e35e41356f17c9ee02e5bc7f1de09ccd"
+ },
+ "theft-property-crimes/auto-theft": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "459f4d582837c9ff2fc7c4257ea39e2e"
+ },
+ "theft-property-crimes/burglary": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "27c9b084b6158111776288806f4263cf"
+ },
+ "theft-property-crimes/cite-and-release-theft-tickets": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "dce59cd038ac62e2e6eb9b4dff1aa884"
+ },
+ "theft-property-crimes/credit-debit-card-abuse": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "bdf9012183f4c0ab514b6b9e07d3c302"
+ },
+ "theft-property-crimes/criminal-mischief": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "f80bd560686c8abfbf3b844fd43cb9a1"
+ },
+ "theft-property-crimes/criminal-trespass": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "726aeecb3fb221dbf763df5bca08cb98"
+ },
+ "theft-property-crimes/employee-theft": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "88939227623c4362bcfe2b0b09f1da57"
+ },
+ "theft-property-crimes/fraud-forgery": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "ce70bf5d35b8a899422eeae1dde69d09"
+ },
+ "theft-property-crimes/fraud-forgery/embezzlement": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "311a627740cef884eff8862ab99b8b79"
+ },
+ "theft-property-crimes/fraud-forgery/false-statement-to-obtain-credit": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "1106f9ba52e41270f5d3ae698cbe6c90"
+ },
+ "theft-property-crimes/fraud-forgery/forgery-of-a-financial-instrument": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "5f2aaad9c465a4cf6e1c37c18aa459f1"
+ },
+ "theft-property-crimes/fraud-forgery/insurance-fraud": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "7d58f297f473f72377f77f2fb0979345"
+ },
+ "theft-property-crimes/fraud-forgery/online-impersonation": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "074228700c84cf2d742417c1f205d106"
+ },
+ "theft-property-crimes/fraud-forgery/tampering-with-evidence": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "afed15f4307c54c3daf559bfdd8b20aa"
+ },
+ "theft-property-crimes/fraud-forgery/tampering-with-government-records": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "b40cd2281f65f088f27095b8ccde7811"
+ },
+ "theft-property-crimes/misapplication-of-fiduciary-property": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "c6f044f955460694f8b225a662b714fa"
+ },
+ "theft-property-crimes/receiving-stolen-property": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "4fbdd746007a31bed8eb95d4908525e2"
+ },
+ "theft-property-crimes/sedd": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "0c68f5ebcb161e60879627523ae36f8f"
+ },
+ "theft-property-crimes/self-checkout-theft": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "2c15eb6caa687291a829978fb8f83c5b"
+ },
+ "theft-property-crimes/shoplifting": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "a9662e56a1028ab0476538f5d004f5c5"
+ },
+ "theft-property-crimes/theft-by-check": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "9af20519e2b039bea6c73be7746b6dc9"
+ },
+ "theft-property-crimes/theft-of-service": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "9ee1467d9f0d323c582534cec6135e44"
+ },
+ "videos": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "5d338ed7afe023d0c3f842972fcfdfe9"
+ },
+ "violent-crimes": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "94acb2d8330d968ab36ba129bb38e6f6"
+ },
+ "violent-crimes/assault-by-contact": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "9e418348a95d01b797d86a95f4aea287"
+ },
+ "violent-crimes/assault-causing-bodily-injury": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "66a8f5fc08eb7b14da70064127830a20"
+ },
+ "violent-crimes/assault-with-serious-bodily-injury": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "0c4c8a6536cb41717199f1662e027da0"
+ },
+ "violent-crimes/cyberstalking": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "7d6d58530b0d3033772cfb3ed880ebbc"
+ },
+ "violent-crimes/deadly-weapon": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "a87cf3a5f2c6b3a3a32e143a1bb25ebb"
+ },
+ "violent-crimes/disorderly-conduct-deadly-conduct": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "68b44f0bb6ce6e26158f48b80e0f722e"
+ },
+ "violent-crimes/harassment-of-a-public-servant": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "0ad74ceca6e23ab76f6b4d2717bcab80"
+ },
+ "violent-crimes/kidnapping": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "3c921eb1a34392da7008be96e34069b6"
+ },
+ "violent-crimes/manslaughter": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "b9576f445be5ee00d3d96994fb4e9965"
+ },
+ "violent-crimes/murder": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "4e986d57ded0001e265370aad2f9a1fb"
+ },
+ "violent-crimes/public-servant": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "cfd2dc0faabe8483f327e52312e2b2f7"
+ },
+ "violent-crimes/robbery": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "06e2fb771164bf9b5aabc85cc423fa0c"
+ },
+ "violent-crimes/stalking": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "d3fbf44bdf953bfdb57d0366f3fcc112"
+ },
+ "violent-crimes/terroristic-threats": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "7edba34a47506e5ea1a53eb108ce4bd0"
+ },
+ "violent-crimes/unlawful-restraint": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "3a2a7cdf89b4ea00ceaecb089840c27b"
+ },
+ "weapon-firearm-charges": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "cd2f0402d6781f16acc4402de5717a5d"
+ },
+ "weapon-firearm-charges/deadly-conduct-with-a-firearm": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "11c959b2435a396cead786df01401875"
+ },
+ "weapon-firearm-charges/discharge-of-firearm-in-certain-municipalities": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "dbf0cff3c90f41cc2b28b8293647eaf3"
+ },
+ "weapon-firearm-charges/firearm-possession-at-a-bar-or-alcohol-establishment": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "0bf27b28b1689cfb09be7873b456373d"
+ },
+ "weapon-firearm-charges/making-a-firearm-accessible-to-a-child": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "44cc79f9895acd4a79aedf656c5463cf"
+ },
+ "weapon-firearm-charges/places-weapons-are-prohibited": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "c34d55001ecabe4bb79d7157c39cf5e3"
+ },
+ "weapon-firearm-charges/possession-of-a-weapon-by-a-felon": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "21649969ecd300ec6e0378d73ccd6bbf"
+ },
+ "weapon-firearm-charges/road-rage-incidents-with-weapon-possession-in-texas": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "5422b45908f20acb3648fce89c73d46a"
+ },
+ "weapon-firearm-charges/taking-a-peace-officers-firearm": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "b7595001f8c00fc2b994727144c1e7f4"
+ },
+ "weapon-firearm-charges/unlawfully-carrying-a-weapon": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "4b182873f0da037fc549a19767bcc282"
+ },
+ "white-collar-crimes": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "e1be1cdfb3e91a382e003d3754b4fdf1"
+ },
+ "white-collar-crimes/bank-and-mortgage-fraud": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "a9ee96e397610d4fc8f0a1a58fef6b19"
+ },
+ "white-collar-crimes/money-laundering": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "f9f99c5ede1bb1fa405c7022d070fcb1"
+ },
+ "white-collar-crimes/securities-fraud": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "62dc30890b353e17b1571d4f82ca26d0"
+ },
+ "white-collar-crimes/wire-and-mail-fraud": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "5869f5e10dddb22f64992e928b751b63"
+ },
+ "why-us": {
+  "modified": "2026-11-28",
+  "published": "2026-11-27",
+  "sig": "2e7af4829be7366554c583537ad5d8a4"
+ }
+}

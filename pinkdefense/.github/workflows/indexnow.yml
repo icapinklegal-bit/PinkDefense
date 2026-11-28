@@ -1,0 +1,28 @@
+# Tells Bing (and the ChatGPT / Copilot search results it powers), Yandex, Naver and Seznam
+# that the site changed, right after each push to the main branch. Google does not use IndexNow;
+# Google finds updates through the sitemap in Search Console.
+name: IndexNow ping
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Wait for the Vercel deploy to finish
+        run: sleep 120
+      - name: Submit sitemap URLs to IndexNow
+        run: |
+          python3 - <<'PY'
+          import json, re, urllib.request
+          host = "www.pinkdefensegroup.com"
+          key = "d109208ca072c8f2fb22338b696b2552"
+          sm = urllib.request.urlopen(f"https://{host}/sitemap.xml", timeout=30).read().decode()
+          urls = re.findall(r"<loc>(.*?)</loc>", sm)[:10000]
+          body = json.dumps({"host": host, "key": key, "keyLocation": f"https://{host}/{key}.txt", "urlList": urls}).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
+                                       headers={"Content-Type": "application/json; charset=utf-8"})
+          with urllib.request.urlopen(req, timeout=30) as r:
+              print("IndexNow response:", r.status, "for", len(urls), "URLs")
+          PY

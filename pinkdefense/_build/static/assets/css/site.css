@@ -1,4 +1,9 @@
 /* PinkDefense site styles */
+/* Self-hosted fonts (no third-party request, faster first paint). SIL Open Font License, see /assets/fonts/. */
+@font-face{font-family:"Montserrat";font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/montserrat-var.woff2) format("woff2")}
+@font-face{font-family:"Source Sans 3";font-style:normal;font-weight:200 900;font-display:swap;src:url(/assets/fonts/source-sans-3-var.woff2) format("woff2")}
+@font-face{font-family:"Source Sans 3";font-style:italic;font-weight:200 900;font-display:swap;src:url(/assets/fonts/source-sans-3-var-italic.woff2) format("woff2")}
+
 :root{
   /* Modern Ruby & Scarlet Edge: #99151E -> #590B11 -> #1C0406 */
   --ruby:#99151E; --scarlet:#590B11; --night:#1C0406; --flare:#D42A35;
@@ -128,9 +133,10 @@ p{margin:0 0 1em}
 .quote.on{display:block}
 .quote p.q{font:500 1.45rem/1.35 var(--hfont);color:#fff;margin-bottom:14px}
 .quote cite{font-style:normal;color:var(--gold-lt);font-size:.95rem}
-.qdots{display:flex;justify-content:center;gap:10px;margin-top:22px}
-.qdots button{width:12px;height:12px;border-radius:50%;border:2px solid var(--gold);background:transparent;cursor:pointer;padding:0}
-.qdots button.on{background:var(--rose)}
+.qdots{display:flex;justify-content:center;gap:4px;margin-top:16px}
+.qdots button{width:28px;height:28px;border:0;background:transparent;cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center}
+.qdots button::before{content:"";width:12px;height:12px;border-radius:50%;border:2px solid var(--gold-lt);box-sizing:border-box}
+.qdots button.on::before{background:var(--rose);border-color:var(--rose)}
 .fine{font-size:.82rem;color:var(--muted)}
 .section-dark .fine,.quotes .fine{color:#cbb9b9}
 
@@ -278,3 +284,14 @@ table.pen tr:nth-child(even) td{background:var(--paper)}
   .quote p.q{font-size:1.15rem}
 }
 @media print{.site-head,.mbar,.side,.foot .map{display:none}}
+
+/* Links inside text are underlined, not just colored */
+.form .check a,.fine a,.content p a,.content li a,.sec-title p a{text-decoration:underline;text-underline-offset:2px}
+/* Footer map: tap to load (saves ~1 MB of Google code on every page) */
+.map-facade{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:10px;width:100%;height:190px;border-radius:4px;padding:16px;
+  background:linear-gradient(180deg,rgba(15,2,3,.15),rgba(15,2,3,.75)),repeating-linear-gradient(0deg,rgba(255,255,255,.06) 0 1px,transparent 1px 28px),repeating-linear-gradient(90deg,rgba(255,255,255,.06) 0 1px,transparent 1px 28px),#2a0a0d;
+  border:1px solid rgba(255,255,255,.18);color:#fff;font:600 .9rem var(--bfont);cursor:pointer;text-align:left}
+.map-facade b{font:700 1rem var(--hfont)}
+.map-facade .go{display:inline-block;background:var(--grad-btn);color:#fff;padding:7px 14px;border-radius:4px;font:700 .8rem var(--hfont);letter-spacing:.04em;text-transform:uppercase}
+.areas li a{color:inherit;text-decoration:none}
+.areas li:has(a):hover{border-color:var(--flare);background:rgba(212,42,53,.18)}

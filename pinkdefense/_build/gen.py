@@ -8,8 +8,15 @@ sys.path.insert(0, os.path.join(HERE, 'content'))
 SITE_URL = os.environ.get('SITE_URL', 'https://www.pinkdefensegroup.com').rstrip('/')
 OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, '..')
 TODAY = datetime.date.today().isoformat()
+SITE_LAUNCH = '2026-11-27'  # first publish date for pages that existed at launch
 # Paste your Google Analytics / Tag Manager <script> snippet between the quotes to add it to every page.
-ANALYTICS = os.environ.get('ANALYTICS_SNIPPET', '')
+ANALYTICS = os.environ.get('ANALYTICS_SNIPPET', '''<!-- Google tag (Google Tag Manager container GTM-MXWPBZTW) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MXWPBZTW"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>''')
 
 FIRM = 'PinkDefense'
 PHONE = '(832) 979-0882'
@@ -40,7 +47,7 @@ KEYWORDS = ['PinkDefense', 'Pink Defense', 'Walter J. Pink', 'Walter J Pink', 'W
 
 import data_common as C  # shared reviews/results/categories
 PAGES = []
-for mod in ['p_core', 'p_hcf', 'p_dwi', 'p_drugs', 'p_violent', 'p_dv', 'p_sex', 'p_theft', 'p_weapons', 'p_misc', 'p_people']:
+for mod in ['p_core', 'p_hcf', 'p_dwi', 'p_drugs', 'p_violent', 'p_dv', 'p_sex', 'p_theft', 'p_weapons', 'p_misc', 'p_people', 'p_local']:
     PAGES += importlib.import_module(mod).PAGES
 BY_PATH = {p['path']: p for p in PAGES}
 
@@ -142,7 +149,7 @@ def header(cur):
 <div class="affil" role="note"><span>{AFFIL_H}</span></div>
 <header class="site-head">
  <div class="head-row">
-  <a class="logo" href="/" aria-label="{FIRM} home"><img src="/assets/img/logo-emblem.png" alt="{FIRM}, Houston and Fort Bend criminal defense attorneys" width="190" height="256"></a>
+  <a class="logo" href="/" aria-label="{FIRM} home"><picture><source srcset="/assets/img/logo-emblem-172.webp" type="image/webp"><img src="/assets/img/logo-emblem-172.png" alt="{FIRM}, Houston and Fort Bend criminal defense attorneys" width="128" height="172"></picture></a>
   <div class="head-contact">
    <div class="head-addr">{PIN}<address style="font-style:normal">{STREET}, {SUITE}<br>{CITY}, {REGION} {ZIP}</address></div>
    <div class="head-phone"><small>Free consultation</small><a href="tel:{TEL}">{PHONE}</a></div>
@@ -204,15 +211,15 @@ def footer():
     ar = ', '.join(AREAS)
     return f'''<footer class="foot">
  <div class="container foot-grid">
-  <div><img src="/assets/img/logo-emblem.png" alt="{FIRM}" width="190" height="256" style="height:84px;width:auto;margin-bottom:14px">
+  <div><picture><source srcset="/assets/img/logo-emblem-172.webp" type="image/webp"><img src="/assets/img/logo-emblem-172.png" alt="{FIRM}" width="128" height="172" loading="lazy" style="height:84px;width:auto;margin-bottom:14px"></picture>
    <p>{FIRM} is the Houston trial practice of Ishmael G. A. Pink, defending people accused of crimes in Harris County, Fort Bend County, and Texas federal courts. For personal injury, visit {INJURY_A}. For business matters, visit {BUSINESS_A}. {AFFIL_H}.</p>
   </div>
   <div><h3>Practice Areas</h3><ul>{pa}</ul></div>
-  <div><h3>The Firm</h3><ul><li><a href="/about/">About {FIRM}</a></li><li><a href="/attorneys/">Our Attorneys</a></li><li><a href="/case-results/">Case Results</a></li><li><a href="/testimonials/">Client Reviews</a></li><li><a href="/frequently-asked-question-faq/">FAQ</a></li><li><a href="/resources/">Resources</a></li><li><a href="/site-map/">Site Map</a></li><li><a href="/other-practices/">Other Practices</a></li><li>{INJURY_A}</li><li>{BUSINESS_A}</li></ul></div>
+  <div><h3>The Firm</h3><ul><li><a href="/about/">About {FIRM}</a></li><li><a href="/attorneys/">Our Attorneys</a></li><li><a href="/locations/">Locations We Serve</a></li><li><a href="/case-results/">Case Results</a></li><li><a href="/testimonials/">Client Reviews</a></li><li><a href="/frequently-asked-question-faq/">FAQ</a></li><li><a href="/resources/">Resources</a></li><li><a href="/site-map/">Site Map</a></li><li><a href="/other-practices/">Other Practices</a></li><li>{INJURY_A}</li><li>{BUSINESS_A}</li></ul></div>
   <div><h3>Contact</h3>
    <address style="font-style:normal"><strong>{FIRM}</strong><br>{STREET}, {SUITE}<br>{CITY}, {REGION} {ZIP}</address>
    <p style="margin:8px 0">Phone: <a href="tel:{TEL}">{PHONE}</a><br>Email: <a href="mailto:{EMAIL}">{EMAIL}</a></p>
-   <iframe class="map" src="{MAP_EMBED}" title="Map to {FIRM}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+   <button type="button" class="map-facade" data-src="{MAP_EMBED}" onclick="var f=document.createElement('iframe');f.className='map';f.src=this.dataset.src;f.title='Map to {FIRM}';f.referrerPolicy='no-referrer-when-downgrade';f.allowFullscreen=true;this.replaceWith(f);"><b>{STREET}, {SUITE}</b><span>{CITY}, {REGION} {ZIP}</span><span class="go">Show map</span></button>
   </div>
  </div>
  <div class="container foot-bottom">
@@ -231,7 +238,7 @@ ORG_ID = SITE_URL + '/#organization'
 def org_node():
     return {
         '@type': ['LegalService', 'LocalBusiness'], '@id': ORG_ID, 'name': FIRM,
-        'alternateName': ['Pink Defense', 'PinkDefense Houston', 'Pink Law', 'Pink Esquire'],
+        'alternateName': ['Pink Defense', 'Pink Defense Group', 'PinkDefense Houston', 'Pink Law', 'Pink Law Group', 'Pink Law Enterprise', 'Pink Esquire'],
         'description': f'{FIRM} is a Houston, Texas law practice led by attorney Ishmael G. A. Pink handling criminal defense, DWI, white-collar and federal criminal cases in Harris County and Fort Bend County. {AFFIL}.',
         'url': SITE_URL + '/', 'logo': SITE_URL + '/assets/img/icon-512.png', 'image': SITE_URL + '/assets/img/og-image.png',
         'telephone': TEL, 'email': EMAIL, 'priceRange': 'Free consultation',
@@ -245,7 +252,15 @@ def org_node():
         'knowsAbout': ['Criminal defense', 'DWI defense', 'Drug crime defense', 'Family violence defense', 'White-collar crime', 'Healthcare fraud defense',
                        'Federal criminal defense', 'Expunction and nondisclosure', 'Sex crime defense', 'Weapons charges', 'Theft and fraud defense'],
         'founder': {'@id': SITE_URL + '/attorneys/ishmael-pink/#person'},
-        'memberOf': [{'@type': 'LegalService', 'name': 'Walter J. Pink & Associates, PC', 'url': 'https://walterjpink.com/',
+        'employee': [
+            {'@type': 'Person', '@id': SITE_URL + '/attorneys/ishmael-pink/#person', 'name': 'Ishmael Gabriel Ali Pink', 'jobTitle': 'Managing Partner',
+             'url': SITE_URL + '/attorneys/ishmael-pink/', 'sameAs': C.SAME_AS['ishmael']},
+            {'@type': 'Person', '@id': SITE_URL + '/attorneys/augustin-t-pink/#person', 'name': 'Augustin Tyrone Pink', 'jobTitle': 'Partner',
+             'url': SITE_URL + '/attorneys/augustin-t-pink/', 'sameAs': C.SAME_AS['augustin']},
+            {'@type': 'Person', '@id': SITE_URL + '/#clement-b-pink', 'name': 'Clement Bernard Pink', 'alternateName': 'Clement B. Pink',
+             'jobTitle': 'Partner', 'sameAs': C.SAME_AS['clement']},
+            {'@id': SITE_URL + '/attorneys/ikenna-okoro/#person'}, {'@id': SITE_URL + '/attorneys/femi-aborisade/#person'}],
+        'memberOf': [{'@type': 'LegalService', 'name': 'Walter J. Pink & Associates, PC', 'url': 'https://walterjpink.com/', 'sameAs': C.SAME_AS['wjp'],
                       'telephone': '+17136646651', 'address': ADDR_ONE},
                      {'@type': 'Organization', 'name': 'Pink Law Enterprises'}],
         'sameAs': ['https://walterjpink.com/', YT_CHANNEL, INJURY_URL, BUSINESS_URL],
@@ -257,12 +272,17 @@ def org_node():
 def page_schema(p, crumbs):
     g = [org_node(),
          {'@type': 'WebSite', '@id': SITE_URL + '/#website', 'url': SITE_URL + '/', 'name': FIRM,
+          'alternateName': ['Pink Defense', 'Pink Defense Group', 'Pink Law', 'Pink Law Group', 'Pink Law Enterprise', 'Walter J. Pink & Associates', 'Pink Esquire'],
           'publisher': {'@id': ORG_ID}, 'inLanguage': 'en-US'},
          {'@type': p.get('schema_type', 'WebPage'), '@id': absu(p['path']) + '#webpage', 'url': absu(p['path']),
           'name': p['title_tag'], 'description': p['desc'], 'isPartOf': {'@id': SITE_URL + '/#website'},
-          'about': {'@id': ORG_ID}, 'inLanguage': 'en-US', 'dateModified': TODAY,
+          'about': {'@id': ORG_ID}, 'inLanguage': 'en-US', 'datePublished': p.get('_pub', SITE_LAUNCH), 'dateModified': p.get('_mod', TODAY),
           'spatialCoverage': [{'@type': 'Place', 'name': 'Houston, Texas'}, {'@type': 'Place', 'name': 'Fort Bend County, Texas'}],
           'keywords': ', '.join(KEYWORDS[:8] + [p['title']])}]
+    if p.get('area'):
+        g.append({'@type': 'Service', 'name': f"Criminal defense in {p['area']}, Texas", 'serviceType': 'Criminal defense',
+                  'provider': {'@id': ORG_ID}, 'url': absu(p['path']),
+                  'areaServed': {'@type': 'City', 'name': p['area'].replace('Galleria and Uptown', 'Houston') + ', TX'}})
     if crumbs:
         g.append({'@type': 'BreadcrumbList', 'itemListElement': [
             {'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': SITE_URL + h} for i, (h, n) in enumerate(crumbs)]})
@@ -286,6 +306,7 @@ def head(p, crumbs):
 <html lang="en-US">
 <head>
 <meta charset="utf-8">
+{ANALYTICS}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(t)}</title>
 <meta name="description" content="{esc(d)}">
@@ -323,12 +344,11 @@ def head(p, crumbs):
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="alternate" type="text/plain" title="LLM summary" href="/llms.txt">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/montserrat-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/source-sans-3-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" type="image/webp" href="/assets/img/houston-skyline-1200.webp" media="(max-width:760px)" fetchpriority="high">
 <link rel="preload" as="image" type="image/webp" href="/assets/img/houston-skyline-2000.webp" media="(min-width:761px)" fetchpriority="high">
 <link rel="stylesheet" href="/assets/css/site.css">
-{ANALYTICS}
 <script type="application/ld+json">{page_schema(p, crumbs)}</script>
 </head>'''
 
@@ -464,7 +484,12 @@ def render_home(p):
     res = ''.join(f'<div class="result-card"><p class="verdict">{esc(r[1])}</p><p><b>Matter:</b> {esc(r[0])}</p>{f"<p><b>Detail:</b> {esc(r[2])}</p>" if r[2] else ""}</div>' for r in C.RESULTS[:6])
     pas = ''.join(f'<a class="card pa-card" href="{h}"><h3>{esc(t)}</h3><p>{esc(d)}</p><span class="more">Learn more &rarr;</span></a>' for h, t, d in C.HOME_PRACTICE)
     team = ''.join(C.atty_card(a) for a in C.ATTYS)
-    areas = ''.join(f'<li>{esc(a)}</li>' for a in AREAS)
+    city_pages = {'Sugar Land': 'sugar-land', 'Missouri City': 'missouri-city', 'Richmond': 'richmond', 'Rosenberg': 'rosenberg',
+                  'Stafford': 'stafford', 'Katy': 'katy', 'Fulshear': 'fulshear', 'Pearland': 'pearland', 'Bellaire': 'bellaire',
+                  'Pasadena': 'pasadena', 'Galleria / Uptown': 'galleria-uptown'}
+    areas = ''.join(f'<li><a href="/locations/{city_pages[a]}-criminal-defense-lawyer/">{esc(a)}</a></li>' if a in city_pages
+                    else f'<li>{esc(a)}</li>' for a in AREAS)
+    areas += '<li><a href="/locations/">All locations</a></li>'
     faq = ''.join(f'<details><summary>{esc(q)}</summary><div>{md(a)[0]}</div></details>' for q, a in p['faq'])
     body_html = md(p['body'])[0]
     return f'''{head(p, crumbs)}
@@ -536,10 +561,38 @@ def main():
     in_repo = os.path.abspath(OUT) == os.path.abspath(os.path.join(HERE, '..'))
     if os.path.exists(OUT) and not in_repo: shutil.rmtree(OUT)
     shutil.copytree(os.path.join(HERE, 'static'), OUT, dirs_exist_ok=True)
+    # repo-level files (GitHub workflow for IndexNow); not served by Vercel
+    shutil.copytree(os.path.join(HERE, 'static_repo'), OUT, dirs_exist_ok=True)
     for p in PAGES:
-        p.setdefault('title_tag', f"{p['title']} | Houston & Fort Bend Attorney | {FIRM}" if p['path'] != 'index' else f"{FIRM} | Houston & Fort Bend Criminal Defense Lawyer")
-        if len(p['title_tag']) > 75 and p['path'] != 'index':
-            p['title_tag'] = f"{p['title']} | Houston & Fort Bend | {FIRM}"
+        if p['path'] == 'index':
+            p["title_tag"] = f"Texas Tough Criminal Defense Attorneys | {FIRM}"
+        if not p.get('title_tag') or len(p['title_tag']) > 60:
+            t = p['title']
+            for cand in (f"{t} | Houston & Fort Bend Attorney | {FIRM}", f"{t} | Houston & Fort Bend | {FIRM}",
+                         f"{t} | Houston Lawyer | {FIRM}", f"{t} | Houston | {FIRM}", f"{t} | {FIRM}", t):
+                if len(cand) <= 60: break
+            p['title_tag'] = cand
+        # Meta descriptions: Google shows roughly 150-160 characters
+        d = p['desc']
+        if len(d) < 90 and p['path'] != 'thank-you' and 'Houston' not in d:
+            d = d.rstrip('.') + '. Houston and Fort Bend County defense attorneys.'
+        if len(d) < 110 and p['path'] != 'thank-you':
+            for add in (' Free consultation: (832) 979-0882.', ' Call (832) 979-0882.'):
+                if len(d + add) <= 160: d = d + add; break
+        p['desc'] = d
+    dates_fp = os.path.join(HERE, 'page-dates.json')
+    dates = json.load(open(dates_fp)) if os.path.exists(dates_fp) else {}
+    first_run = not dates
+    for p in PAGES:
+        sig = hashlib.md5(json.dumps([p.get(k) for k in ('title', 'title_tag', 'desc', 'h1', 'body', 'faq')], default=str).encode()).hexdigest()
+        rec = dates.get(p['path'])
+        if not rec:
+            rec = {'published': SITE_LAUNCH if first_run else TODAY, 'modified': TODAY, 'sig': sig}
+        elif rec['sig'] != sig:
+            rec.update(modified=TODAY, sig=sig)
+        dates[p['path']] = rec
+        p['_pub'], p['_mod'] = rec['published'], rec['modified']
+    with open(dates_fp, 'w') as f: json.dump(dates, f, indent=1, sort_keys=True)
     for p in PAGES:
         if p['path'] == 'index':
             write(os.path.join(OUT, 'index.html'), render_home(p))
@@ -556,7 +609,7 @@ def main():
     for p in PAGES:
         if p['path'] == 'thank-you': continue
         pr = '1.0' if p['path'] == 'index' else ('0.8' if p.get('hub') or p['path'].startswith('attorneys') else '0.6')
-        sm.append(f'<url><loc>{absu(p["path"]) if p["path"]!="index" else SITE_URL+"/"}</loc><lastmod>{TODAY}</lastmod><priority>{pr}</priority></url>')
+        sm.append(f'<url><loc>{absu(p["path"]) if p["path"]!="index" else SITE_URL+"/"}</loc><lastmod>{p.get('_mod', TODAY)}</lastmod><priority>{pr}</priority></url>')
     sm.append('</urlset>')
     write(os.path.join(OUT, 'sitemap.xml'), '\n'.join(sm))
     # robots
@@ -571,7 +624,6 @@ def main():
     write(os.path.join(OUT, 'llms-full.txt'), llms.full(globals()))
     # Cache busting: every /assets/ URL gets ?v=<content hash>, so a new upload is picked up
     # immediately by every browser while unchanged files stay cached.
-    import hashlib
     ASSET_RX = re.compile(r'(/assets/[A-Za-z0-9_./-]+\.(?:css|js|png|jpe?g|webp|svg|ico|gif))(\?v=[0-9a-f]+)?')
     def ver(m):
         fp = os.path.join(OUT, m.group(1).lstrip('/'))

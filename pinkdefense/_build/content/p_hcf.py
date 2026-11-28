@@ -107,5 +107,5 @@ PAGES = [
       'Houston healthcare fraud defense lawyers: Medicare and Medicaid fraud, kickbacks, Stark Law, billing audits, subpoenas and target letters. Call (832) 979-0882.',
       BODY, faq=FAQ, hub=True, cat='white-collar-crimes', kind='criminal',
       h1='Houston Healthcare Fraud Defense Attorneys',
-      title_tag='Houston Healthcare Fraud Defense Lawyer | Medicare & Medicaid Fraud | PinkDefense'),
+      title_tag='Houston Healthcare Fraud Defense Lawyer | PinkDefense'),
 ]
