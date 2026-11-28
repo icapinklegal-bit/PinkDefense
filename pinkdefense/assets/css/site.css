@@ -73,6 +73,10 @@ p{margin:0 0 1em}
   linear-gradient(180deg,rgba(28,4,6,.6) 0%,rgba(28,4,6,0) 35%)}
 .page-top::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:90px;background:linear-gradient(180deg,rgba(251,247,247,0),var(--paper))}
 .page-top>*:not(.skip){position:relative;z-index:2}
+/* Header (and its dropdowns) always sits above the hero title */
+.page-top>header.site-head,.home-top>header.site-head{z-index:50}
+.nav .sub{background:#1C0406 !important;opacity:1}
+.nav li:hover>.sub::before{content:"";position:absolute;left:0;right:0;top:-14px;height:14px}
 .page-top .affil,.home-top .affil{background:transparent;border-bottom:1px solid rgba(255,255,255,.12)}
 .home-top{position:relative;color:#fff;min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
 .home-top::before{content:"";position:absolute;inset:0;background:
