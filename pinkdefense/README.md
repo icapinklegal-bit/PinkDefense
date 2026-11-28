@@ -18,9 +18,12 @@ A static site with 260 pages, ready for GitHub and Vercel. There's no build step
 - [ ] **Video.** The video embeds were removed. When the new video is ready, it can go on the home page and the Videos page.
 - [ ] **Analytics / GTM.** Set it in `_build/gen.py` (`ANALYTICS`) and rebuild.
 
+## Caching
+Every CSS, JS and image link carries a `?v=` fingerprint that changes when the file changes, so visitors get new styles and photos the moment you deploy. Assets are cached for a year; pages always revalidate. Always rebuild with `gen.py` after editing anything in `_build/static/`.
+
 ## Files removed in this update
 If you upload through the GitHub website, old files are not deleted automatically. Delete these from the repo:
-- `assets/img/logo.svg`, `assets/img/favicon.svg`, `assets/img/og-image.svg`, `assets/img/houston-skyline.svg`
+- `assets/img/logo.svg`, `assets/img/favicon.svg`, `assets/img/og-image.svg`, `assets/img/houston-skyline.svg`, `assets/img/houston-skyline-2200.jpg`
 - `white-collar-crimes/health-care-fraud/` (now redirects to `/healthcare-fraud/`)
 
 ## What's in it

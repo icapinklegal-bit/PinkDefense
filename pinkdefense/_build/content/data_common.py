@@ -203,9 +203,25 @@ ATTYS = [
 # Never show a review that mentions Clement B. Pink.
 REVIEWS = [r for r in REVIEWS if 'clement' not in (r[0] + ' ' + r[1]).lower()]
 
-def photo(local, remote, ini, cls='ph'):
-    fb = f' data-fallback="{remote}"' if remote else ' data-fallback=""'
-    return f'<div class="{cls}"><span class="mono" aria-hidden="true">{ini}</span><img src="{local}"{fb} alt="" loading="lazy"></div>'
+def photo(local, remote, ini, cls='ph', eager=False):
+    """Local photo (WebP + JPG) -> remote fallback -> monogram. Fallback logic is inline so it
+    works even if an error fires before site.js runs."""
+    import os
+    static = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'static')
+    has_local = os.path.exists(os.path.join(static, local.lstrip('/')))
+    webp = local[:-4] + '.webp'
+    has_webp = has_local and os.path.exists(os.path.join(static, webp.lstrip('/')))
+    src = local if has_local else (remote or '')
+    if not src:
+        return f'<div class="{cls}"><span class="mono" aria-hidden="true">{ini}</span></div>'
+    fb = remote if (has_local and remote) else ''
+    onerr = ("var p=this.parentNode;if(p.tagName==='PICTURE'){p.querySelectorAll('source').forEach(function(s){s.remove()});}"
+             "var f=this.getAttribute('data-fallback');if(f){this.setAttribute('data-fallback','');this.src=f;}else{this.style.display='none';}")
+    img = (f'<img src="{src}" data-fallback="{fb}" alt="" width="600" height="600" decoding="async" '
+           f'loading="{"eager" if eager else "lazy"}" onerror="{onerr}">')
+    if has_webp:
+        img = f'<picture><source srcset="{webp}" type="image/webp">{img}</picture>'
+    return f'<div class="{cls}"><span class="mono" aria-hidden="true">{ini}</span>{img}</div>'
 
 def atty_card(a):
     name, role, page, local, remote, ini, blurb = a

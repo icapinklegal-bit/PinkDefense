@@ -325,6 +325,8 @@ def head(p, crumbs):
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="preload" as="image" type="image/webp" href="/assets/img/houston-skyline-1200.webp" media="(max-width:760px)" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" href="/assets/img/houston-skyline-2000.webp" media="(min-width:761px)" fetchpriority="high">
 <link rel="stylesheet" href="/assets/css/site.css">
 {ANALYTICS}
 <script type="application/ld+json">{page_schema(p, crumbs)}</script>
@@ -445,9 +447,11 @@ def render_interior(p):
     cta = '' if p['path'] in ('contact', 'thank-you') else f'<div class="cta-row"><a class="btn btn-ghost" href="/contact/">Request Your Free Consultation</a></div>'
     return f'''{head(p, crumbs)}
 <body>
+<div class="page-top">
 {header(p['path'])}
-<main id="main">
 <section class="hero hero-int"><div class="container"><h1>{esc(p.get('h1', p['title']))}</h1>{cta}</div></section>
+</div>
+<main id="main">
 <div class="container">{cr}{layout}</div>
 </main>
 {footer()}
@@ -565,10 +569,26 @@ def main():
     import llms
     write(os.path.join(OUT, 'llms.txt'), llms.short(globals()))
     write(os.path.join(OUT, 'llms-full.txt'), llms.full(globals()))
+    # Cache busting: every /assets/ URL gets ?v=<content hash>, so a new upload is picked up
+    # immediately by every browser while unchanged files stay cached.
+    import hashlib
+    ASSET_RX = re.compile(r'(/assets/[A-Za-z0-9_./-]+\.(?:css|js|png|jpe?g|webp|svg|ico|gif))(\?v=[0-9a-f]+)?')
+    def ver(m):
+        fp = os.path.join(OUT, m.group(1).lstrip('/'))
+        if not os.path.exists(fp): return m.group(1)
+        return m.group(1) + '?v=' + hashlib.md5(open(fp, 'rb').read()).hexdigest()[:10]
+    for root, dirs, files in os.walk(OUT):
+        dirs[:] = [d for d in dirs if d not in ('_build', '.git')]
+        for fn in files:
+            if fn.endswith(('.html', '.css')):
+                fp = os.path.join(root, fn); t = open(fp, encoding='utf-8').read()
+                t2 = ASSET_RX.sub(ver, t)
+                if t2 != t: open(fp, 'w', encoding='utf-8').write(t2)
     # vercel.json
     vj = {'cleanUrls': True, 'trailingSlash': True,
           'redirects': [{'source': s, 'destination': d, 'permanent': True} for s, d in C.REDIRECTS],
-          'headers': [{'source': '/assets/(.*)', 'headers': [{'key': 'Cache-Control', 'value': 'public, max-age=604800'}]},
+          'headers': [{'source': '/assets/(.*)', 'headers': [{'key': 'Cache-Control', 'value': 'public, max-age=31536000, immutable'}]},
+                      {'source': '/((?!assets/).*)', 'headers': [{'key': 'Cache-Control', 'value': 'public, max-age=0, must-revalidate'}]},
                       {'source': '/(.*)', 'headers': [{'key': 'X-Content-Type-Options', 'value': 'nosniff'},
                                                       {'key': 'Referrer-Policy', 'value': 'strict-origin-when-cross-origin'},
                                                       {'key': 'X-Frame-Options', 'value': 'SAMEORIGIN'}]}]}

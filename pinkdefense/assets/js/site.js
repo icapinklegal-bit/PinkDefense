@@ -11,12 +11,6 @@
     qs[0].classList.add('on');dots.children[0].classList.add('on');
     t=setInterval(function(){show(i+1);},7000);
   });
-  // attorney photos: local file -> remote fallback -> monogram
-  document.querySelectorAll('img[data-fallback]').forEach(function(img){
-    function fail(){var f=img.getAttribute('data-fallback');if(f){img.removeAttribute('data-fallback');img.src=f;}else{img.style.display='none';}}
-    img.addEventListener('error',fail);
-    if(img.complete&&img.naturalWidth===0)fail();
-  });
   // form: stamp source page
   document.querySelectorAll('form.form').forEach(function(f){var p=f.querySelector('input[name=page]');if(p)p.value=location.href;});
 })();

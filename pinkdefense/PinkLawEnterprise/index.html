@@ -7,13 +7,13 @@
 <meta name="description" content="Three generations of trial attorneys. Choose the Pink Law Enterprise division for your legal needs: criminal defense, personal injury, or business law. Call (832) 979-0882.">
 <link rel="canonical" href="https://www.pinkdefensegroup.com/PinkLawEnterprise">
 <meta property="og:title" content="Pink Law Enterprise | Houston &amp; Fort Bend Attorneys">
-<meta property="og:image" content="https://www.pinkdefensegroup.com/assets/img/og-image.png">
+<meta property="og:image" content="https://www.pinkdefensegroup.com/assets/img/og-image.png?v=27bded8e36">
 <meta property="og:description" content="Criminal Defense · Personal Injury · Business Law">
 <meta property="og:url" content="https://www.pinkdefensegroup.com/PinkLawEnterprise">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#1C0406">
-<link rel="icon" href="/assets/img/favicon-32.png" type="image/png" sizes="32x32">
-<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="icon" href="/assets/img/favicon-32.png?v=dad5fcacac" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png?v=ae9f5aa3a9">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
@@ -140,16 +140,27 @@
   footer p+p{margin-top:8px}
 
   /* Houston skyline, like the main site */
-  .skyline{position:absolute;left:0;right:0;bottom:0;height:260px;z-index:0;pointer-events:none;opacity:.6;
-    background:linear-gradient(180deg,#3B070C 0%,rgba(59,7,12,.55) 45%,rgba(28,4,6,.35) 100%),url(/assets/img/houston-skyline-1200.jpg) center 40%/cover no-repeat}
 
   .rise{opacity:0;transform:translateY(8px);animation:rise .5s ease forwards}
   @keyframes rise{to{opacity:1;transform:none}}
   @media (prefers-reduced-motion:reduce){.rise{animation:none;opacity:1;transform:none}}
   @media (min-width:700px){.wrap{padding-top:48px}.logo img{height:68px}}
+
+  /* Full Houston skyline behind the whole page */
+  body{background:#1C0406 !important}
+  body::after{content:"";position:fixed;inset:0;z-index:-2;
+    background:url(/assets/img/houston-skyline-1200.jpg?v=cc570da4f0) center 35%/cover no-repeat;
+    background:image-set(url(/assets/img/houston-skyline-1200.webp?v=e405a916af) type("image/webp"),url(/assets/img/houston-skyline-1200.jpg?v=cc570da4f0) type("image/jpeg")) center 35%/cover no-repeat}
+  body{position:relative;z-index:0}
+  body::before{z-index:-1}
+  .page-shade{position:fixed;inset:0;z-index:-1;pointer-events:none;
+    background:linear-gradient(180deg,rgba(28,4,6,.55) 0%,rgba(28,4,6,.72) 40%,rgba(28,4,6,.88) 100%)}
+  .item{background:rgba(28,4,6,.55) !important;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+  .item.feature{background:rgba(153,21,30,.45) !important}
+  .topbar{background:rgba(20,12,14,.7) !important}
 </style>
 </head>
-<body>
+<body><div class="page-shade" aria-hidden="true"></div>
 
 <div class="topbar">Houston · Harris County · Fort Bend County</div>
 
@@ -158,7 +169,7 @@
   <!-- Brand -->
   <header class="brand rise">
     <a class="logo" href="/" aria-label="PinkDefense home">
-      <img src="/assets/img/logo-emblem.png" alt="PinkDefense, Houston and Fort Bend attorneys" width="190" height="256"
+      <img src="/assets/img/logo-emblem.png?v=72293f16b3" alt="PinkDefense, Houston and Fort Bend attorneys" width="190" height="256"
            onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
       <div class="wordmark">Pink<span>Defense</span></div>
     </a>
@@ -232,7 +243,7 @@
 </main>
 
 <!-- Houston skyline photo -->
-<div class="skyline" aria-hidden="true"></div>
+
 
 <script>
   document.getElementById('yr').textContent = new Date().getFullYear();

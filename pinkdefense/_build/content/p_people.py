@@ -6,7 +6,7 @@ SITE = None  # person schema urls filled relative
 def bio_html(a_index, body_html, tagline=''):
     name, role, page, local, remote, ini, blurb = C.ATTYS[a_index]
     tg = f'<p class="tagline">{tagline}</p>' if tagline else ''
-    return (f'<div class="bio-head" style="margin-top:24px">{C.photo(local, remote, ini)}'
+    return (f'<div class="bio-head" style="margin-top:24px">{C.photo(local, remote, ini, eager=True)}'
             f'<div><h2 style="margin-top:0;border:0">{name}</h2><div class="atty" style="text-align:left"><span class="role">{role}</span></div>{tg}'
             f'<p><a class="btn btn-grad" href="tel:+18329790882">Call (832) 979-0882</a></p></div></div>')
 
