@@ -115,6 +115,9 @@ def md(text):
         line = raw.strip()
         if not line:
             flush(); continue
+        m = re.match(r'^\{\{fig:([a-z0-9-]+)\}\}$', line)
+        if m:
+            flush(); out.append(C.FIGS[m.group(1)]); continue
         m = re.match(r'^(#{2,3}) (.+)$', line)
         if m:
             flush(); lvl = len(m.group(1)); t = m.group(2); plain = re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', t); sid = slugify(plain)
@@ -218,7 +221,7 @@ def footer():
    <p>{FIRM} is the Houston trial practice of Ishmael G. A. Pink, defending people accused of crimes in Harris County, Fort Bend County, and Texas federal courts. For personal injury, visit {INJURY_A}. For business matters, visit {BUSINESS_A}. {AFFIL_H}.</p>
   </div>
   <div><h3>Practice Areas</h3><ul>{pa}</ul></div>
-  <div><h3>The Firm</h3><ul><li><a href="/about/">About {FIRM}</a></li><li><a href="/attorneys/">Our Attorneys</a></li><li><a href="/locations/">Locations We Serve</a></li><li><a href="/case-results/">Case Results</a></li><li><a href="/testimonials/">Client Reviews</a></li><li><a href="/frequently-asked-question-faq/">FAQ</a></li><li><a href="/resources/">Resources</a></li><li><a href="/site-map/">Site Map</a></li><li><a href="/other-practices/">Other Practices</a></li><li>{INJURY_A}</li><li>{BUSINESS_A}</li></ul></div>
+  <div><h3>The Firm</h3><ul><li><a href="/about/">About {FIRM}</a></li><li><a href="/attorneys/">Our Attorneys</a></li><li><a href="/attorneys/walter-j-pink/">Founder Walter J. Pink</a></li><li><a href="/locations/">Locations We Serve</a></li><li><a href="/case-results/">Case Results</a></li><li><a href="/testimonials/">Client Reviews</a></li><li><a href="/frequently-asked-question-faq/">FAQ</a></li><li><a href="/resources/">Resources</a></li><li><a href="/site-map/">Site Map</a></li><li><a href="/other-practices/">Other Practices</a></li><li>{INJURY_A}</li><li>{BUSINESS_A}</li></ul></div>
   <div><h3>Contact</h3>
    <address style="font-style:normal"><strong>{FIRM}</strong><br>{STREET}, {SUITE}<br>{CITY}, {REGION} {ZIP}</address>
    <p style="margin:8px 0">Call or text: <a href="tel:{TEL}">{PHONE}</a><br><a href="{SMS}">Text an attorney now</a><br>Email: <a href="mailto:{EMAIL}">{EMAIL}</a></p>
@@ -237,6 +240,7 @@ def footer():
 
 # ---------- structured data ----------
 ORG_ID = SITE_URL + '/#organization'
+WALTER_ID = SITE_URL + '/attorneys/walter-j-pink/#person'
 
 def org_node():
     return {
@@ -254,17 +258,18 @@ def org_node():
                       [{'@type': 'City', 'name': f'{a}, TX'} for a in ['Sugar Land', 'Missouri City', 'Richmond', 'Rosenberg', 'Stafford', 'Katy', 'Fulshear', 'Needville']],
         'knowsAbout': ['Criminal defense', 'DWI defense', 'Drug crime defense', 'Family violence defense', 'White-collar crime', 'Healthcare fraud defense',
                        'Federal criminal defense', 'Expunction and nondisclosure', 'Sex crime defense', 'Weapons charges', 'Theft and fraud defense'],
-        'founder': {'@id': SITE_URL + '/attorneys/ishmael-pink/#person'},
+        'founder': {'@type': 'Person', '@id': WALTER_ID, 'name': 'Walter Jerome Pink', 'alternateName': 'Walter J. Pink',
+                    'jobTitle': 'Founder', 'deathDate': '2005', 'url': SITE_URL + '/attorneys/walter-j-pink/', 'sameAs': C.SAME_AS['walter']},
         'employee': [
-            {'@type': 'Person', '@id': SITE_URL + '/attorneys/ishmael-pink/#person', 'name': 'Ishmael Gabriel Ali Pink', 'jobTitle': 'Managing Partner',
-             'url': SITE_URL + '/attorneys/ishmael-pink/', 'sameAs': C.SAME_AS['ishmael']},
-            {'@type': 'Person', '@id': SITE_URL + '/attorneys/augustin-t-pink/#person', 'name': 'Augustin Tyrone Pink', 'jobTitle': 'Partner',
+            {'@type': 'Person', '@id': SITE_URL + '/attorneys/ishmael-pink/#person', 'name': 'Ishmael Gabriel Ali Pink', 'jobTitle': 'Principal',
+             'url': SITE_URL + '/attorneys/ishmael-pink/', 'sameAs': C.SAME_AS['ishmael'], 'subjectOf': C.PRESS_ISHMAEL},
+            {'@type': 'Person', '@id': SITE_URL + '/attorneys/augustin-t-pink/#person', 'name': 'Augustin Tyrone Pink', 'jobTitle': 'Managing Attorney',
              'url': SITE_URL + '/attorneys/augustin-t-pink/', 'sameAs': C.SAME_AS['augustin']},
-            {'@type': 'Person', '@id': SITE_URL + '/#clement-b-pink', 'name': 'Clement Bernard Pink', 'alternateName': 'Clement B. Pink',
-             'jobTitle': 'Partner', 'sameAs': C.SAME_AS['clement']},
+            {'@type': 'Person', '@id': SITE_URL + '/attorneys/clement-b-pink/#person', 'name': 'Clement Bernard Pink', 'alternateName': 'Clement B. Pink',
+             'jobTitle': 'Special Counsel', 'url': SITE_URL + '/attorneys/clement-b-pink/', 'sameAs': C.SAME_AS['clement']},
             {'@id': SITE_URL + '/attorneys/ikenna-okoro/#person'}, {'@id': SITE_URL + '/attorneys/femi-aborisade/#person'}],
         'memberOf': [{'@type': 'LegalService', 'name': 'Walter J. Pink & Associates, PC', 'url': 'https://walterjpink.com/', 'sameAs': C.SAME_AS['wjp'],
-                      'telephone': '+17136646651', 'address': ADDR_ONE},
+                      'telephone': '+17136646651', 'address': ADDR_ONE, 'foundingDate': '1972', 'founder': {'@id': WALTER_ID}, 'subjectOf': C.PRESS},
                      {'@type': 'Organization', 'name': 'Pink Law Enterprises'}],
         'sameAs': ['https://walterjpink.com/', YT_CHANNEL, INJURY_URL, BUSINESS_URL],
         'slogan': AFFIL,
@@ -298,7 +303,8 @@ def page_schema(p, crumbs):
                   'acceptedAnswer': {'@type': 'Answer', 'text': re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', a)}} for q, a in p['faq']]})
     if p.get('person'):
         pr = dict(p['person']); pr['url'] = absu(p['path']); pr['@id'] = absu(p['path']) + '#person'
-        g.append(pr | {'@type': 'Person', 'worksFor': {'@id': ORG_ID}, 'affiliation': [{'@type': 'Organization', 'name': 'Walter J. Pink & Associates, PC'}, {'@type': 'Organization', 'name': 'Pink Law Enterprises'}]})
+        rel = {'worksFor': {'@id': ORG_ID}} if not pr.get('deathDate') else {}
+        g.append({'@type': 'Person'} | pr | rel | {'@type': 'Person', 'affiliation': [{'@type': 'Organization', 'name': 'Walter J. Pink & Associates, PC'}, {'@type': 'Organization', 'name': 'Pink Law Enterprises'}]})
         g[2]['mainEntity'] = {'@id': pr['@id']}
     return json.dumps({'@context': 'https://schema.org', '@graph': g}, ensure_ascii=False)
 
@@ -383,8 +389,8 @@ def penalty_table(levels):
 def special_html(p):
     if p.get('html_fn'): return p['html_fn']()
     if p.get('team'):
-        return ('<p>PinkDefense brings together three generations of Pink family trial lawyers and of counsel attorneys with backgrounds in government, energy and litigation.</p>'
-                '<div class="grid g2">' + ''.join(C.atty_card(a) for a in C.ATTYS) + '</div>')
+        return ('<p>PinkDefense brings together three generations of Pink family trial lawyers, beginning with founder <a href="/attorneys/walter-j-pink/">Walter J. Pink</a> in 1972, and of counsel attorneys with backgrounds in government, energy and litigation.</p>'
+                + C.team_html())
     if p.get('videos'):
         return ('<p>Our video library is in production. New videos on Texas criminal defense, DWI, and what to expect after an arrest will be posted here soon.</p>'
                 '<p>Until then, these guides answer the questions we hear most:</p>'
@@ -442,9 +448,9 @@ def build_body(p):
         extra += '<h2 id="faq">Frequently Asked Questions</h2><div class="faq">' + ''.join(
             f'<details><summary>{esc(q)}</summary><div>{md(a)[0]}</div></details>' for q, a in p['faq']) + '</div>'
         heads.append(('faq', 'Frequently Asked Questions'))
-    if kind in ('criminal', 'pi', 'civil', 'info') and p['path'] not in ('contact', 'thank-you'):
+    if kind in ('criminal', 'pi', 'civil', 'info') and p['path'] not in ('contact', 'thank-you') and not p.get('no_callout'):
         extra += f'''<div class="callout"><h3>Talk With a Houston Attorney Today</h3><p>Whether your case is in Harris County, Fort Bend County, or federal court, an early conversation can protect your options. Call or <a href="{SMS}">text an attorney</a> at <a href="tel:{TEL}">{PHONE}</a>, email <a href="mailto:{EMAIL}">{EMAIL}</a>, or use the consultation form on this page.</p></div>'''
-    sib = siblings(p) if not p.get('hub') else []
+    sib = siblings(p) if not (p.get('hub') or p.get('no_related')) else []
     if sib:
         extra += '<h2 id="related">Related Topics</h2><ul class="related">' + ''.join(f'<li><a href="{url(s["path"])}">{esc(s["title"])}</a></li>' for s in sib) + '</ul>'
     toc = ''
@@ -486,7 +492,7 @@ def render_home(p):
     quotes = ''.join(f'<blockquote class="quote"><p class="q">&ldquo;{esc(r[1])}&rdquo;</p><cite>{esc(r[0])}, Google review</cite></blockquote>' for r in C.REVIEWS[:8])
     res = ''.join(f'<div class="result-card"><p class="verdict">{esc(r[1])}</p><p><b>Matter:</b> {esc(r[0])}</p>{f"<p><b>Detail:</b> {esc(r[2])}</p>" if r[2] else ""}</div>' for r in C.RESULTS[:6])
     pas = ''.join(f'<a class="card pa-card" href="{h}"><h3>{esc(t)}</h3><p>{esc(d)}</p><span class="more">Learn more &rarr;</span></a>' for h, t, d in C.HOME_PRACTICE)
-    team = ''.join(C.atty_card(a) for a in C.ATTYS)
+    team = C.team_html()
     city_pages = {'Sugar Land': 'sugar-land', 'Missouri City': 'missouri-city', 'Richmond': 'richmond', 'Rosenberg': 'rosenberg',
                   'Stafford': 'stafford', 'Katy': 'katy', 'Fulshear': 'fulshear', 'Pearland': 'pearland', 'Bellaire': 'bellaire',
                   'Pasadena': 'pasadena', 'Galleria / Uptown': 'galleria-uptown'}
@@ -534,7 +540,7 @@ def render_home(p):
 
 <section class="section"><div class="container">
  <div class="sec-title"><h2>Our Attorneys</h2></div>
- <div class="grid g3">{team}</div>
+ {team}
 </div></section>
 
 <section class="section section-dark"><div class="container">

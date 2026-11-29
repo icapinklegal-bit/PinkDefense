@@ -7,7 +7,7 @@ HOME_FAQ = [
     ('Do you handle cases in both Harris County and Fort Bend County?',
      'Yes. We regularly appear at the Harris County Criminal Justice Center in downtown Houston and the Fort Bend County Justice Center in Richmond, as well as municipal courts in Houston, Sugar Land, Missouri City, Stafford, Rosenberg and Katy, and federal court in the Southern District of Texas.'),
     ('How is PinkDefense related to Walter J. Pink & Associates?',
-     'PinkDefense is an affiliate of Walter J. Pink & Associates, PC and Pink Law Enterprises, the Pink family of firms founded by civil rights attorney Walter Jerome Pink more than 50 years ago.'),
+     'PinkDefense is an affiliate of Walter J. Pink & Associates, PC and Pink Law Enterprises, the Pink family of firms founded in 1972 by civil rights attorney [Walter Jerome Pink](/attorneys/walter-j-pink/).'),
     ('How much does a criminal defense lawyer cost?',
      'For most criminal cases we quote a flat fee after a free consultation, so you know the cost up front. The fee depends on the charge, the county, and whether the case is likely to go to trial.'),
     ('What should I do right after an arrest?',
@@ -46,6 +46,7 @@ Technology is useless without the instincts to wield it. Our firm doesn't guess 
 
 What began over five decades ago continues today as a living, three-generation commitment to the defense of the accused:
 
+- **First Generation:** [Walter J. Pink](/attorneys/walter-j-pink/), Founder
 - **Second Generation:** Augustin T. Pink & Clement B. Pink
 - **Third Generation:** Ishmael G.A. Pink
 
@@ -90,15 +91,26 @@ PinkDefense defends people accused of crimes in Houston, Harris County, Sugar La
 ABOUT_BODY = """
 PinkDefense is the Houston criminal defense practice of attorney Ishmael G. A. Pink and an affiliate of Walter J. Pink & Associates, PC and Pink Law Enterprises. We defend clients in state and federal court and in white-collar investigations across Harris County and Fort Bend County. Personal injury matters are handled through [PinkInjuryGroup.com](https://www.pinkinjurygroup.com/), and business and transactional matters through [PinkBusinessGroup.com](https://www.pinkbusinessgroup.com/).
 
-## The Legacy of Walter Jerome Pink
-Our story begins with Walter Jerome Pink, a civil rights activist and heavyweight boxer once known in the ring as "The Tobasco Kid." While working as a college professor at age 28, he watched a student arrested unlawfully and saw his wife, Betty Pink, face discrimination. He decided the most effective way to fight injustice was inside the courtroom.
+## Our History: Founded in 1972 by Walter J. Pink
+{{fig:wjp-portrait}}
+Our story begins with [Walter Jerome Pink](/attorneys/walter-j-pink/), a native Houstonian who grew up in the Cuney Homes public housing project in the Third Ward and boxed as a young man under the name "Kid Tabasco." He earned bachelor's and master's degrees in history and government at Texas Southern University, won a scholarship to The Johns Hopkins University, and became a college professor of history, including at Southern University in Baton Rouge.
 
-Over more than 30 years of practice he handled more than 20,000 criminal cases, tried more than 600 criminal trials, and received formal recognition from the Texas Senate. The firm he founded in 1972 became a multi-generational Houston institution.
+In the 1960s he marched in Dr. Martin Luther King Jr.'s nonviolent demonstrations and sit-ins. In 1969, after state police beat and tear-gassed students on his campus, he told his class that the courtroom, not violence, was where the fight for justice could be won, and he promised to resign and start law school that September. He kept that promise. He graduated cum laude and second in his class in May 1972, was licensed that year, and opened the practice that became Walter J. Pink & Associates.
+
+## A Firm Built in the Courtroom
+Over more than 30 years of practice he handled more than 20,000 criminal cases, tried more than 600 criminal trials, and received formal recognition from the Texas Senate. In 1979 alone he won 20 not-guilty verdicts, and in the first five months of 1981 he tried 23 jury trials. He defended clients in Texas and in ten other states, and in federal court, from capital murder to traffic cases.
+
+He made a special cause of the poor and the overlooked. He traveled to the Rio Grande Valley to defend people who could not afford a lawyer, handled much of his criminal work pro bono, and was jailed for contempt more than once while standing up for a client. In 1988 the Texas Court of Criminal Appeals set aside one of those contempt judgments. Opponents called him "Houdini" for winning cases that looked open and shut. His rule was simple: never compromise a client's rights for the State, the court, politics, or public pressure.
+
+{{fig:wjp-forceful}}
+
+Walter J. Pink died in 2005. The firm he founded became a multi-generational Houston institution, and the standard he set still guides every case we take. [Read his full story](/attorneys/walter-j-pink/).
 
 ## Three Generations
-- **Augustin T. Pink**, his son, has practiced since 1992 and leads criminal defense strategy, with more than 30 years in Texas and federal courts and matters handled in Africa and South America.
-- **Clement B. Pink**, his son, focuses on civil litigation and personal injury and has secured more than $25 million in settlements for clients.
-- **Ishmael G. A. Pink**, his grandson and a two-time University of Texas graduate, is the Managing Partner of PinkDefense and carries the family's trial-first approach into criminal and white-collar defense.
+- **[Walter J. Pink](/attorneys/walter-j-pink/)**, Founder [d. 2005], opened the firm in 1972 after careers as a prizefighter, professor, and civil rights activist.
+- **[Augustin T. Pink](/attorneys/augustin-t-pink/)**, his son and the firm's Managing Attorney, has practiced since 1992 and leads criminal defense strategy, with more than 30 years in Texas and federal courts and matters handled in Africa and South America.
+- **[Clement B. Pink](/attorneys/clement-b-pink/)**, his son and Special Counsel, focuses on civil litigation and personal injury and has secured more than $25 million in settlements for clients.
+- **[Ishmael G. A. Pink](/attorneys/ishmael-pink/)**, his grandson and a two-time University of Texas graduate, is the Principal of PinkDefense and carries the family's trial-first approach into criminal and white-collar defense.
 
 ## What We Handle
 - Criminal defense: felonies and misdemeanors, DWI, drug, violent crime, family violence, weapons, sex offenses, federal charges, expunctions and appeals.
@@ -137,11 +149,11 @@ PAGES = [
       body=HOME_BODY, faq=HOME_FAQ, kind='home'),
     P('practice-areas', 'Criminal Defense Practice Areas', 'Houston and Fort Bend criminal defense practice areas: DWI, drugs, assault, family violence, healthcare fraud, theft, white-collar and federal crimes.',
       body=PRACTICE_BODY, kind='info', h1='Houston & Fort Bend Criminal Defense'),
-    P('about', 'About PinkDefense', 'PinkDefense is a Houston law practice and affiliate of Walter J. Pink & Associates, PC and Pink Law Enterprises, continuing a 50-year Pink family legacy in Texas courts.',
+    P('about', 'About PinkDefense', 'PinkDefense continues the Houston legacy of Walter J. Pink, who founded Walter J. Pink & Associates in 1972: three generations of Pink trial lawyers in Texas courts.',
       body=ABOUT_BODY, kind='info', schema_type='AboutPage'),
     P('why-us', 'Why Choose PinkDefense', 'Why Houston and Fort Bend County clients choose PinkDefense: trial-ready preparation, a 50-year family track record, and flat-fee criminal defense.',
       body=WHY_BODY, kind='info'),
-    P('attorneys', 'Our Attorneys', 'Meet the attorneys of PinkDefense: Ishmael G. A. Pink, Augustin T. Pink, Clement B. Pink, and of counsel Ikenna Okoro and Femi Aborisade.',
+    P('attorneys', 'Our Attorneys', 'Meet the attorneys of PinkDefense: founder Walter J. Pink, Ishmael G. A. Pink, Augustin T. Pink, Clement B. Pink, and of counsel Ikenna Okoro and Femi Aborisade.',
       html=None, body='', kind='info', team=True),
     P('case-results', 'Case Results', 'Case results from the Pink family of firms: dismissals, no-bills and reduced sentences in Houston-area courts.',
       kind='info', html_fn=results_html),

@@ -1,8 +1,8 @@
 {
  "about": {
-  "modified": "2026-11-28",
+  "modified": "2026-11-29",
   "published": "2026-11-27",
-  "sig": "2537de1b246dbf4b629ebe6d036c4ffc"
+  "sig": "28ae19d2be98bbe8d0185bcdf8cc2d7b"
  },
  "alcohol-offenses": {
   "modified": "2026-11-28",
@@ -90,14 +90,19 @@
   "sig": "2eeb80600962bf6d9158e0ef07007288"
  },
  "attorneys": {
-  "modified": "2026-11-28",
+  "modified": "2026-11-29",
   "published": "2026-11-27",
-  "sig": "604d88d9de312e0e6230e31f7e8292ae"
+  "sig": "29f13a76b8c999a1bbeafba69879eae1"
  },
  "attorneys/augustin-t-pink": {
-  "modified": "2026-11-28",
+  "modified": "2026-11-29",
   "published": "2026-11-27",
-  "sig": "4a2d5286bc99dc034237b0ce8ce8deb7"
+  "sig": "1e50e212683292974caf3b21819187eb"
+ },
+ "attorneys/clement-b-pink": {
+  "modified": "2026-11-29",
+  "published": "2026-11-29",
+  "sig": "92bee3af1439a12aa2688631de954c0c"
  },
  "attorneys/femi-aborisade": {
   "modified": "2026-11-28",
@@ -110,9 +115,14 @@
   "sig": "7e599abc726b79e74d369e466a299c1c"
  },
  "attorneys/ishmael-pink": {
-  "modified": "2026-11-28",
+  "modified": "2026-11-29",
   "published": "2026-11-27",
-  "sig": "288a73435a90f7a7739c4494a4e1a223"
+  "sig": "b7c716d39a5f8d480c3e98a407d742e4"
+ },
+ "attorneys/walter-j-pink": {
+  "modified": "2026-11-29",
+  "published": "2026-11-29",
+  "sig": "7be41deab0a424823c6ab199a4164ea2"
  },
  "case-results": {
   "modified": "2026-11-28",
@@ -665,9 +675,9 @@
   "sig": "224def6d59e9884464a29229c851a40a"
  },
  "frequently-asked-question-faq": {
-  "modified": "2026-11-28",
+  "modified": "2026-11-29",
   "published": "2026-11-27",
-  "sig": "d8797106d084e1a1fa78dac82f13b7ab"
+  "sig": "f35b9a558ad5a381cf0d56c86176371a"
  },
  "healthcare-fraud": {
   "modified": "2026-11-28",
@@ -675,9 +685,9 @@
   "sig": "d1925e3871f1ea5baa7d6a4fc95b7dfe"
  },
  "index": {
-  "modified": "2026-11-28",
+  "modified": "2026-11-29",
   "published": "2026-11-27",
-  "sig": "d958441a6879d70529b4fef6600f6af2"
+  "sig": "4c9fd56ecb7829f38419388c4ec3e7b5"
  },
  "jail-release": {
   "modified": "2026-11-28",
@@ -1345,8 +1355,8 @@
   "sig": "5869f5e10dddb22f64992e928b751b63"
  },
  "why-us": {
-  "modified": "2026-11-28",
+  "modified": "2026-11-29",
   "published": "2026-11-27",
-  "sig": "2e7af4829be7366554c583537ad5d8a4"
+  "sig": "09086cc783e98ad84e21ffe491b36364"
  }
 }

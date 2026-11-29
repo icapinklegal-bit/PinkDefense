@@ -306,3 +306,27 @@ table.pen tr:nth-child(even) td{background:var(--paper)}
 @media (max-width:760px){.head-phone a.head-text{display:none}}
 .bio-cta{display:flex;flex-wrap:wrap;gap:10px}
 .mbar a.text{background:var(--scarlet);color:#fff}
+/* team: four Pink attorneys on top, of counsel centered below */
+.team-row{grid-template-columns:repeat(4,1fr)}
+.team-row .ph,.team-oc .ph{width:170px;height:170px}
+.team-oc{grid-template-columns:repeat(2,minmax(0,1fr));max-width:calc(50% + 11px);margin:22px auto 0}
+.content .team-row{grid-template-columns:repeat(2,1fr);margin-top:22px}
+.content .team-oc{max-width:none;grid-template-columns:repeat(2,1fr)}
+@media (max-width:1000px){.team-row{grid-template-columns:repeat(2,1fr)}.team-oc{max-width:none}}
+@media (max-width:560px){.team-row,.team-oc,.content .team-row,.content .team-oc{grid-template-columns:1fr}}
+/* archive figures (Walter J. Pink) */
+.fig{margin:24px 0;display:grid;gap:12px}
+.fig-img{display:block;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fff;box-shadow:0 6px 18px rgba(28,4,6,.10);transition:transform .15s,box-shadow .15s}
+.fig-img:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(28,4,6,.16)}
+.fig-img img{display:block;width:100%;height:auto}
+.fig figcaption{grid-column:1/-1;font-size:.88rem;line-height:1.45;color:var(--muted);border-left:3px solid var(--ruby);padding-left:10px}
+.fig figcaption a{white-space:nowrap;font-weight:600}
+.fig-right{float:right;width:40%;margin:6px 0 18px 26px}
+.fig-row2{grid-template-columns:repeat(2,1fr)}
+.fig-row3{grid-template-columns:repeat(3,1fr)}
+.fig-row4{grid-template-columns:repeat(4,1fr)}
+.content h2{clear:both}
+@media (max-width:760px){.fig-right{float:none;width:auto;margin:20px 0}.fig-row3,.fig-row4{grid-template-columns:repeat(2,1fr)}}
+@media print{.fig-img{box-shadow:none}}
+.role-note{text-transform:none;letter-spacing:.02em}
+.content .back-top{clear:both}

@@ -104,7 +104,27 @@
     },
     {
       "source": "/about-houston-attorney-walter-j-pink",
-      "destination": "/about/",
+      "destination": "/attorneys/walter-j-pink/",
+      "permanent": true
+    },
+    {
+      "source": "/walter-j-pink",
+      "destination": "/attorneys/walter-j-pink/",
+      "permanent": true
+    },
+    {
+      "source": "/walter-jerome-pink",
+      "destination": "/attorneys/walter-j-pink/",
+      "permanent": true
+    },
+    {
+      "source": "/attorneys/walter-pink",
+      "destination": "/attorneys/walter-j-pink/",
+      "permanent": true
+    },
+    {
+      "source": "/founder",
+      "destination": "/attorneys/walter-j-pink/",
       "permanent": true
     },
     {
@@ -119,7 +139,7 @@
     },
     {
       "source": "/clement-b-pink",
-      "destination": "/attorneys/",
+      "destination": "/attorneys/clement-b-pink/",
       "permanent": true
     },
     {

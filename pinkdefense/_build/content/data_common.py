@@ -23,7 +23,9 @@ NAV = [
     ('/case-results/', 'Results'),
     ('/testimonials/', 'Reviews'),
     ('/attorneys/', 'Attorneys', [
+        ('/attorneys/walter-j-pink/', 'Walter J. Pink, Founder'),
         ('/attorneys/ishmael-pink/', 'Ishmael G. A. Pink'), ('/attorneys/augustin-t-pink/', 'Augustin T. Pink'),
+        ('/attorneys/clement-b-pink/', 'Clement B. Pink'),
         ('/attorneys/ikenna-okoro/', 'Ikenna Okoro, Of Counsel'), ('/attorneys/femi-aborisade/', 'Femi Aborisade, Of Counsel'),
         ('/about/', 'About the Firm')]),
     ('/contact/', 'Contact'),
@@ -178,8 +180,9 @@ REDIRECTS = [
     ('/expunctions-record-sealing/sealing-criminal-record-process-in-texas-austin-lawyer-for-sealing-records', '/expunctions-record-sealing/sealing-criminal-records/'),
     ('/dwi-dui/ignitioninterlock-scramdevice-portablealcoholmonitor', '/dwi-dui/scram-and-alcohol-monitoring/'),
     ('/theft-property-crimes/theft-by-check/forms', '/theft-property-crimes/theft-by-check/'),
-    ('/about-houston-attorney-walter-j-pink', '/about/'), ('/augustin-t-pink', '/attorneys/augustin-t-pink/'),
-    ('/ishmael-g-a-pink', '/attorneys/ishmael-pink/'), ('/clement-b-pink', '/attorneys/'), ('/faq', '/frequently-asked-question-faq/'),
+    ('/about-houston-attorney-walter-j-pink', '/attorneys/walter-j-pink/'), ('/walter-j-pink', '/attorneys/walter-j-pink/'),
+    ('/walter-jerome-pink', '/attorneys/walter-j-pink/'), ('/attorneys/walter-pink', '/attorneys/walter-j-pink/'), ('/founder', '/attorneys/walter-j-pink/'), ('/augustin-t-pink', '/attorneys/augustin-t-pink/'),
+    ('/ishmael-g-a-pink', '/attorneys/ishmael-pink/'), ('/clement-b-pink', '/attorneys/clement-b-pink/'), ('/faq', '/frequently-asked-question-faq/'),
     ('/review-us', '/testimonials/'), ('/llms-info', '/llms.txt'),
     ('/business-litigation', 'https://www.pinkbusinessgroup.com/'), ('/business-litigation/:path*', 'https://www.pinkbusinessgroup.com/'),
     ('/personal-injury', 'https://www.pinkinjurygroup.com/'), ('/personal-injury/:path*', 'https://www.pinkinjurygroup.com/'),
@@ -188,17 +191,23 @@ REDIRECTS = [
 
 # Attorneys: (name, role, page or None, local photo, remote fallback photo, initials, blurb)
 ATTYS = [
-    ('Ishmael G. A. Pink', 'Managing Partner', '/attorneys/ishmael-pink/', '/assets/img/team/ishmael-pink.jpg', '', 'IP',
+    ('Walter J. Pink', 'Founder [d. 2005]', '/attorneys/walter-j-pink/', '/assets/img/team/walter-j-pink.jpg', '', 'WP',
+     'Founded the family practice in 1972. Civil rights advocate, educator, and trial lawyer to Houston for more than three decades.'),
+    ('Ishmael G. A. Pink', 'Principal', '/attorneys/ishmael-pink/', '/assets/img/team/ishmael-pink.jpg', '', 'IP',
      'Trial attorney focused on white-collar and criminal defense in state and federal court.'),
-    ('Augustin T. Pink', 'Partner', '/attorneys/augustin-t-pink/', '/assets/img/team/augustin-t-pink.jpg', '', 'AP',
+    ('Augustin T. Pink', 'Managing Attorney', '/attorneys/augustin-t-pink/', '/assets/img/team/augustin-t-pink.jpg', '', 'AP',
      'Lead Criminal Defense & Trial Strategist. Licensed in 1992, with 34 years in Texas and federal courtrooms.'),
-    ('Clement B. Pink', 'Partner', None, '/assets/img/team/clement-b-pink.jpg',
+    ('Clement B. Pink', 'Special Counsel', '/attorneys/clement-b-pink/', '/assets/img/team/clement-b-pink.jpg',
      'https://walterjpink.com/wp-content/uploads/2024/07/Clement-B.-Pink.jpg', 'CP', 'Admitted in 1998. 28 years of practice.'),
     ('Ikenna Okoro', 'Of Counsel', '/attorneys/ikenna-okoro/', '/assets/img/team/ikenna-okoro.jpg', '', 'IO',
      'Founder of Okoro Law PLLC in Austin. Texas legislative law and policy, with deep personal injury knowledge.'),
     ('Femi Aborisade', 'Of Counsel', '/attorneys/femi-aborisade/', '/assets/img/team/femi-aborisade.jpg', '', 'FA',
      'Mesquite Law Group, Houston. Personal injury and criminal defense.'),
 ]
+
+def atty(page):
+    """Look up an attorney tuple by profile URL."""
+    return next(a for a in ATTYS if a[2] == page)
 
 # Never show a review that mentions Clement B. Pink.
 REVIEWS = [r for r in REVIEWS if 'clement' not in (r[0] + ' ' + r[1]).lower()]
@@ -225,11 +234,76 @@ def photo(local, remote, ini, cls='ph', eager=False):
 
 def atty_card(a):
     name, role, page, local, remote, ini, blurb = a
-    inner = f'{photo(local, remote, ini)}<h3>{esc(name)}</h3><div class="role">{esc(role)}</div>' + (f'<p>{esc(blurb)}</p>' if blurb else '')
+    r = esc(role)
+    if ' [' in r:  # e.g. "Founder [d. 2005]": keep the date note in its written case
+        r1, r2 = r.split(' [', 1); r = f'{r1} <span class="role-note">[{r2}</span>'
+    inner = f'{photo(local, remote, ini)}<h3>{esc(name)}</h3><div class="role">{r}</div>' + (f'<p>{esc(blurb)}</p>' if blurb else '')
     if page:
         return f'<a class="card pa-card atty" href="{page}">{inner}<span class="more">View profile &rarr;</span></a>'
     return f'<div class="card atty">{inner}</div>'
 
+def team_html():
+    """Pink family attorneys on the top row (four across), of counsel centered underneath."""
+    fam = [a for a in ATTYS if a[1] != 'Of Counsel']
+    oc = [a for a in ATTYS if a[1] == 'Of Counsel']
+    return (f'<div class="grid g4 team-row">{"".join(atty_card(a) for a in fam)}</div>'
+            f'<div class="grid team-oc">{"".join(atty_card(a) for a in oc)}</div>')
+
+# ---------- Walter J. Pink archive: photographs and press, embedded with {{fig:key}} ----------
+WJP = '/assets/img/walter-j-pink/'
+WJP_DOCS = '/assets/docs/walter-j-pink/'
+_SZ = {'portrait': (1000, 1334), 'photo-2': (900, 1200), 'photo-3': (900, 1200),
+       'who-is-walter-j-pink-1': (1400, 1726), 'who-is-walter-j-pink-2': (1400, 1810), 'who-is-walter-j-pink-3': (1400, 1867),
+       'uncommon-forceful-lawyer-1': (1400, 1895), 'teamwork-leads-way-to-victory-1979-1': (1400, 1008),
+       'king-rally-speaker-1': (1400, 2052), 'perez-jury-deliberations-1': (1400, 1035), 'jury-trials-1981-1': (1400, 1885),
+       'criminal-justice-system-1981-1': (1275, 1650), 'criminal-justice-system-1981-2': (1275, 1650),
+       'criminal-justice-system-1981-3': (1275, 1650), 'criminal-justice-system-1981-4': (1275, 1650)}
+
+def _pic(key, alt):
+    w, h = _SZ[key]
+    return (f'<a class="fig-img" href="{WJP}{key}.jpg" target="_blank" rel="noopener"><picture><source srcset="{WJP}{key}.webp" type="image/webp">'
+            f'<img src="{WJP}{key}.jpg" alt="{esc(alt)}" width="{w}" height="{h}" loading="lazy" decoding="async"></picture></a>')
+
+def _fig(keys, alts, caption, pdf=None, cls='fig'):
+    imgs = ''.join(_pic(k, a) for k, a in zip(keys, alts))
+    link = f' <a href="{WJP_DOCS}{pdf}.pdf" target="_blank" rel="noopener">View PDF</a>' if pdf else ''
+    return f'<figure class="{cls}">{imgs}<figcaption>{caption}{link}</figcaption></figure>'
+
+FIGS = {
+    'wjp-portrait': _fig(['portrait'], ['Attorney Walter J. Pink holding a copy of Police Civil Liability'],
+                         'Walter J. Pink, founder of Walter J. Pink &amp; Associates', cls='fig fig-right'),
+    'wjp-forceful': _fig(['uncommon-forceful-lawyer-1'], ['Newspaper article: Pink, uncommon forceful lawyer, with photo of Walter Pink outside the Cameron County courthouse'],
+                         '&ldquo;Pink: uncommon forceful lawyer,&rdquo; by Allen Essex, Star News staff, Brownsville', 'uncommon-forceful-lawyer', cls='fig fig-right'),
+    'wjp-who': _fig(['who-is-walter-j-pink-1', 'who-is-walter-j-pink-2', 'who-is-walter-j-pink-3'],
+                    ['Who Is Attorney Walter J. Pink, page 1', 'page 2', 'page 3'],
+                    '&ldquo;Who Is Attorney Walter J. Pink and What Does He Stand For?&rdquo;', 'who-is-walter-j-pink', cls='fig fig-row3'),
+    'wjp-teamwork': _fig(['teamwork-leads-way-to-victory-1979-1'], ['Houston Forward Times article: Teamwork Leads Way to Victory'],
+                         '&ldquo;Teamwork Leads Way to Victory,&rdquo; <i>Houston Forward Times</i>, September 15, 1979', 'teamwork-leads-way-to-victory-1979'),
+    'wjp-1981': _fig(['jury-trials-1981-1'], ['Typed list of Walter J. Pink jury trials, January to June 1981'],
+                     'Jury trials, January 10 to June 4, 1981', 'jury-trials-1981', cls='fig fig-right'),
+    'wjp-perez': _fig(['perez-jury-deliberations-1'], ['Newspaper photo: defense attorney Walter Pink awaiting a jury decision at the Cameron County Courthouse'],
+                      '&ldquo;Perez jury continues deliberations,&rdquo; Cameron County Courthouse (Herald photo by Anthony Padilla)', 'perez-jury-deliberations'),
+    'wjp-king': _fig(['king-rally-speaker-1'], ['Newspaper article: Houston attorney to speak at King rally'],
+                     '&ldquo;Houston attorney to speak at King rally,&rdquo; Houma, Louisiana', 'king-rally-speaker', cls='fig fig-right'),
+    'wjp-essay': _fig(['criminal-justice-system-1981-1', 'criminal-justice-system-1981-2', 'criminal-justice-system-1981-3', 'criminal-justice-system-1981-4'],
+                      ['The Criminal Justice System, Slavery in 1981, by Walter J. Pink, page 1', 'page 2', 'page 3', 'page 4'],
+                      '&ldquo;The Criminal Justice System: Slavery in 1981,&rdquo; by Walter J. (Houdini) Pink', 'criminal-justice-system-1981', cls='fig fig-row4'),
+    'wjp-photos': _fig(['photo-2', 'photo-3'], ['Walter J. Pink with a colleague', 'Walter J. Pink with friends at an event'],
+                       'Walter J. Pink', cls='fig fig-row2'),
+}
+
+
+# Press coverage of Walter J. Pink & Associates, PC. Hidden structured data only (schema.org subjectOf).
+PRESS = [
+    {'@type': 'NewsArticle', 'headline': 'Walter J. Pink & Associates Highlights Strong Criminal Defense Representation in Houston', 'datePublished': '2026-05-13',
+     'publisher': {'@type': 'Organization', 'name': 'The Chronicle-Journal'}, 'url': 'https://www.chroniclejournal.com/online_features/press_releases/walter-j-pink-associates-highlights-strong-criminal-defense-representation-in-houston/article_37a400a5-684b-5a4b-8d51-e70808dda03c.html'},
+]
+
+# Press tied to Ishmael G. A. Pink (hidden structured data only).
+PRESS_ISHMAEL = [
+    {'@type': 'NewsArticle', 'headline': "Walter J. Pink & Associates Defends Drivers' Futures as a Houston DWI Attorney", 'datePublished': '2026-06-19',
+     'publisher': {'@type': 'Organization', 'name': 'Coastal Breeze News'}, 'url': 'https://coastalbreezenews.com/stories/walter-j-pink-associates-defends-drivers-futures-as-a-houston-dwi-attorney,32910'},
+]
 
 # Third-party profiles. Used ONLY in hidden structured data (schema.org sameAs), never shown on the page.
 SAME_AS = {
@@ -254,8 +328,11 @@ SAME_AS = {
                 'https://www.avvo.com/attorneys/77056-tx-clement-pink-52739.html',
                 'https://www.lawyers.com/houston/texas/clement-bernard-pink-1667671-a/',
                 'https://lawyers.findlaw.com/texas/houston/4684596_1/'],
+    'walter': ['https://walterjpink.com/about-houston-attorney-walter-j-pink/',
+               'https://www.legacy.com/us/obituaries/houstonchronicle/name/walter-pink-obituary?id=8568093'],
     # firm-level listings for Walter J. Pink & Associates, PC
     'wjp': ['https://walterjpink.com/',
+            'https://www.facebook.com/pinklawfirm/',
             'https://www.attorneyatlaw.com/firms/walter-j-pink-associates-pc',
             'https://walter-j-pink-associates-pc.wheree.com/',
             'https://reviews.birdeye.com/walter-j-pink-associates-177751434893398'],
