@@ -8,7 +8,7 @@ def bio_html(a_index, body_html, tagline=''):
     tg = f'<p class="tagline">{tagline}</p>' if tagline else ''
     return (f'<div class="bio-head" style="margin-top:24px">{C.photo(local, remote, ini, eager=True)}'
             f'<div><h2 style="margin-top:0;border:0">{name}</h2><div class="atty" style="text-align:left"><span class="role">{role}</span></div>{tg}'
-            f'<p><a class="btn btn-grad" href="tel:+18329790882">Call (832) 979-0882</a></p></div></div>')
+            f'<p class="bio-cta"><a class="btn btn-grad" href="tel:+18329790882">Call (832) 979-0882</a> <a class="btn btn-text" href="sms:+18329790882?&amp;body=Hi%2C%20I%20would%20like%20to%20speak%20with%20an%20attorney%20about%20a%20case.">Text an Attorney</a></p></div></div>')
 
 ISHMAEL = """
 Ishmael Gabriel Ali Pink is the Managing Partner of PinkDefense and the third generation of Pink trial lawyers in Houston. He is the son of [Augustin T. Pink](/attorneys/augustin-t-pink/), the firm's Lead Criminal Defense & Trial Strategist, and the grandson of Walter J. Pink, who founded the family practice in 1972. He is a two-time graduate of the University of Texas, where he earned both his undergraduate degree and his Juris Doctor. He grew up around Houston courtrooms and practices the way his grandfather taught the family: prepare hard and be ready to try the case.

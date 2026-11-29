@@ -34,6 +34,8 @@ INJURY_A = f'<a href="{INJURY_URL}" target="_blank" rel="noopener">PinkInjuryGro
 BUSINESS_A = f'<a href="{BUSINESS_URL}" target="_blank" rel="noopener">PinkBusinessGroup.com</a>'
 RESULTS_NOTE = 'Every case is different; a prior result does not guarantee a similar outcome. What we commit to and guarantee is relentless representation and a fight for your future.'
 FORM_ACTION = f'https://formsubmit.co/{EMAIL}'
+SMS = 'sms:' + TEL + '?&body=' + 'Hi%2C%20I%20would%20like%20to%20speak%20with%20an%20attorney%20about%20a%20case.'
+SMS_ICON = '<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" style="vertical-align:-3px;margin-right:6px"><path fill="currentColor" d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H8l-4 4V6a2 2 0 0 1 2-2z"/></svg>'
 MAP_EMBED = 'https://www.google.com/maps?q=1717+St.+James+Place+Suite+690+Houston+TX+77056&output=embed'
 MAP_LINK = 'https://www.google.com/maps/search/?api=1&query=1717+St.+James+Place+Suite+690+Houston+TX+77056'
 
@@ -152,7 +154,7 @@ def header(cur):
   <a class="logo" href="/" aria-label="{FIRM} home"><picture><source srcset="/assets/img/logo-emblem-172.webp" type="image/webp"><img src="/assets/img/logo-emblem-172.png" alt="{FIRM}, Houston and Fort Bend criminal defense attorneys" width="128" height="172"></picture></a>
   <div class="head-contact">
    <div class="head-addr">{PIN}<address style="font-style:normal">{STREET}, {SUITE}<br>{CITY}, {REGION} {ZIP}</address></div>
-   <div class="head-phone"><small>Free consultation</small><a href="tel:{TEL}">{PHONE}</a></div>
+   <div class="head-phone"><small>Call or text an attorney</small><a href="tel:{TEL}">{PHONE}</a><a class="head-text" href="{SMS}">{SMS_ICON}Text an attorney</a></div>
    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
   </div>
  </div>
@@ -179,7 +181,7 @@ def form_html(idp, dark=True):
  </fieldset>
  <button class="btn btn-grad" type="submit">Schedule a Consultation</button>
 </form>
-<p class="fine">Sending this form does not create an attorney-client relationship. Please do not include confidential details. For urgent matters call <a href="tel:{TEL}">{PHONE}</a>.</p>'''
+<p class="fine">Sending this form does not create an attorney-client relationship. Please do not include confidential details. For urgent matters call or text <a href="tel:{TEL}">{PHONE}</a>.</p>'''
 
 def review_box(seed):
     r = C.REVIEWS[seed % len(C.REVIEWS)]
@@ -200,7 +202,8 @@ def sidebar(path):
     return f'''<aside class="side" aria-label="Contact and highlights">
 <div class="side-box"><h3>Battle-Tested Since 1972</h3><div class="sub">Three generations of Pink trial lawyers</div>
 <p style="font-size:.95rem;margin:0 0 14px">Your attorney spends time on evidence, motions, negotiation and trial. AI workflows handle the paperwork that slows other firms down.</p>
-<a class="btn btn-grad" style="width:100%;text-align:center" href="tel:{TEL}">Call {PHONE}</a></div>
+<a class="btn btn-grad" style="width:100%;text-align:center" href="tel:{TEL}">Call {PHONE}</a>
+<a class="btn btn-text" style="width:100%;text-align:center;margin-top:10px" href="{SMS}">{SMS_ICON}Text an Attorney</a></div>
 <div class="side-box"><h3>Request Your Free Consultation</h3><div class="sub">Houston &amp; Fort Bend County</div>{form_html('sf')}</div>
 {review_box(seed)}
 {result_box(seed // 7)}
@@ -218,7 +221,7 @@ def footer():
   <div><h3>The Firm</h3><ul><li><a href="/about/">About {FIRM}</a></li><li><a href="/attorneys/">Our Attorneys</a></li><li><a href="/locations/">Locations We Serve</a></li><li><a href="/case-results/">Case Results</a></li><li><a href="/testimonials/">Client Reviews</a></li><li><a href="/frequently-asked-question-faq/">FAQ</a></li><li><a href="/resources/">Resources</a></li><li><a href="/site-map/">Site Map</a></li><li><a href="/other-practices/">Other Practices</a></li><li>{INJURY_A}</li><li>{BUSINESS_A}</li></ul></div>
   <div><h3>Contact</h3>
    <address style="font-style:normal"><strong>{FIRM}</strong><br>{STREET}, {SUITE}<br>{CITY}, {REGION} {ZIP}</address>
-   <p style="margin:8px 0">Phone: <a href="tel:{TEL}">{PHONE}</a><br>Email: <a href="mailto:{EMAIL}">{EMAIL}</a></p>
+   <p style="margin:8px 0">Call or text: <a href="tel:{TEL}">{PHONE}</a><br><a href="{SMS}">Text an attorney now</a><br>Email: <a href="mailto:{EMAIL}">{EMAIL}</a></p>
    <button type="button" class="map-facade" data-src="{MAP_EMBED}" onclick="var f=document.createElement('iframe');f.className='map';f.src=this.dataset.src;f.title='Map to {FIRM}';f.referrerPolicy='no-referrer-when-downgrade';f.allowFullscreen=true;this.replaceWith(f);"><b>{STREET}, {SUITE}</b><span>{CITY}, {REGION} {ZIP}</span><span class="go">Show map</span></button>
   </div>
  </div>
@@ -229,7 +232,7 @@ def footer():
   <br><a href="/disclaimer/">Disclaimer</a> &middot; <a href="/privacy-policy/">Privacy Policy</a> &middot; <a href="/terms-and-conditions/">Terms &amp; Conditions</a> &middot; <a href="/llms.txt">AI summary (llms.txt)</a>
  </div>
 </footer>
-<nav class="mbar" aria-label="Quick actions"><ul><li><a class="call" href="tel:{TEL}">Call</a></li><li><a href="/attorneys/">Attorneys</a></li><li><a href="/case-results/">Results</a></li><li><a href="/contact/">Contact</a></li></ul></nav>
+<nav class="mbar" aria-label="Quick actions"><ul><li><a class="call" href="tel:{TEL}">Call</a></li><li><a class="text" href="{SMS}">Text</a></li><li><a href="/attorneys/">Attorneys</a></li><li><a href="/contact/">Contact</a></li></ul></nav>
 <script src="/assets/js/site.js" defer></script>'''
 
 # ---------- structured data ----------
@@ -265,7 +268,7 @@ def org_node():
                      {'@type': 'Organization', 'name': 'Pink Law Enterprises'}],
         'sameAs': ['https://walterjpink.com/', YT_CHANNEL, INJURY_URL, BUSINESS_URL],
         'slogan': AFFIL,
-        'contactPoint': {'@type': 'ContactPoint', 'telephone': TEL, 'email': EMAIL, 'contactType': 'Free consultation',
+        'contactPoint': {'@type': 'ContactPoint', 'telephone': TEL, 'email': EMAIL, 'contactType': 'Free consultation (call or text)',
                          'areaServed': ['US-TX'], 'availableLanguage': ['English']},
     }
 
@@ -388,11 +391,11 @@ def special_html(p):
                 '<ul><li><a href="/texas-criminal-process/">The Texas Criminal Process</a></li><li><a href="/jail-release/">Getting Someone Out of Jail</a></li>'
                 '<li><a href="/dwi-dui/dwi-process/">What Happens After a DWI Arrest</a></li><li><a href="/healthcare-fraud/">Healthcare Fraud Investigations</a></li>'
                 '<li><a href="/expunctions-record-sealing/">Clearing Your Record</a></li><li><a href="/frequently-asked-question-faq/">Frequently Asked Questions</a></li></ul>'
-                f'<p>Prefer to talk it through? Call <a href="tel:{TEL}">{PHONE}</a>.</p>')
+                f'<p>Prefer to talk it through? Call or <a href="{SMS}">text an attorney</a> at <a href="tel:{TEL}">{PHONE}</a>.</p>')
     if p.get('contact'):
         return (f'<div class="grid g2" style="margin-top:20px"><div><h2 id="reach-us" style="margin-top:0">Reach Us</h2>'
                 f'<p><strong>{FIRM}</strong><br>{STREET}, {SUITE}<br>{CITY}, {REGION} {ZIP}</p>'
-                f'<p>Phone: <a href="tel:{TEL}">{PHONE}</a><br>Email: <a href="mailto:{EMAIL}">{EMAIL}</a></p>'
+                f'<p>Call or text: <a href="tel:{TEL}">{PHONE}</a><br><a href="{SMS}">Text an attorney now</a><br>Email: <a href="mailto:{EMAIL}">{EMAIL}</a></p>'
                 f'<p>We serve clients throughout Houston, Harris County and Fort Bend County, including Sugar Land, Missouri City, Richmond, Rosenberg, Stafford, Katy and Fulshear.</p>'
                 f'<p><a href="{MAP_LINK}" rel="noopener">Get directions</a></p>'
                 f'<iframe src="{MAP_EMBED}" title="Map to {FIRM}" loading="lazy" style="border:0;width:100%;height:280px;border-radius:6px"></iframe></div>'
@@ -440,7 +443,7 @@ def build_body(p):
             f'<details><summary>{esc(q)}</summary><div>{md(a)[0]}</div></details>' for q, a in p['faq']) + '</div>'
         heads.append(('faq', 'Frequently Asked Questions'))
     if kind in ('criminal', 'pi', 'civil', 'info') and p['path'] not in ('contact', 'thank-you'):
-        extra += f'''<div class="callout"><h3>Talk With a Houston Attorney Today</h3><p>Whether your case is in Harris County, Fort Bend County, or federal court, an early conversation can protect your options. Call <a href="tel:{TEL}">{PHONE}</a>, email <a href="mailto:{EMAIL}">{EMAIL}</a>, or use the consultation form on this page.</p></div>'''
+        extra += f'''<div class="callout"><h3>Talk With a Houston Attorney Today</h3><p>Whether your case is in Harris County, Fort Bend County, or federal court, an early conversation can protect your options. Call or <a href="{SMS}">text an attorney</a> at <a href="tel:{TEL}">{PHONE}</a>, email <a href="mailto:{EMAIL}">{EMAIL}</a>, or use the consultation form on this page.</p></div>'''
     sib = siblings(p) if not p.get('hub') else []
     if sib:
         extra += '<h2 id="related">Related Topics</h2><ul class="related">' + ''.join(f'<li><a href="{url(s["path"])}">{esc(s["title"])}</a></li>' for s in sib) + '</ul>'
@@ -499,7 +502,7 @@ def render_home(p):
 <section class="home-hero" aria-label="Introduction"><div class="container">
  <h1><span class="over">Texas Tough</span>Criminal Defense Attorneys</h1>
  <p class="lede">Three generations of Trial Attorneys. Three generations of Pink. Aggressive, trial-ready representation fighting all across Texas and the United States with our Federal Lawyers. Headquartered in Houston, Texas, in the heart of Harris County and Fort Bend County.</p>
- <div class="cta"><a class="btn btn-grad" href="#contact">Schedule a Free Consultation</a><a class="btn btn-line" href="tel:{TEL}">Call {PHONE}</a></div>
+ <div class="cta"><a class="btn btn-grad" href="#contact">Schedule a Free Consultation</a><a class="btn btn-line" href="tel:{TEL}">Call {PHONE}</a><a class="btn btn-line" href="{SMS}">{SMS_ICON}Text an Attorney</a></div>
 </div></section>
 </div>
 <main id="main">
@@ -545,7 +548,7 @@ def render_home(p):
 </div></section>
 
 <section class="section section-cream" id="contact"><div class="container" style="max-width:720px">
- <div class="sec-title"><h2>Request a Free Consultation</h2><p>Call <a href="tel:{TEL}">{PHONE}</a>, email <a href="mailto:{EMAIL}">{EMAIL}</a>, or send the form below.</p></div>
+ <div class="sec-title"><h2>Request a Free Consultation</h2><p>Call or <a href="{SMS}">text an attorney</a> at <a href="tel:{TEL}">{PHONE}</a>, email <a href="mailto:{EMAIL}">{EMAIL}</a>, or send the form below.</p></div>
  <div class="card">{form_html('hf', dark=False)}</div>
 </div></section>
 </main>
@@ -601,7 +604,7 @@ def main():
     # 404
     p404 = {'path': '404', 'title': 'Page Not Found', 'desc': 'The page you requested could not be found.', 'kind': 'page',
             'title_tag': f'Page Not Found | {FIRM}', 'no_side': True,
-            'html': f'<p>Sorry, that page does not exist. Try the <a href="/site-map/">site map</a>, go <a href="/">home</a>, or call <a href="tel:{TEL}">{PHONE}</a>.</p>'}
+            'html': f'<p>Sorry, that page does not exist. Try the <a href="/site-map/">site map</a>, go <a href="/">home</a>, or call or text <a href="tel:{TEL}">{PHONE}</a>.</p>'}
     s = render_interior(p404).replace('<meta name="robots" content="index, follow', '<meta name="robots" content="noindex, follow')
     write(os.path.join(OUT, '404.html'), s)
     # sitemap

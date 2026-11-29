@@ -152,7 +152,7 @@ PAGES = [
     P('contact', 'Contact Us', f'Contact PinkDefense at 1717 St. James Place, Suite 690, Houston, TX 77056. Call {PHONE} or email {EMAIL} for a free consultation.',
       kind='info', contact=True, schema_type='ContactPage', no_side=True),
     P('thank-you', 'Thank You', 'Thank you for contacting PinkDefense.', kind='page', no_side=True,
-      body=f'Your message was sent. An attorney or team member will contact you soon. If your matter is urgent, call [{PHONE}](tel:+18329790882).'),
+      body=f'Your message was sent. An attorney or team member will contact you soon. If your matter is urgent, call or [text an attorney](sms:+18329790882) at [{PHONE}](tel:+18329790882).'),
     P('frequently-asked-question-faq', 'Frequently Asked Questions', 'Answers to common questions about criminal defense, DWI, bonds, expunctions and fees in Houston and Fort Bend County.',
       kind='info', schema_type='FAQPage', body='Below are answers to questions we hear most often from clients in Houston, Sugar Land, Richmond and across Harris and Fort Bend Counties. For advice about your specific situation, call (832) 979-0882.',
       faq=HOME_FAQ + [
