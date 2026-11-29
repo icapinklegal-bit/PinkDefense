@@ -16,7 +16,7 @@ Ishmael Gabriel Ali Pink is the Principal of PinkDefense and the third generatio
 ## A Father and Son Defense Team
 Augustin Pink brings 34 years of command in Texas and federal courtrooms. Ishmael brings the newest generation's speed, technology, and business fluency. They work cases side by side, so clients get both: the instincts of a veteran who has earned the respect of judges, prosecutors, and peers, and the drive of a younger trial lawyer who treats every file as if it is headed to a jury.
 
-Ishmael also learned the business side of law from his uncle, [Clement B. Pink](/attorneys/clement-b-pink/), the firm's Special Counsel and a member of the Texas Bar since 1998. Working alongside Clement taught him how deals come together, how leverage is built, and how to stay steady at the table when a negotiation carries real stakes.
+Ishmael also learned the business side of law from his uncle, [Clement B. Pink](/attorneys/clement-b-pink/). Clement has been a mentor since Ishmael's first days in the office, and the two work as a nephew and uncle team. Years at his side taught Ishmael how deals come together, how leverage is built, and how to stay steady at the table when a negotiation carries real stakes.
 
 Like his father, Ishmael refuses to practice in a narrow lane. Most defense attorneys see only the criminal case. Ishmael's work spans criminal defense, white-collar investigations, complex commercial litigation, and personal injury, which gives him a wider view of how a charge threatens a client's career, business, and finances.
 
