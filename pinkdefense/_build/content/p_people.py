@@ -74,7 +74,7 @@ Augustin T. Pink works from 1717 St. James Place, Suite 690, Houston, TX 77056. 
 """
 
 OKORO = """
-Ikenna Okoro has an Of Counsel relationship with PinkLaw Enterprises. We are honored to have this relationship with Mr. Okoro, as he is an attorney of profound intelligence and integrity. Mr. Okoro is the founder of Okoro Law PLLC in Austin, Texas, a practice focused on Texas legislative law and policy, and has spent his career in and around the Texas Capitol as an attorney, government relations professional, and lobbyist. Mr. Okoro is also well-versed and highly astute in personal injury law.
+Ikenna Okoro has an Of Counsel relationship with Pink Law Enterprise. We are honored to have this relationship with Mr. Okoro, as he is an attorney of profound intelligence and integrity. Mr. Okoro is the founder of Okoro Law PLLC in Austin, Texas, a practice focused on Texas legislative law and policy, and has spent his career in and around the Texas Capitol as an attorney, government relations professional, and lobbyist. Mr. Okoro is also well-versed and highly astute in personal injury law.
 
 ## Background
 - Served for more than three years as an Assistant Parliamentarian for the Texas House of Representatives.
@@ -98,7 +98,7 @@ Please visit [OkoroLaw.com](https://www.okorolaw.com/) to learn more about Attor
 """
 
 FEMI = """
-Femi Aborisade has an Of Counsel relationship with PinkLaw Enterprises. It is our privilege to have this relationship with Mr. Aborisade; he is an attorney of high legal acumen and strong, sturdy character, as his firm, Mesquite Law Group, embodies. Mesquite Law Group is located in Houston, Texas, with a practice focused on Personal Injury and criminal defense. Mr. Aborisade is also well-versed in the areas of transactional law, real estate law, and general corporate law.
+Femi Aborisade has an Of Counsel relationship with Pink Law Enterprise. It is our privilege to have this relationship with Mr. Aborisade; he is an attorney of high legal acumen and strong, sturdy character, as his firm, Mesquite Law Group, embodies. Mesquite Law Group is located in Houston, Texas, with a practice focused on Personal Injury and criminal defense. Mr. Aborisade is also well-versed in the areas of transactional law, real estate law, and general corporate law.
 
 ## Background
 Mr. Aborisade's experience includes representing developers, utilities, and project financiers in renewable energy development projects and transactions, with a particular focus on real estate and project finance. That background in complex, document-heavy transactions gives him a practical edge in evaluating commercial and injury claims.
@@ -248,12 +248,12 @@ P('attorneys/augustin-t-pink', 'Augustin T. Pink', 'Augustin T. Pink: Managing A
   person=person('Augustin T. Pink', '/attorneys/augustin-t-pink/', 'Managing Attorney', {'alternateName': ['Augustin Tyrone Pink', 'Augustin Pink'], 'image': 'https://www.pinkdefensegroup.com/assets/img/team/augustin-t-pink.jpg', 'sameAs': C.SAME_AS['augustin'],
       'knowsAbout': ['Criminal defense', 'Federal criminal defense', 'Trial strategy', 'Violent crimes', 'DWI', 'Civil litigation', 'Personal injury'],
       'parent': {'@id': 'https://www.pinkdefensegroup.com/attorneys/walter-j-pink/#person'}, 'relatedTo': [{'@id': 'https://www.pinkdefensegroup.com/attorneys/walter-j-pink/#person'}, {'@id': 'https://www.pinkdefensegroup.com/attorneys/ishmael-pink/#person'}, {'@id': 'https://www.pinkdefensegroup.com/attorneys/clement-b-pink/#person'}]})),
-P('attorneys/ikenna-okoro', 'Ikenna Okoro', 'Ikenna Okoro, Of Counsel with PinkLaw Enterprises: founder of Okoro Law PLLC in Austin, Texas legislative law and policy attorney, and personal injury counsel.',
+P('attorneys/ikenna-okoro', 'Ikenna Okoro', 'Ikenna Okoro, Of Counsel with Pink Law Enterprise: founder of Okoro Law PLLC in Austin, Texas legislative law and policy attorney, and personal injury counsel.',
   OKORO, kind='info', cat='attorneys', h1='Ikenna Okoro: Of Counsel', schema_type='ProfilePage',
   pre_html=lambda: bio_html('/attorneys/ikenna-okoro/'),
   person=person('Ikenna Okoro', '/attorneys/ikenna-okoro/', 'Of Counsel', {'image': 'https://www.pinkdefensegroup.com/assets/img/team/ikenna-okoro.jpg', 'alumniOf': [{'@type': 'CollegeOrUniversity', 'name': 'The University of Texas School of Law'}, {'@type': 'CollegeOrUniversity', 'name': 'University of Miami'}],
       'sameAs': ['https://www.okorolaw.com/'], 'knowsAbout': ['Texas legislative law', 'Government relations', 'Energy regulation', 'Personal injury']})),
-P('attorneys/femi-aborisade', 'Femi Aborisade', 'Femi Aborisade, Of Counsel with PinkLaw Enterprises: Mesquite Law Group attorney in Houston handling personal injury and criminal defense.',
+P('attorneys/femi-aborisade', 'Femi Aborisade', 'Femi Aborisade, Of Counsel with Pink Law Enterprise: Mesquite Law Group attorney in Houston handling personal injury and criminal defense.',
   FEMI, kind='info', cat='attorneys', h1='Femi Aborisade: Of Counsel', schema_type='ProfilePage',
   pre_html=lambda: bio_html('/attorneys/femi-aborisade/', '', 'When you need the smoke, start with Mesquite.'),
   person=person('Femi Aborisade', '/attorneys/femi-aborisade/', 'Of Counsel', {'image': 'https://www.pinkdefensegroup.com/assets/img/team/femi-aborisade.jpg', 'sameAs': ['https://www.mesquitelawgroup.com/'],
