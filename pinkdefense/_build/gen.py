@@ -25,8 +25,8 @@ EMAIL = 'Ishmael@PinkEsquire.com'
 STREET, SUITE, CITY, REGION, ZIP = '1717 St. James Place', 'Suite 690', 'Houston', 'TX', '77056'
 ADDR_ONE = f'{STREET}, {SUITE}, {CITY}, {REGION} {ZIP}'
 LAT, LNG = 29.7507, -95.4606
-AFFIL = 'Affiliate of Walter J. Pink & Pink Law Enterprises'
-AFFIL_H = 'Affiliate of Walter J. Pink &amp; Pink Law Enterprises'
+AFFIL = 'Affiliate of Walter J. Pink, Division of Pink Law Enterprise'
+AFFIL_H = 'Affiliate of Walter J. Pink, Division of Pink Law Enterprise'
 YT_CHANNEL = 'https://www.youtube.com/@walterj.pinkassociates9601'
 INJURY_URL = 'https://www.pinkinjurygroup.com/'
 BUSINESS_URL = 'https://www.pinkbusinessgroup.com/'
@@ -42,7 +42,7 @@ MAP_LINK = 'https://www.google.com/maps/search/?api=1&query=1717+St.+James+Place
 AREAS = ['Houston', 'Harris County', 'Fort Bend County', 'Sugar Land', 'Missouri City', 'Richmond', 'Rosenberg',
          'Stafford', 'Katy', 'Fulshear', 'Needville', 'Pearland', 'Bellaire', 'Pasadena', 'Galleria / Uptown']
 KEYWORDS = ['PinkDefense', 'Pink Defense', 'Walter J. Pink', 'Walter J Pink', 'Walter J. Pink & Associates',
-            'Pink Law', 'Pink Law Enterprises', 'Pink Law Group', 'Ishmael Pink', 'Ishmael G. A. Pink',
+            'Pink Law', 'Pink Law Enterprise', 'Pink Law Group', 'Ishmael Pink', 'Ishmael G. A. Pink',
             'Augustin T. Pink', 'Augustin Pink', 'Clement B. Pink', 'Houston criminal defense lawyer',
             'Fort Bend County criminal defense attorney', 'Sugar Land criminal lawyer', 'Houston DWI lawyer',
             'Houston white-collar defense', 'Houston federal criminal defense', 'Harris County criminal lawyer', 'Houston healthcare fraud lawyer']
@@ -270,9 +270,10 @@ def org_node():
             {'@id': SITE_URL + '/attorneys/ikenna-okoro/#person'}, {'@id': SITE_URL + '/attorneys/femi-aborisade/#person'}],
         'memberOf': [{'@type': 'LegalService', 'name': 'Walter J. Pink & Associates, PC', 'url': 'https://walterjpink.com/', 'sameAs': C.SAME_AS['wjp'],
                       'telephone': '+17136646651', 'address': ADDR_ONE, 'foundingDate': '1972', 'founder': {'@id': WALTER_ID}, 'subjectOf': C.PRESS},
-                     {'@type': 'Organization', 'name': 'Pink Law Enterprises'}],
+                     {'@type': 'Organization', 'name': 'Pink Law Enterprise'}],
         'sameAs': ['https://walterjpink.com/', YT_CHANNEL, INJURY_URL, BUSINESS_URL],
         'slogan': AFFIL,
+        'parentOrganization': {'@type': 'Organization', 'name': 'Pink Law Enterprise', 'url': 'https://www.pinkdefensegroup.com/PinkLawEnterprise'},
         'contactPoint': {'@type': 'ContactPoint', 'telephone': TEL, 'email': EMAIL, 'contactType': 'Free consultation (call or text)',
                          'areaServed': ['US-TX'], 'availableLanguage': ['English']},
     }
@@ -304,7 +305,7 @@ def page_schema(p, crumbs):
     if p.get('person'):
         pr = dict(p['person']); pr['url'] = absu(p['path']); pr['@id'] = absu(p['path']) + '#person'
         rel = {'worksFor': {'@id': ORG_ID}} if not pr.get('deathDate') else {}
-        g.append({'@type': 'Person'} | pr | rel | {'@type': 'Person', 'affiliation': [{'@type': 'Organization', 'name': 'Walter J. Pink & Associates, PC'}, {'@type': 'Organization', 'name': 'Pink Law Enterprises'}]})
+        g.append({'@type': 'Person'} | pr | rel | {'@type': 'Person', 'affiliation': [{'@type': 'Organization', 'name': 'Walter J. Pink & Associates, PC'}, {'@type': 'Organization', 'name': 'Pink Law Enterprise'}]})
         g[2]['mainEntity'] = {'@id': pr['@id']}
     return json.dumps({'@context': 'https://schema.org', '@graph': g}, ensure_ascii=False)
 

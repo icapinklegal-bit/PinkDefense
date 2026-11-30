@@ -135,9 +135,9 @@
   "sig": "99893c699899002e8339204a6beca45b"
  },
  "disclaimer": {
-  "modified": "2026-11-28",
+  "modified": "2026-11-30",
   "published": "2026-11-27",
-  "sig": "495571b3957134fd1c96d5f78c49264a"
+  "sig": "831fdf0052619b08889001d4c0f29fc5"
  },
  "domestic-family-violence": {
   "modified": "2026-11-28",
@@ -150,9 +150,9 @@
   "sig": "f0af2b6edecc4375f00139a1c486f353"
  },
  "domestic-family-violence/assault-by-strangulation": {
-  "modified": "2026-11-28",
+  "modified": "2026-11-30",
   "published": "2026-11-27",
-  "sig": "96754966cca600c0cd8ce6e589ff3fb7"
+  "sig": "d1bfa053733bcbb9d2b9db9d1c6a744f"
  },
  "domestic-family-violence/child-abuse-and-injury-to-a-child": {
   "modified": "2026-11-28",
@@ -365,9 +365,9 @@
   "sig": "c9529a0368535fa2fa2794c2703d576d"
  },
  "dwi-dui/dui-manslaughter": {
-  "modified": "2026-11-28",
+  "modified": "2026-11-30",
   "published": "2026-11-27",
-  "sig": "3dd3bc524d75545cd1c4a29dd7b8df01"
+  "sig": "665cd69a4dde825083129fc8685c2981"
  },
  "dwi-dui/dwi-and-unlawful-possession-of-a-weapon": {
   "modified": "2026-11-28",
@@ -675,9 +675,9 @@
   "sig": "224def6d59e9884464a29229c851a40a"
  },
  "frequently-asked-question-faq": {
-  "modified": "2026-11-29",
+  "modified": "2026-11-30",
   "published": "2026-11-27",
-  "sig": "f35b9a558ad5a381cf0d56c86176371a"
+  "sig": "bce02f41dc778119a64e685f70747f6b"
  },
  "healthcare-fraud": {
   "modified": "2026-11-28",
@@ -685,9 +685,9 @@
   "sig": "d1925e3871f1ea5baa7d6a4fc95b7dfe"
  },
  "index": {
-  "modified": "2026-11-29",
+  "modified": "2026-11-30",
   "published": "2026-11-27",
-  "sig": "4c9fd56ecb7829f38419388c4ec3e7b5"
+  "sig": "046e8ebd49ca97142a8d08f1c59191b0"
  },
  "jail-release": {
   "modified": "2026-11-28",
@@ -820,9 +820,9 @@
   "sig": "e49a9c5ed9e8e9e11752651c95fc630e"
  },
  "other-practices": {
-  "modified": "2026-11-28",
+  "modified": "2026-11-30",
   "published": "2026-11-27",
-  "sig": "fb6cefe08b62ef47ba63b325981d8759"
+  "sig": "4c09c45656df9eb39647dec0837cc359"
  },
  "out-of-county-offenders": {
   "modified": "2026-11-28",
@@ -830,9 +830,9 @@
   "sig": "2d2d3d9fd2a74ce369518d2e398add71"
  },
  "practice-areas": {
-  "modified": "2026-11-28",
+  "modified": "2026-11-30",
   "published": "2026-11-27",
-  "sig": "8271b35af3dd6340ea24a42caa771d34"
+  "sig": "683a2b3aa4be61262c08fa0084bbf81a"
  },
  "privacy-policy": {
   "modified": "2026-11-30",
@@ -1090,9 +1090,9 @@
   "sig": "459f4d582837c9ff2fc7c4257ea39e2e"
  },
  "theft-property-crimes/burglary": {
-  "modified": "2026-11-28",
+  "modified": "2026-11-30",
   "published": "2026-11-27",
-  "sig": "27c9b084b6158111776288806f4263cf"
+  "sig": "494b0bd4a038d99917cebe60ed47e31b"
  },
  "theft-property-crimes/cite-and-release-theft-tickets": {
   "modified": "2026-11-28",
@@ -1215,9 +1215,9 @@
   "sig": "66a8f5fc08eb7b14da70064127830a20"
  },
  "violent-crimes/assault-with-serious-bodily-injury": {
-  "modified": "2026-11-28",
+  "modified": "2026-11-30",
   "published": "2026-11-27",
-  "sig": "0c4c8a6536cb41717199f1662e027da0"
+  "sig": "94e8254b5a5014aaeff433fcd4350f5b"
  },
  "violent-crimes/cyberstalking": {
   "modified": "2026-11-28",
@@ -1250,19 +1250,19 @@
   "sig": "b9576f445be5ee00d3d96994fb4e9965"
  },
  "violent-crimes/murder": {
-  "modified": "2026-11-28",
+  "modified": "2026-11-30",
   "published": "2026-11-27",
-  "sig": "4e986d57ded0001e265370aad2f9a1fb"
+  "sig": "0e39229eb149ee0e4996afe289c85aa7"
  },
  "violent-crimes/public-servant": {
-  "modified": "2026-11-28",
+  "modified": "2026-11-30",
   "published": "2026-11-27",
-  "sig": "cfd2dc0faabe8483f327e52312e2b2f7"
+  "sig": "9d4f395e1d28879cbdff36badc033b66"
  },
  "violent-crimes/robbery": {
-  "modified": "2026-11-28",
+  "modified": "2026-11-30",
   "published": "2026-11-27",
-  "sig": "06e2fb771164bf9b5aabc85cc423fa0c"
+  "sig": "8374c96c0e29ce09d0398f3a13ca2565"
  },
  "violent-crimes/stalking": {
   "modified": "2026-11-28",
@@ -1270,9 +1270,9 @@
   "sig": "d3fbf44bdf953bfdb57d0366f3fcc112"
  },
  "violent-crimes/terroristic-threats": {
-  "modified": "2026-11-28",
+  "modified": "2026-11-30",
   "published": "2026-11-27",
-  "sig": "7edba34a47506e5ea1a53eb108ce4bd0"
+  "sig": "771fd0730e80c8e6cfadc9720c250b19"
  },
  "violent-crimes/unlawful-restraint": {
   "modified": "2026-11-28",
@@ -1355,8 +1355,8 @@
   "sig": "5869f5e10dddb22f64992e928b751b63"
  },
  "why-us": {
-  "modified": "2026-11-29",
+  "modified": "2026-11-30",
   "published": "2026-11-27",
-  "sig": "09086cc783e98ad84e21ffe491b36364"
+  "sig": "04d013275d30bbc3545721c803f69320"
  }
 }

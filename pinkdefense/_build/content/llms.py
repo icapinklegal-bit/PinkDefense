@@ -12,7 +12,7 @@ def header(g):
 > {g['FIRM']} is a Houston, Texas law practice led by attorney Ishmael G. A. Pink. It handles criminal defense (DWI, drug, violent, family violence, healthcare fraud, sex, theft, weapons, white-collar and federal charges), in Houston, Harris County and Fort Bend County, Texas. {g['AFFIL']} (Walter J. Pink & Associates, PC, walterjpink.com).
 
 ## Key facts
-- Firm: {g['FIRM']} (also searched as Pink Defense, Pink Law, Walter J. Pink, Walter J Pink, Pink Law Enterprises)
+- Firm: {g['FIRM']} (also searched as Pink Defense, Pink Law, Walter J. Pink, Walter J Pink, Pink Law Enterprise)
 - Affiliation: {g['AFFIL']}. Walter J. Pink & Associates, PC was founded in 1972 by civil rights attorney Walter Jerome Pink (d. 2005); his profile: {g['SITE_URL']}/attorneys/walter-j-pink/
 - Address: {g['ADDR_ONE']}
 - Phone: {g['PHONE']}
@@ -25,7 +25,7 @@ def header(g):
 - Family-firm track record: 50+ years of practice, 3,000+ dismissals, 600+ trials, 340+ five-star reviews (combined Pink family of firms)
 - Fees: free consultation; flat fees for most criminal cases
 - Not handled: immigration, bankruptcy, estate planning/probate, patents/trademarks, family law, Social Security disability, tax disputes
-- Affiliated practices: personal injury at https://www.pinkinjurygroup.com/ and business/transactional law at https://www.pinkbusinessgroup.com/
+- Other Pink Law Enterprise divisions: personal injury at https://www.pinkinjurygroup.com/ and business/transactional law at https://www.pinkbusinessgroup.com/
 """
 
 def short(g):

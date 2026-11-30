@@ -7,13 +7,13 @@ HOME_FAQ = [
     ('Do you handle cases in both Harris County and Fort Bend County?',
      'Yes. We regularly appear at the Harris County Criminal Justice Center in downtown Houston and the Fort Bend County Justice Center in Richmond, as well as municipal courts in Houston, Sugar Land, Missouri City, Stafford, Rosenberg and Katy, and federal court in the Southern District of Texas.'),
     ('How is PinkDefense related to Walter J. Pink & Associates?',
-     'PinkDefense is an affiliate of Walter J. Pink & Associates, PC and Pink Law Enterprises, the Pink family of firms founded in 1972 by civil rights attorney [Walter Jerome Pink](/attorneys/walter-j-pink/).'),
+     'PinkDefense is the criminal defense division of Pink Law Enterprise, built on the practice attorney [Walter Jerome Pink](/attorneys/walter-j-pink/) founded in 1972, and affiliated with Walter J. Pink & Associates.'),
     ('How much does a criminal defense lawyer cost?',
      'For most criminal cases we quote a flat fee after a free consultation, so you know the cost up front. The fee depends on the charge, the county, and whether the case is likely to go to trial.'),
     ('What should I do right after an arrest?',
      'Stay calm, do not discuss the facts with police, jail staff, or other inmates, and do not post about the case. Ask for a lawyer and call us at ' + PHONE + '. In a DWI arrest, you generally have only 15 days to request an ALR hearing to protect your license.'),
     ('Do you handle personal injury or business matters?',
-     'Those matters are handled by our affiliated practices. For personal injury, visit [PinkInjuryGroup.com](https://www.pinkinjurygroup.com/). For transactional and business matters, visit [PinkBusinessGroup.com](https://www.pinkbusinessgroup.com/).'),
+     'Those matters are handled by our other divisions. For personal injury, visit [PinkInjuryGroup.com](https://www.pinkinjurygroup.com/). For transactional and business matters, visit [PinkBusinessGroup.com](https://www.pinkbusinessgroup.com/).'),
 ]
 
 WHY_TEXT = """
@@ -25,10 +25,10 @@ A criminal charge is an immediate threat to your life, your liberty, your reputa
 
 Traditional law firms bury their attorneys in non-legal busywork: manual document sorting, scheduling, routine admin, and office overhead.
 
-**We built a Law Firm for Your Future.**
+**We built a Law Practice for Your Future.**
 
 ### The Agent Advantage: Attorneys Doing Strictly Attorney Work
-At our firm, technology doesn't replace your lawyer. It unleashes them. Every attorney on our team is backed by dedicated AI workflows designed to eliminate administrative bottlenecks and unnecessary overhead.
+At Pink Law Enterprise, technology doesn't replace your lawyer. It unleashes them. Every attorney on our team is backed by dedicated AI workflows designed to eliminate administrative bottlenecks and unnecessary overhead.
 
 That means your resources go directly into your defense, and your dedicated attorney spends their time exclusively where human judgment, aggression, and courtroom skill actually move the needle. Your attorney only handles the following:
 
@@ -42,7 +42,7 @@ That means your resources go directly into your defense, and your dedicated atto
 AI handles the friction. Licensed, battle-tested trial lawyers handle the strategy, the leverage, and the courtroom.
 
 ### Three Generations of Legacy. Zero Complacency.
-Technology is useless without the instincts to wield it. Our firm doesn't guess how prosecutors, judges, and juries think; we have been fighting them since **1972**.
+Technology is useless without the instincts to wield it. Our attorneys don't guess how prosecutors, judges, and juries think; we have been fighting them since **1972**.
 
 What began over five decades ago continues today as a living, three-generation commitment to the defense of the accused:
 
@@ -83,7 +83,7 @@ PinkDefense defends people accused of crimes in Houston, Harris County, Sugar La
 - [Jail Release & Bond](/jail-release/)
 - [Expunctions & Record Sealing](/expunctions-record-sealing/)
 
-## Affiliated Practices
+## Our Other Divisions
 - Personal injury: [PinkInjuryGroup.com](https://www.pinkinjurygroup.com/)
 - Business and transactions: [PinkBusinessGroup.com](https://www.pinkbusinessgroup.com/)
 """
@@ -133,7 +133,7 @@ def results_html():
     crim = C.RESULTS
     def card(r):
         return f'<div class="result-card"><p class="verdict">{r[1]}</p><p><b>Matter:</b> {r[0]}</p>' + (f'<p><b>Detail:</b> {r[2]}</p>' if r[2] else '') + '</div>'
-    return ('<p>The results below were obtained by Walter J. Pink &amp; Associates, PC, the affiliated Pink family firm. They are shown as examples of the work our family of attorneys does in Houston-area courts.</p>'
+    return ('<p>Results below obtained by or through collaboration with affiliate Walter J. Pink &amp; Associates, PC. They are shown as examples of the work our family of attorneys does in Houston-area courts.</p>'
             '<h2 id="criminal">Criminal Defense Results</h2><div class="grid g2">' + ''.join(card(r) for r in crim) + '</div>'
             '<p class="fine" style="margin-top:24px">Every case is different; a prior result does not guarantee a similar outcome. What we commit to and guarantee is relentless representation and a fight for your future. Results listed were obtained by Walter J. Pink &amp; Associates, PC.</p>')
 
@@ -177,9 +177,9 @@ PAGES = [
     P('disclaimer', 'Disclaimer', 'Legal disclaimer for the PinkDefense website.', kind='page', no_side=True, body="""
 This website is attorney advertising. It is published by PinkDefense for general informational purposes only and is not legal advice. Reading this site, sending an email, or submitting a form does not create an attorney-client relationship. Do not send confidential information until an attorney has agreed to represent you.
 
-Laws change and every case depends on its own facts. Case results, testimonials and statistics describe past matters, many handled by our affiliate Walter J. Pink & Associates, PC, and do not guarantee or predict a similar outcome. Unless otherwise stated, attorneys listed are licensed in Texas and are not certified by the Texas Board of Legal Specialization.
+Laws change and every case depends on its own facts. Case results, testimonials and statistics describe past matters, many handled in collaboration with affiliate Walter J. Pink & Associates, PC, and do not guarantee or predict a similar outcome. Unless otherwise stated, attorneys listed are licensed in Texas and are not certified by the Texas Board of Legal Specialization.
 
-PinkDefense is an affiliate of Walter J. Pink & Associates, PC and Pink Law Enterprises. Of counsel attorneys maintain their own practices. Principal office: 1717 St. James Place, Suite 690, Houston, TX 77056.
+PinkDefense is a division of Pink Law Enterprise. Of counsel attorneys maintain their own practices. Principal office: 1717 St. James Place, Suite 690, Houston, TX 77056.
 """),
     P('privacy-policy', 'Privacy Policy', 'How PinkDefense collects and uses information submitted through this website.', kind='page', no_side=True, body="""
 This policy explains what information PinkDefense collects through this website and how it is used.
@@ -249,9 +249,9 @@ These official resources can help you look up laws, court records and agency inf
 - [DWI Process](/dwi-dui/dwi-process/)
 - [Expunction vs. Nondisclosure](/expunctions-record-sealing/expunction-vs-nondisclosure/)
 """),
-    P('other-practices', 'Other Practices', 'Affiliated Pink practices: PinkInjuryGroup.com for personal injury and PinkBusinessGroup.com for business, transactional and commercial matters.',
-      kind='info', h1='Our Affiliated Practices', body="""
-PinkDefense handles criminal and white-collar defense. If your problem is an injury or a business matter, our affiliated practices handle it the way the Pink family has handled cases for more than fifty years: careful preparation and a willingness to go to trial.
+    P('other-practices', 'Other Divisions', 'Other Pink Law Enterprise divisions: PinkInjuryGroup.com for personal injury and PinkBusinessGroup.com for business, transactional and commercial matters.',
+      kind='info', h1='Pink Law Enterprise Divisions', body="""
+PinkDefense handles criminal and white-collar defense. If your problem is an injury or a business matter, our other divisions handle it the way the Pink family has handled cases for more than fifty years: careful preparation and a willingness to go to trial.
 
 ## Personal Injury: [PinkInjuryGroup.com](https://www.pinkinjurygroup.com/)
 If you or someone you love has been seriously injured in a car, truck, rideshare, or workplace accident, or harmed by medical negligence, visit [PinkInjuryGroup.com](https://www.pinkinjurygroup.com/). Our personal injury practice holds negligent parties and their insurers accountable and pursues full compensation for injured clients throughout Houston and Fort Bend County.
@@ -260,7 +260,7 @@ If you or someone you love has been seriously injured in a car, truck, rideshare
 For transactional counsel, commercial agreements, SaaS and technology contracts, securities matters, and business-to-business disputes, visit [PinkBusinessGroup.com](https://www.pinkbusinessgroup.com/). Our business practice advises founders, startups, and privately held companies and litigates commercial conflicts when negotiation is not enough.
 
 ## One Family of Firms
-Each practice is an affiliate of Walter J. Pink & Pink Law Enterprises. Wherever your matter begins, you can reach us directly at (832) 979-0882 or Ishmael@PinkEsquire.com, and we will make sure it reaches the right team.
+Each division is part of Pink Law Enterprise and affiliated with Walter J. Pink & Associates. Wherever your matter begins, you can reach us directly at (832) 979-0882 or Ishmael@PinkEsquire.com, and we will make sure it reaches the right team.
 """),
     P('site-map', 'Site Map', 'Complete list of pages on the PinkDefense website.', kind='page', no_side=True, sitemap_page=True),
 ]

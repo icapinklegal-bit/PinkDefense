@@ -39,7 +39,7 @@ Burglary is entering a building or habitation without consent with intent to com
 ## Penalty Levels
 Burglary of a building is a state jail felony; burglary of a habitation is a second-degree felony, and a first-degree felony if the intended offense was another felony other than theft. Burglary of a vehicle is a Class A misdemeanor, with enhancements for prior convictions.
 
-Intent at the time of entry is often contested, as is identification from video or fingerprints. Our affiliated family firm has obtained dismissal of a combined burglary and family violence case.
+Intent at the time of entry is often contested, as is identification from video or fingerprints. Pink Law Enterprise attorneys have obtained dismissal of a combined burglary and family violence case.
 """, [('Burglary of a vehicle', 'A'), ('Burglary of a building', 'SJF'), ('Burglary of a habitation', 'F2'), ('Habitation, intent to commit other felony', 'F1')]),
 S('auto-theft', 'Auto Theft', 'Unauthorized use of a vehicle and auto theft charges in Texas.', """
 Taking a vehicle can be charged as theft, based on the vehicle's value, or as unauthorized use of a motor vehicle, a state jail felony that does not require intent to permanently deprive the owner.

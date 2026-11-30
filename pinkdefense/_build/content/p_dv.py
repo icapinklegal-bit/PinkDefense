@@ -26,7 +26,7 @@ That is why the goal in most cases is dismissal, acquittal, or a resolution that
 S('assault-by-strangulation', 'Assault by Strangulation', 'Impeding breath or circulation (strangulation) charges in Texas: third-degree felony defense.', """
 Assault by impeding the normal breathing or circulation of the blood, by applying pressure to the throat or neck or blocking the nose or mouth, is a third-degree felony when committed against a family member, household member, or dating partner, even without any prior record.
 
-These allegations are often made during a heated argument with little physical evidence. We scrutinize photographs, medical findings, the complaining witness's statements over time, and any 911 recording. Our affiliated family firm has obtained the dismissal of a felony impeding-breath charge.
+These allegations are often made during a heated argument with little physical evidence. We scrutinize photographs, medical findings, the complaining witness's statements over time, and any 911 recording. Pink Law Enterprise attorneys have obtained the dismissal of a felony impeding-breath charge.
 """, [('Impeding breath, family member', 'F3'), ('With prior family violence conviction', 'F2')]),
 S('continuous-family-violence', 'Continuous Family Violence', 'Continuous violence against the family charges in Texas: what the State must prove.', """
 Continuous violence against the family under Penal Code § 25.11 applies when a person commits two or more family violence assaults within a 12-month period. It is a third-degree felony, and the alleged assaults do not need to have resulted in convictions or even arrests.

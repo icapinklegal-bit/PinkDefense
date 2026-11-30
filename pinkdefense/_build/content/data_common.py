@@ -29,8 +29,8 @@ NAV = [
         ('/attorneys/ikenna-okoro/', 'Ikenna Okoro, Of Counsel'), ('/attorneys/femi-aborisade/', 'Femi Aborisade, Of Counsel'),
         ('/about/', 'About the Firm')]),
     ('/contact/', 'Contact'),
-    ('/other-practices/', 'Other Practices', [
-        ('/other-practices/', 'Our Affiliated Practices'),
+    ('/other-practices/', 'Other Divisions', [
+        ('/other-practices/', 'Pink Law Enterprise Divisions'),
         ('https://www.pinkinjurygroup.com/', 'Personal Injury: PinkInjuryGroup.com'),
         ('https://www.pinkbusinessgroup.com/', 'Business & Transactions: PinkBusinessGroup.com')]),
 ]

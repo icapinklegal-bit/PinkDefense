@@ -26,7 +26,7 @@ The charge becomes a third-degree felony when the complainant is a public servan
 S('assault-with-serious-bodily-injury', 'Aggravated Assault', 'Aggravated assault charges in Houston and Fort Bend County: serious bodily injury, deadly weapons and defenses.', """
 Aggravated assault under Penal Code § 22.02 is an assault that causes serious bodily injury or involves using or exhibiting a deadly weapon. It is generally a second-degree felony. It becomes a first-degree felony in certain cases, such as when a deadly weapon is used against a family member causing serious bodily injury or against a public servant.
 
-A deadly weapon finding has major consequences: judges cannot place you on regular probation, and parole eligibility is delayed. Anything can be a deadly weapon depending on how it was used, which makes the specific facts critical. Our affiliated family firm has obtained multiple dismissals of aggravated assault with a deadly weapon charges.
+A deadly weapon finding has major consequences: judges cannot place you on regular probation, and parole eligibility is delayed. Anything can be a deadly weapon depending on how it was used, which makes the specific facts critical. Pink Law Enterprise attorneys have obtained multiple dismissals of aggravated assault with a deadly weapon charges.
 """, [('Serious bodily injury or deadly weapon', 'F2'), ('Certain public servant or family violence cases', 'F1')]),
 S('deadly-weapon', 'Deadly Weapon Findings', 'What a deadly weapon finding means in Texas criminal cases and how to fight it.', """
 A deadly weapon is a firearm, anything designed to cause death or serious injury, or anything that in its manner of use or intended use is capable of causing death or serious bodily injury. Vehicles, bats, and even shod feet have qualified.
@@ -41,7 +41,7 @@ Deadly conduct is more serious. Recklessly placing another in imminent danger of
 S('public-servant', 'Assault on a Public Servant', 'Assault on a public servant or peace officer charges in Houston and Fort Bend County.', """
 Assault causing bodily injury to a person the actor knows is a public servant lawfully discharging an official duty, or in retaliation for that duty, is at least a third-degree felony. Public servants include police officers, jailers, teachers, and government employees.
 
-These cases often arise from chaotic arrests where officers' accounts differ from video. We examine whether the officer was acting lawfully, whether the contact was intentional, and whether injuries are documented. Our affiliated family firm has obtained dismissals of assault on a peace officer and retaliation charges, and deferred probation in another case where the prior offer was prison time.
+These cases often arise from chaotic arrests where officers' accounts differ from video. We examine whether the officer was acting lawfully, whether the contact was intentional, and whether injuries are documented. Pink Law Enterprise attorneys have obtained dismissals of assault on a peace officer and retaliation charges, and deferred probation in another case where the prior offer was prison time.
 """, [('Assault on a public servant', 'F3')]),
 S('harassment-of-a-public-servant', 'Harassment of a Public Servant', 'Harassment of a public servant charges in Texas involving bodily fluids: third-degree felony defense.', """
 Harassment by persons in certain facilities, and harassment of a public servant, involve causing a public servant to contact blood, saliva, urine, or other bodily fluids with intent to assault, harass, or alarm. It is a third-degree felony.
@@ -51,7 +51,7 @@ These charges often arise during arrest or in jail. Intent is central. Coughing,
 S('robbery', 'Robbery & Aggravated Robbery', 'Robbery and aggravated robbery charges in Houston: second- and first-degree felony defense.', """
 Robbery is committing theft while intentionally, knowingly, or recklessly causing bodily injury, or threatening or placing someone in fear of imminent injury or death. It is a second-degree felony. Aggravated robbery, which involves serious bodily injury, a deadly weapon, or an elderly or disabled victim, is a first-degree felony and a "3g" offense.
 
-Identification is often the central issue. Eyewitness identification is error-prone, especially under stress and when a weapon is present. We examine lineup procedures, video, cell-site data, and forensic evidence. A client of our affiliated family firm was acquitted of all aggravated robbery charges.
+Identification is often the central issue. Eyewitness identification is error-prone, especially under stress and when a weapon is present. We examine lineup procedures, video, cell-site data, and forensic evidence. A Pink Law Enterprise client was acquitted of all aggravated robbery charges.
 """, [('Robbery', 'F2'), ('Aggravated robbery', 'F1')]),
 S('kidnapping', 'Kidnapping', 'Kidnapping and aggravated kidnapping charges in Harris and Fort Bend County.', """
 Kidnapping is intentionally or knowingly abducting another person, which requires restraint plus intent to prevent liberation by secreting them or by using or threatening deadly force. It is a third-degree felony. Aggravated kidnapping involves additional intent, such as holding someone for ransom or to facilitate another felony, and is a first-degree felony, reduced to second-degree if the defendant voluntarily released the victim in a safe place.
@@ -66,7 +66,7 @@ A relative of a child who restrains them without force or intent to harm may hav
 S('terroristic-threats', 'Terroristic Threat', 'Terroristic threat charges in Houston and Fort Bend County: what counts and how to defend.', """
 A terroristic threat is threatening violence against a person or property with intent to cause a reaction by emergency officials, place someone in fear of imminent serious bodily injury, or disrupt a building, public place, or public service. A basic threat against a person is a Class B misdemeanor, a Class A misdemeanor when made against a family member or public servant, and a felony when it disrupts public services or a school.
 
-Words spoken in anger, sarcasm, or jest, especially online, are often treated as threats after the fact. Context, intent, and the First Amendment all matter. Our affiliated family firm has obtained the dismissal of a family-household terroristic threat charge.
+Words spoken in anger, sarcasm, or jest, especially online, are often treated as threats after the fact. Context, intent, and the First Amendment all matter. Pink Law Enterprise attorneys have obtained the dismissal of a family-household terroristic threat charge.
 """, [('Threat against a person', 'B'), ('Family member or public servant', 'A'), ('Disrupting a public place or service', 'SJF')]),
 S('stalking', 'Stalking', 'Stalking charges in Texas: third-degree felony penalties, protective orders and defenses.', """
 Stalking under Penal Code § 42.072 requires conduct on more than one occasion, directed at a specific person, that the actor knows the other will regard as threatening and that would cause a reasonable person to fear harm or feel harassed. It is a third-degree felony, and a second-degree felony with a prior stalking conviction.
@@ -86,6 +86,6 @@ These cases often arise from accidents, firearms mishandling, or vehicle collisi
 S('murder', 'Murder & Homicide', 'Murder and capital murder defense in Houston and Fort Bend County from a trial-tested family of firms.', """
 Murder under Penal Code § 19.02 is a first-degree felony punishable by five to ninety-nine years or life. If the jury finds the defendant acted under the immediate influence of sudden passion arising from adequate cause, the punishment drops to the second-degree range. Capital murder, which includes killings of peace officers, multiple victims, or murder during certain felonies, carries life without parole or the death penalty.
 
-Homicide investigations begin long before an arrest, and early representation can influence whether a grand jury indicts. Our affiliated family firm has obtained no-bills in two murder investigations and the dismissal of a capital murder charge. We retain investigators and forensic experts, examine self-defense, and prepare every case for trial.
+Homicide investigations begin long before an arrest, and early representation can influence whether a grand jury indicts. Pink Law Enterprise attorneys have obtained no-bills in two murder investigations and the dismissal of a capital murder charge. We retain investigators and forensic experts, examine self-defense, and prepare every case for trial.
 """, [('Murder', 'F1'), ('Murder with sudden passion found', 'F2'), ('Capital murder', 'CAP')]),
 ]

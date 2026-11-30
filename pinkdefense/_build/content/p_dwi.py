@@ -75,7 +75,7 @@ Intoxication assault under Penal Code § 49.07 is causing serious bodily injury 
 S('dui-manslaughter', 'Intoxication Manslaughter', 'Intoxication manslaughter defense in Houston and Fort Bend County: second-degree felony penalties, causation and blood evidence.', """
 When a death results from a crash involving an intoxicated driver, the charge is intoxication manslaughter under Penal Code § 49.08, a second-degree felony punishable by two to twenty years in prison. It becomes a first-degree felony if the person who died was an on-duty peace officer, firefighter, or emergency medical worker.
 
-These cases are emotional and heavily investigated. The strongest defenses often involve causation: whether another driver's conduct, road conditions, or the deceased person's actions actually caused the collision. We retain reconstruction and toxicology experts early. Our affiliated family firm has obtained a four-year sentence in an intoxication manslaughter case where the State sought fifteen.
+These cases are emotional and heavily investigated. The strongest defenses often involve causation: whether another driver's conduct, road conditions, or the deceased person's actions actually caused the collision. We retain reconstruction and toxicology experts early. Pink Law Enterprise attorneys have obtained a four-year sentence in an intoxication manslaughter case where the State sought fifteen.
 """, levels=[('Intoxication manslaughter', 'F2'), ('Victim was an on-duty first responder', 'F1')]),
 
 S('administrative-license-revocation-hearing', 'ALR Hearings', 'How to save your driver license after a Houston DWI arrest: the 15-day ALR deadline, suspension lengths and hearing strategy.', """
