@@ -193,7 +193,7 @@ REDIRECTS = [
 ATTYS = [
     ('Walter J. Pink', 'Founder [d. 2005]', '/attorneys/walter-j-pink/', '/assets/img/team/walter-j-pink.jpg', '', 'WP',
      'Founded the family practice in 1972. Civil rights advocate, educator, and trial lawyer to Houston for more than three decades.'),
-    ('Ishmael G. A. Pink', 'Attorney', '/attorneys/ishmael-pink/', '/assets/img/team/ishmael-pink.jpg', '', 'IP',
+    ('Ishmael G. A. Pink', 'Principal', '/attorneys/ishmael-pink/', '/assets/img/team/ishmael-pink.jpg', '', 'IP',
      'Trial attorney focused on white-collar and criminal defense in state and federal court.'),
     ('Augustin T. Pink', 'Managing Attorney', '/attorneys/augustin-t-pink/', '/assets/img/team/augustin-t-pink.jpg', '', 'AP',
      'Lead Criminal Defense & Trial Strategist. Licensed in 1992, with 34 years in Texas and federal courtrooms.'),

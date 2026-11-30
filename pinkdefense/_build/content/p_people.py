@@ -236,7 +236,7 @@ P('attorneys/clement-b-pink', 'Clement B. Pink', 'Clement B. Pink, Special Couns
 P('attorneys/ishmael-pink', 'Ishmael G. A. Pink', 'Ishmael Pink: Houston business, white-collar defense and personal injury attorney carrying forward the Walter J. Pink legacy. Call (832) 979-0882.',
   ISHMAEL, kind='info', cat='attorneys', h1='Ishmael Pink: Houston Business, White-Collar Defense & Personal Injury Attorney', schema_type='ProfilePage',
   pre_html=lambda: bio_html('/attorneys/ishmael-pink/'),
-  person=person('Ishmael Gabriel Ali Pink', '/attorneys/ishmael-pink/', 'Attorney', {'image': 'https://www.pinkdefensegroup.com/assets/img/team/ishmael-pink.jpg', 'sameAs': C.SAME_AS['ishmael'], 'alternateName': ['Ishmael G. A. Pink', 'Ishmael Pink', 'Gabriel Pink'],
+  person=person('Ishmael Gabriel Ali Pink', '/attorneys/ishmael-pink/', 'Principal', {'image': 'https://www.pinkdefensegroup.com/assets/img/team/ishmael-pink.jpg', 'sameAs': C.SAME_AS['ishmael'], 'alternateName': ['Ishmael G. A. Pink', 'Ishmael Pink', 'Gabriel Pink'],
       'alumniOf': [{'@type': 'CollegeOrUniversity', 'name': 'The University of Texas at Austin'}, {'@type': 'CollegeOrUniversity', 'name': 'The University of Texas School of Law'}],
       'telephone': '+18329790882', 'email': 'Ishmael@PinkEsquire.com',
       'knowsAbout': ['Business litigation', 'SaaS agreements', 'Securities', 'White-collar defense', 'Criminal defense', 'Personal injury'],

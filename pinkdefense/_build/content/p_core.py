@@ -89,7 +89,7 @@ PinkDefense defends people accused of crimes in Houston, Harris County, Sugar La
 """
 
 ABOUT_BODY = """
-PinkDefense is the Houston criminal defense practice of Pink Law Enterprise and Walter J. Pink & Associates, PC, the Pink family of firms founded in 1972. We defend clients in state and federal court and in white-collar investigations across Harris County and Fort Bend County. Personal injury matters are handled through [PinkInjuryGroup.com](https://www.pinkinjurygroup.com/), and business and transactional matters through [PinkBusinessGroup.com](https://www.pinkbusinessgroup.com/).
+PinkDefense is part of the Houston criminal defense practice of Pink Law Enterprise and the Pink family of firms founded in 1972. We defend clients in state and federal court and in white-collar investigations across Harris County and Fort Bend County. Personal injury matters are handled through [PinkInjuryGroup.com](https://www.pinkinjurygroup.com/), and business and transactional matters through [PinkBusinessGroup.com](https://www.pinkbusinessgroup.com/).
 
 ## Our History: Founded in 1972 by Walter J. Pink
 {{fig:wjp-portrait}}
