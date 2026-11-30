@@ -218,7 +218,7 @@ def footer():
     return f'''<footer class="foot">
  <div class="container foot-grid">
   <div><picture><source srcset="/assets/img/logo-emblem-172.webp" type="image/webp"><img src="/assets/img/logo-emblem-172.png" alt="{FIRM}" width="128" height="172" loading="lazy" style="height:84px;width:auto;margin-bottom:14px"></picture>
-   <p>{FIRM} is the Houston trial practice of Ishmael G. A. Pink, defending people accused of crimes in Harris County, Fort Bend County, and Texas federal courts. For personal injury, visit {INJURY_A}. For business matters, visit {BUSINESS_A}. {AFFIL_H}.</p>
+   <p>{FIRM} is the Houston criminal defense division of Pink Law Enterprise, defending people accused of crimes in Harris County, Fort Bend County, and Texas federal courts. For personal injury, visit {INJURY_A}. For business matters, visit {BUSINESS_A}. {AFFIL_H}.</p>
   </div>
   <div><h3>Practice Areas</h3><ul>{pa}</ul></div>
   <div><h3>The Firm</h3><ul><li><a href="/about/">About {FIRM}</a></li><li><a href="/attorneys/">Our Attorneys</a></li><li><a href="/attorneys/walter-j-pink/">Founder Walter J. Pink</a></li><li><a href="/locations/">Locations We Serve</a></li><li><a href="/case-results/">Case Results</a></li><li><a href="/testimonials/">Client Reviews</a></li><li><a href="/frequently-asked-question-faq/">FAQ</a></li><li><a href="/resources/">Resources</a></li><li><a href="/site-map/">Site Map</a></li><li><a href="/other-practices/">Other Practices</a></li><li>{INJURY_A}</li><li>{BUSINESS_A}</li></ul></div>
@@ -246,7 +246,7 @@ def org_node():
     return {
         '@type': ['LegalService', 'LocalBusiness'], '@id': ORG_ID, 'name': FIRM,
         'alternateName': ['Pink Defense', 'Pink Defense Group', 'PinkDefense Houston', 'Pink Law', 'Pink Law Group', 'Pink Law Enterprise', 'Pink Esquire'],
-        'description': f'{FIRM} is a Houston, Texas law practice led by attorney Ishmael G. A. Pink handling criminal defense, DWI, white-collar and federal criminal cases in Harris County and Fort Bend County. {AFFIL}.',
+        'description': f'{FIRM} is a Houston, Texas law practice of the Pink family and Pink Law Enterprise, handling criminal defense, DWI, white-collar and federal criminal cases in Harris County and Fort Bend County. {AFFIL}.',
         'url': SITE_URL + '/', 'logo': SITE_URL + '/assets/img/icon-512.png', 'image': SITE_URL + '/assets/img/og-image.png',
         'telephone': TEL, 'email': EMAIL, 'priceRange': 'Free consultation',
         'address': {'@type': 'PostalAddress', 'streetAddress': f'{STREET}, {SUITE}', 'addressLocality': CITY,
@@ -261,7 +261,7 @@ def org_node():
         'founder': {'@type': 'Person', '@id': WALTER_ID, 'name': 'Walter Jerome Pink', 'alternateName': 'Walter J. Pink',
                     'jobTitle': 'Founder', 'deathDate': '2005', 'url': SITE_URL + '/attorneys/walter-j-pink/', 'sameAs': C.SAME_AS['walter']},
         'employee': [
-            {'@type': 'Person', '@id': SITE_URL + '/attorneys/ishmael-pink/#person', 'name': 'Ishmael Gabriel Ali Pink', 'jobTitle': 'Principal',
+            {'@type': 'Person', '@id': SITE_URL + '/attorneys/ishmael-pink/#person', 'name': 'Ishmael Gabriel Ali Pink', 'jobTitle': 'Attorney',
              'url': SITE_URL + '/attorneys/ishmael-pink/', 'sameAs': C.SAME_AS['ishmael'], 'subjectOf': C.PRESS_ISHMAEL},
             {'@type': 'Person', '@id': SITE_URL + '/attorneys/augustin-t-pink/#person', 'name': 'Augustin Tyrone Pink', 'jobTitle': 'Managing Attorney',
              'url': SITE_URL + '/attorneys/augustin-t-pink/', 'sameAs': C.SAME_AS['augustin']},

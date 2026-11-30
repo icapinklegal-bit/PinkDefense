@@ -1,8 +1,8 @@
 {
  "about": {
-  "modified": "2026-11-29",
+  "modified": "2026-11-30",
   "published": "2026-11-27",
-  "sig": "28ae19d2be98bbe8d0185bcdf8cc2d7b"
+  "sig": "d44aacf77ad038d89eb182914e5c0427"
  },
  "alcohol-offenses": {
   "modified": "2026-11-28",
@@ -115,14 +115,14 @@
   "sig": "7e599abc726b79e74d369e466a299c1c"
  },
  "attorneys/ishmael-pink": {
-  "modified": "2026-11-29",
+  "modified": "2026-11-30",
   "published": "2026-11-27",
-  "sig": "b7c716d39a5f8d480c3e98a407d742e4"
+  "sig": "6aa9b1c710c826cf6d9bb3f3ef82ecad"
  },
  "attorneys/walter-j-pink": {
-  "modified": "2026-11-29",
+  "modified": "2026-11-30",
   "published": "2026-11-29",
-  "sig": "7be41deab0a424823c6ab199a4164ea2"
+  "sig": "89dd1bdabf7fe41caf63b9dee47ccc46"
  },
  "case-results": {
   "modified": "2026-11-28",
@@ -835,9 +835,9 @@
   "sig": "8271b35af3dd6340ea24a42caa771d34"
  },
  "privacy-policy": {
-  "modified": "2026-11-28",
+  "modified": "2026-11-30",
   "published": "2026-11-27",
-  "sig": "1a06ec0e5fd9a28ff1e9a438f6126c6f"
+  "sig": "d622287b0063e8e23064886dab83c7fc"
  },
  "probation-violations": {
   "modified": "2026-11-28",
@@ -1015,9 +1015,9 @@
   "sig": "17be94d5c20140008776e84ea6183d0b"
  },
  "terms-and-conditions": {
-  "modified": "2026-11-28",
+  "modified": "2026-11-30",
   "published": "2026-11-28",
-  "sig": "05116cb9520dd7b6e064e0f021337cf3"
+  "sig": "ce10065d46376aa190eeb402005579af"
  },
  "testimonials": {
   "modified": "2026-11-28",

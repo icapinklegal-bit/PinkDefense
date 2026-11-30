@@ -11,7 +11,7 @@ def bio_html(page, body_html='', tagline='', cta=True):
             f'<div><h2 style="margin-top:0;border:0">{name}</h2><div class="atty" style="text-align:left"><span class="role">{role.replace(' [', ' <span class="role-note">[') + ('</span>' if ' [' in role else '')}</span></div>{tg}{btns}</div></div>')
 
 ISHMAEL = """
-Ishmael Gabriel Ali Pink is the Principal of PinkDefense and the third generation of Pink trial lawyers in Houston. He is the son of [Augustin T. Pink](/attorneys/augustin-t-pink/), the firm's Managing Attorney, and the grandson of [Walter J. Pink](/attorneys/walter-j-pink/), who founded the family practice in 1972. He is a two-time graduate of the University of Texas, where he earned both his undergraduate degree and his Juris Doctor. He grew up around Houston courtrooms and practices the way his grandfather taught the family: prepare hard and be ready to try the case.
+Ishmael Gabriel Ali Pink is an attorney with PinkDefense and the third generation of Pink trial lawyers in Houston. He is the son of [Augustin T. Pink](/attorneys/augustin-t-pink/), the firm's Managing Attorney, and the grandson of [Walter J. Pink](/attorneys/walter-j-pink/), who founded the family practice in 1972. He is a two-time graduate of the University of Texas, where he earned both his undergraduate degree and his Juris Doctor. He grew up around Houston courtrooms and practices the way his grandfather taught the family: prepare hard and be ready to try the case.
 
 ## A Father and Son Defense Team
 Augustin Pink brings 34 years of command in Texas and federal courtrooms. Ishmael brings the newest generation's speed, technology, and business fluency. They work cases side by side, so clients get both: the instincts of a veteran who has earned the respect of judges, prosecutors, and peers, and the drive of a younger trial lawyer who treats every file as if it is headed to a jury.
@@ -171,7 +171,7 @@ In his 1981 essay on the criminal justice system, written under the name Walter 
 He believed his life had been divinely orchestrated. Called to the ministry after being well "seasoned" by the world, he was ordained at Christian Crusade Church M.B. in Houston under Dr. John A. Peck, and his later religious study was in Al-Islam and the Holy Qur'an. He said his first and foremost love was teaching, and that as a trial lawyer he had been equally successful.
 
 ## Legacy
-Walter J. Pink died in 2005. His work earned formal recognition from the Texas Senate, and the firm he founded in 1972 became a multi-generational Houston institution. His son Augustin was licensed in 1992 and leads the firm's criminal defense as Managing Attorney. His son Clement was admitted in 1998 and serves as Special Counsel. His grandson Ishmael, the third generation of Pink trial lawyers, is the Principal of [PinkDefense](/about/).
+Walter J. Pink died in 2005. His work earned formal recognition from the Texas Senate, and the firm he founded in 1972 became a multi-generational Houston institution. His son Augustin was licensed in 1992 and leads the firm's criminal defense as Managing Attorney. His son Clement was admitted in 1998 and serves as Special Counsel. His grandson Ishmael, the third generation of Pink trial lawyers, practices with [PinkDefense](/about/).
 
 The family still practices the way he taught it: prepare harder than the other side, protect the client's rights without compromise, and be ready to try the case.
 
@@ -236,7 +236,7 @@ P('attorneys/clement-b-pink', 'Clement B. Pink', 'Clement B. Pink, Special Couns
 P('attorneys/ishmael-pink', 'Ishmael G. A. Pink', 'Ishmael Pink: Houston business, white-collar defense and personal injury attorney carrying forward the Walter J. Pink legacy. Call (832) 979-0882.',
   ISHMAEL, kind='info', cat='attorneys', h1='Ishmael Pink: Houston Business, White-Collar Defense & Personal Injury Attorney', schema_type='ProfilePage',
   pre_html=lambda: bio_html('/attorneys/ishmael-pink/'),
-  person=person('Ishmael Gabriel Ali Pink', '/attorneys/ishmael-pink/', 'Principal', {'image': 'https://www.pinkdefensegroup.com/assets/img/team/ishmael-pink.jpg', 'sameAs': C.SAME_AS['ishmael'], 'alternateName': ['Ishmael G. A. Pink', 'Ishmael Pink', 'Gabriel Pink'],
+  person=person('Ishmael Gabriel Ali Pink', '/attorneys/ishmael-pink/', 'Attorney', {'image': 'https://www.pinkdefensegroup.com/assets/img/team/ishmael-pink.jpg', 'sameAs': C.SAME_AS['ishmael'], 'alternateName': ['Ishmael G. A. Pink', 'Ishmael Pink', 'Gabriel Pink'],
       'alumniOf': [{'@type': 'CollegeOrUniversity', 'name': 'The University of Texas at Austin'}, {'@type': 'CollegeOrUniversity', 'name': 'The University of Texas School of Law'}],
       'telephone': '+18329790882', 'email': 'Ishmael@PinkEsquire.com',
       'knowsAbout': ['Business litigation', 'SaaS agreements', 'Securities', 'White-collar defense', 'Criminal defense', 'Personal injury'],

@@ -89,7 +89,7 @@ PinkDefense defends people accused of crimes in Houston, Harris County, Sugar La
 """
 
 ABOUT_BODY = """
-PinkDefense is the Houston criminal defense practice of attorney Ishmael G. A. Pink and an affiliate of Walter J. Pink & Associates, PC and Pink Law Enterprises. We defend clients in state and federal court and in white-collar investigations across Harris County and Fort Bend County. Personal injury matters are handled through [PinkInjuryGroup.com](https://www.pinkinjurygroup.com/), and business and transactional matters through [PinkBusinessGroup.com](https://www.pinkbusinessgroup.com/).
+PinkDefense is the Houston criminal defense practice of Pink Law Enterprise and Walter J. Pink & Associates, PC, the Pink family of firms founded in 1972. We defend clients in state and federal court and in white-collar investigations across Harris County and Fort Bend County. Personal injury matters are handled through [PinkInjuryGroup.com](https://www.pinkinjurygroup.com/), and business and transactional matters through [PinkBusinessGroup.com](https://www.pinkbusinessgroup.com/).
 
 ## Our History: Founded in 1972 by Walter J. Pink
 {{fig:wjp-portrait}}
@@ -110,7 +110,7 @@ Walter J. Pink died in 2005. The firm he founded became a multi-generational Hou
 - **[Walter J. Pink](/attorneys/walter-j-pink/)**, Founder [d. 2005], opened the firm in 1972 after careers as a prizefighter, professor, and civil rights activist.
 - **[Augustin T. Pink](/attorneys/augustin-t-pink/)**, his son and the firm's Managing Attorney, has practiced since 1992 and leads criminal defense strategy, with more than 30 years in Texas and federal courts and matters handled in Africa and South America.
 - **[Clement B. Pink](/attorneys/clement-b-pink/)**, his son and Special Counsel, focuses on civil litigation and personal injury and has secured more than $25 million in settlements for clients.
-- **[Ishmael G. A. Pink](/attorneys/ishmael-pink/)**, his grandson and a two-time University of Texas graduate, is the Principal of PinkDefense and carries the family's trial-first approach into criminal and white-collar defense.
+- **[Ishmael G. A. Pink](/attorneys/ishmael-pink/)**, his grandson and a two-time University of Texas graduate, practices with PinkDefense and carries the family's trial-first approach into criminal and white-collar defense.
 
 ## What We Handle
 - Criminal defense: felonies and misdemeanors, DWI, drug, violent crime, family violence, weapons, sex offenses, federal charges, expunctions and appeals.
