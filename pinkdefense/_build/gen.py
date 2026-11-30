@@ -180,7 +180,7 @@ def form_html(idp, dark=True):
  <label for="{idp}-m">Briefly describe your situation</label><textarea id="{idp}-m" name="message" required></textarea>
  <fieldset class="optin"><legend>Communications Opt-in</legend>
   <label class="check" for="{idp}-sms"><input type="checkbox" id="{idp}-sms" name="sms_opt_in" value="Yes, I would like to receive communications.">
-  <span>Yes, by checking this box, you agree to receive SMS messages from Walter J. Pink &amp; Associates related to customer care SMS messages. You may reply STOP to opt out at any time. Reply HELP to {PHONE} for assistance. Messages and data rates may apply. Message frequency will vary. Learn more on our <a href="/privacy-policy/">Privacy Policy</a> page and <a href="/terms-and-conditions/">Terms &amp; Conditions</a>. I would like to receive communications.</span></label>
+  <span>Yes, by checking this box, you agree to receive SMS messages from Pink Defense Group related to customer care SMS messages. You may reply STOP to opt out at any time. Reply HELP to {PHONE} for assistance. Messages and data rates may apply. Message frequency will vary. Learn more on our <a href="/privacy-policy/">Privacy Policy</a> page and <a href="/terms-and-conditions/">Terms &amp; Conditions</a>. I would like to receive communications.</span></label>
  </fieldset>
  <button class="btn btn-grad" type="submit">Schedule a Consultation</button>
 </form>

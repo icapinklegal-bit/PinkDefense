@@ -191,7 +191,12 @@ When you submit a contact form, we receive the name, phone number, email, county
 Our hosting provider may log basic technical data such as IP address, browser type and pages visited. If analytics are enabled, they collect aggregate usage information. Google Maps and Google Fonts are provided by Google and are subject to Google's privacy policy.
 
 ## SMS Text Messages
-If you check the Communications Opt-in box on one of our forms, you agree to receive customer care text messages from Walter J. Pink & Associates about your inquiry or matter. Opting in is optional and is not a condition of hiring us. Message frequency varies, and message and data rates may apply. Reply STOP to opt out at any time, or reply HELP or call (832) 979-0882 for assistance.
+If you check the Communications Opt-in box on one of our forms, you agree to receive customer care text messages from Pink Defense Group about your inquiry or matter. Opting in is optional and is not a condition of hiring us.
+
+- Messaging frequency may vary.
+- Message and data rates may apply.
+- To opt out at any time, text STOP.
+- For assistance, text HELP or call (832) 979-0882.
 
 No mobile information will be shared with third parties or affiliates for marketing or promotional purposes. Text messaging originator opt-in data and consent will not be shared with any third parties. We may share information with service providers who help us deliver messages, only as needed to provide the service.
 
@@ -202,13 +207,13 @@ We do not sell your information. We share it only with service providers who hel
 Questions about this policy can be sent to Ishmael@PinkEsquire.com or (832) 979-0882.
 """),
     P('terms-and-conditions', 'Terms & Conditions', 'Website terms and SMS messaging terms for PinkDefense and Walter J. Pink & Associates.', kind='page', no_side=True, body="""
-These terms apply to your use of this website and to text messages you agree to receive from Walter J. Pink & Associates.
+These terms apply to your use of this website and to text messages you agree to receive from Pink Defense Group.
 
 ## Use of This Website
 The information on this site is general information about Texas and federal law. It is not legal advice, and reading it or contacting us does not create an attorney-client relationship. See our [Disclaimer](/disclaimer/) for more.
 
 ## SMS Messaging Program
-- **Program:** Walter J. Pink & Associates customer care text messages, such as replies to your inquiry, appointment reminders, and case-related updates.
+- **Program:** Pink Defense Group customer care text messages, such as replies to your inquiry, appointment reminders, and case-related updates.
 - **How you join:** By checking the Communications Opt-in box on one of our forms. Opting in is optional and is not required to hire us or receive a consultation.
 - **Frequency:** Message frequency varies.
 - **Cost:** Message and data rates may apply, according to your mobile plan.
