@@ -14,7 +14,7 @@ A static site with 260 pages, ready for GitHub and Vercel. There's no build step
 ## Launch checklist
 - [ ] **Activate the contact form.** Forms are delivered to Ishmael@PinkEsquire.com through FormSubmit. The first time the live form is submitted, FormSubmit emails an activation link to that inbox. Click it, and every submission after that arrives as an email. The SMS opt-in checkbox value comes through in that email.
 - [ ] **Domain.** Canonical URLs, the sitemap and the schema use `https://www.pinkdefensegroup.com`.
-- [ ] **Headshots.** Ishmael, Augustin, Ikenna Okoro and Femi Aborisade are in `assets/img/team/`. Clement's photo still loads from walterjpink.com until you add `clement-b-pink.jpg` there.
+- [x] **Headshots.** All attorney headshots, including Clement's, are in `assets/img/team/`.
 - [ ] **Video.** The video embeds were removed. When the new video is ready, it can go on the home page and the Videos page.
 - [ ] **Analytics / GTM.** Set it in `_build/gen.py` (`ANALYTICS`) and rebuild.
 
