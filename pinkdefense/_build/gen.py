@@ -49,7 +49,7 @@ KEYWORDS = ['PinkDefense', 'Pink Defense', 'Walter J. Pink', 'Walter J Pink', 'W
 
 import data_common as C  # shared reviews/results/categories
 PAGES = []
-for mod in ['p_core', 'p_hcf', 'p_dwi', 'p_drugs', 'p_violent', 'p_dv', 'p_sex', 'p_theft', 'p_weapons', 'p_misc', 'p_people', 'p_local']:
+for mod in ['p_core', 'p_hcf', 'p_dwi', 'p_drugs', 'p_violent', 'p_dv', 'p_sex', 'p_theft', 'p_weapons', 'p_misc', 'p_people', 'p_local', 'p_ai']:
     PAGES += importlib.import_module(mod).PAGES
 BY_PATH = {p['path']: p for p in PAGES}
 
@@ -221,7 +221,7 @@ def footer():
    <p>{FIRM} is part of the Houston criminal defense practice of Pink Law Enterprise and the Pink family, defending people accused of crimes in Harris County, Fort Bend County, and Texas federal courts. For personal injury, visit {INJURY_A}. For business matters, visit {BUSINESS_A}. {AFFIL_H}.</p>
   </div>
   <div><h3>Practice Areas</h3><ul>{pa}</ul></div>
-  <div><h3>The Firm</h3><ul><li><a href="/about/">About {FIRM}</a></li><li><a href="/attorneys/">Our Attorneys</a></li><li><a href="/attorneys/walter-j-pink/">Founder Walter J. Pink</a></li><li><a href="/locations/">Locations We Serve</a></li><li><a href="/case-results/">Case Results</a></li><li><a href="/testimonials/">Client Reviews</a></li><li><a href="/frequently-asked-question-faq/">FAQ</a></li><li><a href="/resources/">Resources</a></li><li><a href="/site-map/">Site Map</a></li><li><a href="/other-practices/">Other Practices</a></li><li>{INJURY_A}</li><li>{BUSINESS_A}</li></ul></div>
+  <div><h3>The Firm</h3><ul><li><a href="/about/">About {FIRM}</a></li><li><a href="/attorneys/">Our Attorneys</a></li><li><a href="/attorneys/walter-j-pink/">Founder Walter J. Pink</a></li><li><a href="/locations/">Locations We Serve</a></li><li><a href="/case-results/">Case Results</a></li><li><a href="/testimonials/">Client Reviews</a></li><li><a href="/frequently-asked-question-faq/">FAQ</a></li><li><a href="/ai-and-your-case/">AI &amp; Your Case: Our Promise</a></li><li><a href="/resources/ai-and-the-law/">AI and the Law</a></li><li><a href="/resources/">Resources</a></li><li><a href="/site-map/">Site Map</a></li><li><a href="/other-practices/">Other Practices</a></li><li>{INJURY_A}</li><li>{BUSINESS_A}</li></ul></div>
   <div><h3>Contact</h3>
    <address style="font-style:normal"><strong>{FIRM}</strong><br>{STREET}, {SUITE}<br>{CITY}, {REGION} {ZIP}</address>
    <p style="margin:8px 0">Call or text: <a href="tel:{TEL}">{PHONE}</a><br><a href="{SMS}">Text an attorney now</a><br>Email: <a href="mailto:{EMAIL}">{EMAIL}</a></p>
@@ -292,6 +292,11 @@ def page_schema(p, crumbs):
         g.append({'@type': 'Service', 'name': f"Criminal defense in {p['area']}, Texas", 'serviceType': 'Criminal defense',
                   'provider': {'@id': ORG_ID}, 'url': absu(p['path']),
                   'areaServed': {'@type': 'City', 'name': p['area'].replace('Galleria and Uptown', 'Houston') + ', TX'}})
+    if p.get('schema_extra'):
+        g[2].update(p['schema_extra'])
+        g[2].update({'author': {'@id': ORG_ID}, 'publisher': {'@id': ORG_ID}, 'image': SITE_URL + p.get('og_image', '/assets/img/og-image.png'),
+                     'mainEntityOfPage': g[2]['url']})
+        if p.get('canonical'): g[2]['isBasedOn'] = p['canonical']
     if crumbs:
         g.append({'@type': 'BreadcrumbList', 'itemListElement': [
             {'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': SITE_URL + h} for i, (h, n) in enumerate(crumbs)]})
@@ -311,6 +316,7 @@ def page_schema(p, crumbs):
 
 def head(p, crumbs):
     t = p['title_tag']; d = p['desc']; u = absu(p['path'])
+    cu = p.get('canonical') or u
     kw = ', '.join(KEYWORDS + [p['title']])
     return f'''<!DOCTYPE html>
 <html lang="en-US">
@@ -323,7 +329,7 @@ def head(p, crumbs):
 <meta name="keywords" content="{esc(kw)}">
 <meta name="author" content="{FIRM}">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
-<link rel="canonical" href="{u}">
+<link rel="canonical" href="{cu}">
 <meta name="geo.region" content="US-TX">
 <meta name="geo.placename" content="Houston, Texas; Fort Bend County, Texas">
 <meta name="geo.position" content="{LAT};{LNG}">
@@ -342,7 +348,7 @@ def head(p, crumbs):
 <meta property="og:title" content="{esc(t)}">
 <meta property="og:description" content="{esc(d)}">
 <meta property="og:url" content="{u}">
-<meta property="og:image" content="{SITE_URL}/assets/img/og-image.png">
+<meta property="og:image" content="{SITE_URL}{p.get('og_image', '/assets/img/og-image.png')}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="en_US">

@@ -27,7 +27,7 @@ NAV = [
         ('/attorneys/ishmael-pink/', 'Ishmael G. A. Pink'), ('/attorneys/augustin-t-pink/', 'Augustin T. Pink'),
         ('/attorneys/clement-b-pink/', 'Clement B. Pink'),
         ('/attorneys/ikenna-okoro/', 'Ikenna Okoro, Of Counsel'), ('/attorneys/femi-aborisade/', 'Femi Aborisade, Of Counsel'),
-        ('/about/', 'About the Firm')]),
+        ('/about/', 'About the Firm'), ('/ai-and-your-case/', 'AI & Your Case: Our Promise')]),
     ('/contact/', 'Contact'),
     ('/other-practices/', 'Other Divisions', [
         ('/other-practices/', 'Pink Law Enterprise Divisions'),

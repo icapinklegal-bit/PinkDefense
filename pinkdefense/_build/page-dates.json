@@ -4,6 +4,11 @@
   "published": "2026-11-27",
   "sig": "832f59c0adecb72d61cf223a91f7a575"
  },
+ "ai-and-your-case": {
+  "modified": "2026-12-01",
+  "published": "2026-12-01",
+  "sig": "45cdd261a8f2cf6ca5f8e566d0d129c7"
+ },
  "alcohol-offenses": {
   "modified": "2026-11-28",
   "published": "2026-11-27",
@@ -675,9 +680,9 @@
   "sig": "224def6d59e9884464a29229c851a40a"
  },
  "frequently-asked-question-faq": {
-  "modified": "2026-11-30",
+  "modified": "2026-12-01",
   "published": "2026-11-27",
-  "sig": "bce02f41dc778119a64e685f70747f6b"
+  "sig": "745804f74ec840063ed6ac3a1542b15c"
  },
  "healthcare-fraud": {
   "modified": "2026-11-28",
@@ -845,9 +850,14 @@
   "sig": "26b52f74f6814fdedc9aef8f7a63daf1"
  },
  "resources": {
-  "modified": "2026-11-28",
+  "modified": "2026-12-01",
   "published": "2026-11-27",
-  "sig": "bce7982b38a09ba2faceddea94ffe125"
+  "sig": "db9cfa5d4d3e55ae11311ab63a924bda"
+ },
+ "resources/ai-and-the-law": {
+  "modified": "2026-12-01",
+  "published": "2026-12-01",
+  "sig": "77edd7534d1df8debd73e56f0cfd78a6"
  },
  "serious-traffic-offenses": {
   "modified": "2026-11-28",
