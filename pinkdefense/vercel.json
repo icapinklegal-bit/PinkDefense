@@ -3,6 +3,243 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "walterjpink.com"
+        }
+      ],
+      "destination": "https://www.pinkdefensegroup.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.walterjpink.com"
+        }
+      ],
+      "destination": "https://www.pinkdefensegroup.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/houston-criminal-defense-attorney",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/texas-criminal-defense",
+      "destination": "/practice-areas/",
+      "permanent": true
+    },
+    {
+      "source": "/criminal/criminal-law-faqs",
+      "destination": "/frequently-asked-question-faq/",
+      "permanent": true
+    },
+    {
+      "source": "/criminal/:path*",
+      "destination": "/practice-areas/",
+      "permanent": true
+    },
+    {
+      "source": "/houston-appeals-attorney",
+      "destination": "/appeals/",
+      "permanent": true
+    },
+    {
+      "source": "/houston-dui-dwi-attorney",
+      "destination": "/dwi-dui/",
+      "permanent": true
+    },
+    {
+      "source": "/houston-marijuana-defense-attorney",
+      "destination": "/marijuana-defense/",
+      "permanent": true
+    },
+    {
+      "source": "/houston-drug-crime-defense-lawyer",
+      "destination": "/drug-charges/",
+      "permanent": true
+    },
+    {
+      "source": "/houston-prescription-drug-charges",
+      "destination": "/drug-charges/prescription-drug-fraud/",
+      "permanent": true
+    },
+    {
+      "source": "/houston-assault-attorney",
+      "destination": "/violent-crimes/",
+      "permanent": true
+    },
+    {
+      "source": "/houston-aggravated-assault-lawyer",
+      "destination": "/violent-crimes/deadly-weapon/",
+      "permanent": true
+    },
+    {
+      "source": "/houston-murder-homicide-defense-lawyer",
+      "destination": "/violent-crimes/murder/",
+      "permanent": true
+    },
+    {
+      "source": "/houston-robbery-defense-lawyer",
+      "destination": "/violent-crimes/robbery/",
+      "permanent": true
+    },
+    {
+      "source": "/houston-domestic-violence-defense-attorney",
+      "destination": "/domestic-family-violence/",
+      "permanent": true
+    },
+    {
+      "source": "/houston-weapon-charge-attorney",
+      "destination": "/weapon-firearm-charges/",
+      "permanent": true
+    },
+    {
+      "source": "/houston-federal-crime-defense-attorney",
+      "destination": "/federal-crimes/",
+      "permanent": true
+    },
+    {
+      "source": "/houston-fraud-defense-attorney",
+      "destination": "/white-collar-crimes/",
+      "permanent": true
+    },
+    {
+      "source": "/houston-theft-crime-lawyer",
+      "destination": "/theft-property-crimes/",
+      "permanent": true
+    },
+    {
+      "source": "/houston-burglary-defense-lawyer",
+      "destination": "/theft-property-crimes/burglary/",
+      "permanent": true
+    },
+    {
+      "source": "/houston-auto-theft-defense-attorney",
+      "destination": "/theft-property-crimes/auto-theft/",
+      "permanent": true
+    },
+    {
+      "source": "/houston-expungement-lawyer",
+      "destination": "/expunctions-record-sealing/",
+      "permanent": true
+    },
+    {
+      "source": "/personal-injury-faqs",
+      "destination": "https://www.pinkinjurygroup.com/frequently-asked-question-faq/",
+      "permanent": true
+    },
+    {
+      "source": "/houston-car-accident-attorney",
+      "destination": "https://www.pinkinjurygroup.com/houston-car-accident-lawyer/",
+      "permanent": true
+    },
+    {
+      "source": "/houston-truck-accident-attorney",
+      "destination": "https://www.pinkinjurygroup.com/houston-truck-accident-lawyer/",
+      "permanent": true
+    },
+    {
+      "source": "/motorcycle-accident",
+      "destination": "https://www.pinkinjurygroup.com/houston-motorcycle-accident-lawyer/",
+      "permanent": true
+    },
+    {
+      "source": "/houston-medical-malpractice-attorney",
+      "destination": "https://www.pinkinjurygroup.com/houston-medical-malpractice-lawyer/",
+      "permanent": true
+    },
+    {
+      "source": "/houston-wrongful-death-attorney",
+      "destination": "https://www.pinkinjurygroup.com/houston-wrongful-death-lawyer/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/can-a-civil-case-lead-to-criminal-charges-in-texas",
+      "destination": "/white-collar-crimes/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/texas-dwi-and-dui-laws",
+      "destination": "/dwi-dui/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/first-offense-dwi-in-texas-can-result-in",
+      "destination": "/dwi-dui/first-dwi/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-get-out-of-a-dui-or-dwi",
+      "destination": "/dwi-dui/dwi-reduction-and-dismissal/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/drug-paraphernalia-charge",
+      "destination": "/drug-charges/possession-of-drug-paraphernalia/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/first-time-drug-possession-charges-in-texas",
+      "destination": "/drug-charges/possession-of-a-controlled-substance/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/domestic-violence-charges",
+      "destination": "/domestic-family-violence/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/domestic-violence-arrest",
+      "destination": "/domestic-family-violence/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/what-is-the-difference-between-violence-and-abuse",
+      "destination": "/domestic-family-violence/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/federal-crime-vs-state-crime",
+      "destination": "/federal-crimes/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/federal-crime",
+      "destination": "/federal-crimes/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/difference-between-assault-and-battery",
+      "destination": "/violent-crimes/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/assault-vs-aggravated-assault",
+      "destination": "/violent-crimes/deadly-weapon/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-long-do-pending-criminal-charges-take",
+      "destination": "/texas-criminal-process/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/if-charges-are-dropped-is-it-still-on-your-record",
+      "destination": "/expunctions-record-sealing/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/do-you-get-drug-tested-on-unsupervised-probation",
+      "destination": "/probation-violations/",
+      "permanent": true
+    },
+    {
       "source": "/contact-us",
       "destination": "/contact/",
       "permanent": true

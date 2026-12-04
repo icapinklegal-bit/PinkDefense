@@ -74,6 +74,7 @@ PinkDefense defends people accused of crimes in Houston, Harris County, Sugar La
 - [Arrests & Police Encounters](/arrests/)
 - [Student Defense](/student-defense/)
 - [Probation Violations](/probation-violations/)
+- [Criminal Appeals](/appeals/)
 - [First-Time Offenders](/first-time-offenders/)
 - [Out-of-County Offenders](/out-of-county-offenders/)
 

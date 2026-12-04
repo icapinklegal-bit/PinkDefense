@@ -49,7 +49,7 @@ KEYWORDS = ['PinkDefense', 'Pink Defense', 'Walter J. Pink', 'Walter J Pink', 'W
 
 import data_common as C  # shared reviews/results/categories
 PAGES = []
-for mod in ['p_core', 'p_hcf', 'p_dwi', 'p_drugs', 'p_violent', 'p_dv', 'p_sex', 'p_theft', 'p_weapons', 'p_misc', 'p_people', 'p_local', 'p_ai']:
+for mod in ['p_core', 'p_hcf', 'p_dwi', 'p_drugs', 'p_violent', 'p_dv', 'p_sex', 'p_theft', 'p_weapons', 'p_misc', 'p_people', 'p_local', 'p_ai', 'p_appeals']:
     PAGES += importlib.import_module(mod).PAGES
 BY_PATH = {p['path']: p for p in PAGES}
 
@@ -654,7 +654,7 @@ def main():
                 if t2 != t: open(fp, 'w', encoding='utf-8').write(t2)
     # vercel.json
     vj = {'cleanUrls': True, 'trailingSlash': True,
-          'redirects': [{'source': s, 'destination': d, 'permanent': True} for s, d in C.REDIRECTS],
+          'redirects': C.HOST_REDIRECTS + [{'source': s, 'destination': d, 'permanent': True} for s, d in C.REDIRECTS],
           'headers': [{'source': '/assets/(.*)', 'headers': [{'key': 'Cache-Control', 'value': 'public, max-age=31536000, immutable'}]},
                       {'source': '/((?!assets/).*)', 'headers': [{'key': 'Cache-Control', 'value': 'public, max-age=0, must-revalidate'}]},
                       {'source': '/(.*)', 'headers': [{'key': 'X-Content-Type-Options', 'value': 'nosniff'},

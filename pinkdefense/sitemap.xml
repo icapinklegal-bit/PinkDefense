@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://www.pinkdefensegroup.com/</loc><lastmod>2026-11-30</lastmod><priority>1.0</priority></url>
-<url><loc>https://www.pinkdefensegroup.com/practice-areas/</loc><lastmod>2026-11-30</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.pinkdefensegroup.com/practice-areas/</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
 <url><loc>https://www.pinkdefensegroup.com/about/</loc><lastmod>2026-11-30</lastmod><priority>0.6</priority></url>
 <url><loc>https://www.pinkdefensegroup.com/why-us/</loc><lastmod>2026-11-30</lastmod><priority>0.6</priority></url>
 <url><loc>https://www.pinkdefensegroup.com/attorneys/</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
@@ -273,4 +273,8 @@
 <url><loc>https://www.pinkdefensegroup.com/locations/galleria-uptown-criminal-defense-lawyer/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
 <url><loc>https://www.pinkdefensegroup.com/ai-and-your-case/</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority></url>
 <url><loc>https://www.pinkdefensegroup.com/resources/ai-and-the-law/</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.pinkdefensegroup.com/appeals/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+<url><loc>https://www.pinkdefensegroup.com/appeals/motion-for-new-trial/</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.pinkdefensegroup.com/appeals/direct-appeal/</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.pinkdefensegroup.com/appeals/writ-of-habeas-corpus/</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
 </urlset>
