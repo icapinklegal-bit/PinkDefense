@@ -654,7 +654,7 @@ def main():
                 if t2 != t: open(fp, 'w', encoding='utf-8').write(t2)
     # vercel.json
     vj = {'cleanUrls': True, 'trailingSlash': True,
-          'redirects': C.HOST_REDIRECTS + [{'source': s, 'destination': d, 'permanent': True} for s, d in C.REDIRECTS],
+          'redirects': [{'source': s, 'destination': d, 'permanent': True} for s, d in C.REDIRECTS],
           'headers': [{'source': '/assets/(.*)', 'headers': [{'key': 'Cache-Control', 'value': 'public, max-age=31536000, immutable'}]},
                       {'source': '/((?!assets/).*)', 'headers': [{'key': 'Cache-Control', 'value': 'public, max-age=0, must-revalidate'}]},
                       {'source': '/(.*)', 'headers': [{'key': 'X-Content-Type-Options', 'value': 'nosniff'},

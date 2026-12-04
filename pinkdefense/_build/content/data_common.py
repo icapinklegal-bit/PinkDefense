@@ -183,46 +183,7 @@ Federal cases are investigated for months before charges. We engage early with A
 }
 
 
-# walterjpink.com legacy URLs (pages and blog posts) mapped to their PinkDefense / PinkInjury equivalents
-INJ = 'https://www.pinkinjurygroup.com'
-WJP_REDIRECTS = [
-    ('/houston-criminal-defense-attorney', '/'), ('/texas-criminal-defense', '/practice-areas/'),
-    ('/criminal/criminal-law-faqs', '/frequently-asked-question-faq/'), ('/criminal/:path*', '/practice-areas/'),
-    ('/houston-appeals-attorney', '/appeals/'),
-    ('/houston-dui-dwi-attorney', '/dwi-dui/'), ('/houston-marijuana-defense-attorney', '/marijuana-defense/'),
-    ('/houston-drug-crime-defense-lawyer', '/drug-charges/'), ('/houston-prescription-drug-charges', '/drug-charges/prescription-drug-fraud/'),
-    ('/houston-assault-attorney', '/violent-crimes/'), ('/houston-aggravated-assault-lawyer', '/violent-crimes/deadly-weapon/'),
-    ('/houston-murder-homicide-defense-lawyer', '/violent-crimes/murder/'), ('/houston-robbery-defense-lawyer', '/violent-crimes/robbery/'),
-    ('/houston-domestic-violence-defense-attorney', '/domestic-family-violence/'),
-    ('/houston-weapon-charge-attorney', '/weapon-firearm-charges/'), ('/houston-federal-crime-defense-attorney', '/federal-crimes/'),
-    ('/houston-fraud-defense-attorney', '/white-collar-crimes/'), ('/houston-theft-crime-lawyer', '/theft-property-crimes/'),
-    ('/houston-burglary-defense-lawyer', '/theft-property-crimes/burglary/'), ('/houston-auto-theft-defense-attorney', '/theft-property-crimes/auto-theft/'),
-    ('/houston-expungement-lawyer', '/expunctions-record-sealing/'),
-    ('/personal-injury-faqs', INJ + '/frequently-asked-question-faq/'),
-    ('/houston-car-accident-attorney', INJ + '/houston-car-accident-lawyer/'), ('/houston-truck-accident-attorney', INJ + '/houston-truck-accident-lawyer/'),
-    ('/motorcycle-accident', INJ + '/houston-motorcycle-accident-lawyer/'), ('/houston-medical-malpractice-attorney', INJ + '/houston-medical-malpractice-lawyer/'),
-    ('/houston-wrongful-death-attorney', INJ + '/houston-wrongful-death-lawyer/'),
-    ('/blog/can-a-civil-case-lead-to-criminal-charges-in-texas', '/white-collar-crimes/'),
-    ('/blog/texas-dwi-and-dui-laws', '/dwi-dui/'), ('/blog/first-offense-dwi-in-texas-can-result-in', '/dwi-dui/first-dwi/'),
-    ('/blog/how-to-get-out-of-a-dui-or-dwi', '/dwi-dui/dwi-reduction-and-dismissal/'),
-    ('/blog/drug-paraphernalia-charge', '/drug-charges/possession-of-drug-paraphernalia/'),
-    ('/blog/first-time-drug-possession-charges-in-texas', '/drug-charges/possession-of-a-controlled-substance/'),
-    ('/blog/domestic-violence-charges', '/domestic-family-violence/'), ('/blog/domestic-violence-arrest', '/domestic-family-violence/'),
-    ('/blog/what-is-the-difference-between-violence-and-abuse', '/domestic-family-violence/'),
-    ('/blog/federal-crime-vs-state-crime', '/federal-crimes/'), ('/blog/federal-crime', '/federal-crimes/'),
-    ('/blog/difference-between-assault-and-battery', '/violent-crimes/'), ('/blog/assault-vs-aggravated-assault', '/violent-crimes/deadly-weapon/'),
-    ('/blog/how-long-do-pending-criminal-charges-take', '/texas-criminal-process/'),
-    ('/blog/if-charges-are-dropped-is-it-still-on-your-record', '/expunctions-record-sealing/'),
-    ('/blog/do-you-get-drug-tested-on-unsupervised-probation', '/probation-violations/'),
-]
-
-# If walterjpink.com (or www.) is ever pointed at this Vercel project, every request on that host
-# is sent to the same path on pinkdefensegroup.com, where the path rules below finish the mapping.
-HOST_REDIRECTS = [{'source': '/:path*', 'has': [{'type': 'host', 'value': h}],
-                   'destination': 'https://www.pinkdefensegroup.com/:path*', 'permanent': True}
-                  for h in ('walterjpink.com', 'www.walterjpink.com')]
-
-REDIRECTS = WJP_REDIRECTS + [
+REDIRECTS = [
     ('/contact-us', '/contact/'), ('/attorney-profile', '/attorneys/'), ('/home/why-us', '/why-us/'),
     ('/results', '/case-results/'), ('/policies', '/frequently-asked-question-faq/'),
     ('/practice-areas/:cat/:sub', '/:cat/:sub/'), ('/blog/:path*', '/resources/'), ('/video-embed/:path*', '/videos/'),
