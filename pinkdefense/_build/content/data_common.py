@@ -311,14 +311,16 @@ SAME_AS = {
                 'https://www.linkedin.com/in/ishmael-pink-846963137/',
                 'https://lawyers.justia.com/lawyer/ishmael-gabriel-ali-pink-1578900',
                 'https://mytexasdefenselawyer.com/attorney-profiles/ishmael-gabriel-ali-pink-24110870',
-                'https://www.instagram.com/ishmael_ali_pink/'],
+                'https://www.instagram.com/ishmael_ali_pink/',
+                'https://www.texasbar.com/AM/Template.cfm?Section=Find_A_Lawyer&template=/Customsource/MemberDirectory/MemberDirectoryDetail.cfm&ContactID=359185'],
     'augustin': ['https://walterjpink.com/augustin-t-pink/',
                  'https://www.avvo.com/attorneys/77056-tx-augustin-pink-207748.html',
                  'https://lawyers.justia.com/lawyer/augustin-tyrone-pink-209004',
                  'https://www.experience.com/reviews/augustin-12051025',
                  'https://www.martindale.com/attorney/mr-augustin-tyrone-pink-2131463/',
                  'https://www.lawyers.com/houston/texas/augustin-tyrone-pink-2131463-a/',
-                 'https://www.lawyer.com/augustin-pink-tyrone.html'],
+                 'https://www.lawyer.com/augustin-pink-tyrone.html',
+                 'https://www.texasbar.com/am/template.cfm?section=Find_a_Lawyer&Template=/Customsource/MemberDirectory/MemberDirectoryDetail.cfm&contactid=226090'],
     'clement': ['https://walterjpink.com/clement-b-pink/',
                 'https://whoswhopr.com/2020/07/top-attorney-clement-b-pink/',
                 'https://lawyers.justia.com/lawyer/clement-b-pink-208269',
@@ -327,13 +329,49 @@ SAME_AS = {
                 'https://www.martindale.com/attorney/mr-clement-bernard-pink-1667671/',
                 'https://www.avvo.com/attorneys/77056-tx-clement-pink-52739.html',
                 'https://www.lawyers.com/houston/texas/clement-bernard-pink-1667671-a/',
-                'https://lawyers.findlaw.com/texas/houston/4684596_1/'],
+                'https://lawyers.findlaw.com/texas/houston/4684596_1/',
+                'https://www.texasbar.com/AM/Template.cfm?Section=Find_A_Lawyer&template=/Customsource/MemberDirectory/MemberDirectoryDetail.cfm&ContactID=200258',
+                'https://mytexasdefenselawyer.com/attorney-profiles/mr-clement-b-pink-24008950',
+                'https://www.soradin.com/estate-attorney/clement-pink-houston-tx',
+                'https://www.lawyer-map.com/Pink_Clement__Walter_J_Pink_and_Association_Lawyers_in_Houston_Texas_184159',
+                'https://walterjpink.com/attorneys/',
+                'https://www.linkedin.com/in/bernard-pink-32353688/'],
     'walter': ['https://walterjpink.com/about-houston-attorney-walter-j-pink/',
                'https://www.legacy.com/us/obituaries/houstonchronicle/name/walter-pink-obituary?id=8568093'],
-    # firm-level listings for Walter J. Pink & Associates, PC
     'wjp': ['https://walterjpink.com/',
             'https://www.facebook.com/pinklawfirm/',
             'https://www.attorneyatlaw.com/firms/walter-j-pink-associates-pc',
             'https://walter-j-pink-associates-pc.wheree.com/',
-            'https://reviews.birdeye.com/walter-j-pink-associates-177751434893398'],
+            'https://reviews.birdeye.com/walter-j-pink-associates-177751434893398',
+            'https://walterjpink.com/llms-info/'],
 }
+
+NEW_SBOT = {'ishmael': 'https://www.texasbar.com/AM/Template.cfm?Section=Find_A_Lawyer&template=/Customsource/MemberDirectory/MemberDirectoryDetail.cfm&ContactID=359185', 'augustin': 'https://www.texasbar.com/am/template.cfm?section=Find_a_Lawyer&Template=/Customsource/MemberDirectory/MemberDirectoryDetail.cfm&contactid=226090', 'clement': 'https://www.texasbar.com/AM/Template.cfm?Section=Find_A_Lawyer&template=/Customsource/MemberDirectory/MemberDirectoryDetail.cfm&ContactID=200258'}
+
+# Licenses and court admissions. Hidden structured data only (schema.org hasCredential).
+SDTX_SEARCH = 'https://ecf.txsd.uscourts.gov/SDTX/AttorneyStatusPublicWebsite'
+_SDTX = {'@type': 'EducationalOccupationalCredential', 'credentialCategory': 'license',
+         'name': 'Admitted to practice before the U.S. District Court for the Southern District of Texas',
+         'recognizedBy': {'@type': 'GovernmentOrganization', 'name': 'United States District Court for the Southern District of Texas',
+                          'url': 'https://www.txsd.uscourts.gov/'},
+         'url': SDTX_SEARCH}
+
+
+def _sbot(url):
+    return {'@type': 'EducationalOccupationalCredential', 'credentialCategory': 'license',
+            'name': 'Licensed attorney, State Bar of Texas',
+            'recognizedBy': {'@type': 'Organization', 'name': 'State Bar of Texas', 'url': 'https://www.texasbar.com/'},
+            'url': url}
+
+
+CREDENTIALS = {
+    'ishmael': [_sbot(NEW_SBOT['ishmael']), _SDTX],
+    'augustin': [_sbot(NEW_SBOT['augustin']), _SDTX],
+    'clement': [_sbot(NEW_SBOT['clement'])],
+    'walter': [_SDTX],
+}
+
+
+def cred(key):
+    """Extra schema fields for a person: {'hasCredential': [...]} or {}."""
+    return {'hasCredential': CREDENTIALS[key]} if key in CREDENTIALS else {}
