@@ -245,8 +245,7 @@ WALTER_ID = SITE_URL + '/attorneys/walter-j-pink/#person'
 def org_node():
     return {
         '@type': ['LegalService', 'LocalBusiness'], '@id': ORG_ID, 'name': FIRM,
-        'alternateName': ['Walter J. Pink & Associates, PC', 'Walter J. Pink & Associates', 'Pink Defense', 'Pink Defense Group', 'PinkDefense Houston', 'Pink Law', 'Pink Law Group', 'Pink Law Enterprise', 'Pink Esquire'],
-        'foundingDate': '1972',
+        'alternateName': ['Pink Defense', 'Pink Defense Group', 'PinkDefense Houston', 'Pink Esquire'],
         'description': f'{FIRM} is a Houston, Texas law practice led by attorney Ishmael G. A. Pink handling criminal defense, DWI, white-collar and federal criminal cases in Harris County and Fort Bend County. {AFFIL}.',
         'url': SITE_URL + '/', 'logo': SITE_URL + '/assets/img/icon-512.png', 'image': SITE_URL + '/assets/img/og-image.png',
         'telephone': TEL, 'email': EMAIL, 'priceRange': 'Free consultation',
@@ -269,22 +268,37 @@ def org_node():
             {'@type': 'Person', '@id': SITE_URL + '/attorneys/clement-b-pink/#person', 'name': 'Clement Bernard Pink', 'alternateName': 'Clement B. Pink',
              'jobTitle': 'Special Counsel', 'url': SITE_URL + '/attorneys/clement-b-pink/', 'sameAs': C.SAME_AS['clement'], **C.cred('clement')},
             {'@id': SITE_URL + '/attorneys/ikenna-okoro/#person'}, {'@id': SITE_URL + '/attorneys/femi-aborisade/#person'}],
-        'subjectOf': C.PRESS,
-        'memberOf': {'@type': 'Organization', 'name': 'Pink Law Enterprise'},
-        'department': [{'@type': 'LegalService', 'name': 'PinkInjury', 'url': INJURY_URL},
-                       {'@type': 'LegalService', 'name': 'PinkBusiness', 'url': BUSINESS_URL}],
-        'sameAs': [u for u in dict.fromkeys(C.SAME_AS['wjp'] + [YT_CHANNEL]) if 'llms-info' not in u],
+        'sameAs': [YT_CHANNEL],
         'slogan': AFFIL,
-        'parentOrganization': {'@type': 'Organization', 'name': 'Pink Law Enterprise', 'url': 'https://www.pinkdefensegroup.com/PinkLawEnterprise'},
+        'parentOrganization': {'@id': ENT_ID},
         'contactPoint': {'@type': 'ContactPoint', 'telephone': TEL, 'email': EMAIL, 'contactType': 'Free consultation (call or text)',
                          'areaServed': ['US-TX'], 'availableLanguage': ['English']},
     }
 
+ENT_ID = SITE_URL + '/#enterprise'
+
+def enterprise_node():
+    """Primary entity: Pink Law Enterprise (DBA of Pink Law Group PLLC). walterjpink.com and its profiles point here."""
+    return {
+        '@type': ['Organization', 'LegalService'], '@id': ENT_ID, 'name': 'Pink Law Enterprise', 'legalName': 'Pink Law Group PLLC',
+        'alternateName': ['Pink Law Group', 'Pink Law Group PLLC', 'Pink Law', 'Walter J. Pink & Associates, PC', 'Walter J. Pink & Associates', 'Walter J. Pink'],
+        'url': SITE_URL + '/', 'mainEntityOfPage': SITE_URL + '/PinkLawEnterprise',
+        'logo': SITE_URL + '/assets/img/icon-512.png', 'foundingDate': '1972', 'founder': {'@id': WALTER_ID},
+        'telephone': TEL, 'email': EMAIL,
+        'address': {'@type': 'PostalAddress', 'streetAddress': f'{STREET}, {SUITE}', 'addressLocality': CITY,
+                    'addressRegion': REGION, 'postalCode': ZIP, 'addressCountry': 'US'},
+        'subOrganization': [{'@id': ORG_ID},
+                            {'@type': 'LegalService', 'name': 'PinkInjury', 'url': INJURY_URL},
+                            {'@type': 'LegalService', 'name': 'PinkBusiness', 'url': BUSINESS_URL}],
+        'sameAs': [u for u in dict.fromkeys(C.SAME_AS['wjp'] + [YT_CHANNEL]) if 'llms-info' not in u],
+        'subjectOf': C.PRESS,
+    }
+
 def page_schema(p, crumbs):
-    g = [org_node(),
+    g = [enterprise_node(), org_node(),
          {'@type': 'WebSite', '@id': SITE_URL + '/#website', 'url': SITE_URL + '/', 'name': FIRM,
           'alternateName': ['Pink Defense', 'Pink Defense Group', 'Pink Law', 'Pink Law Group', 'Pink Law Enterprise', 'Walter J. Pink & Associates', 'Pink Esquire'],
-          'publisher': {'@id': ORG_ID}, 'inLanguage': 'en-US'},
+          'publisher': {'@id': ENT_ID}, 'inLanguage': 'en-US'},
          {'@type': p.get('schema_type', 'WebPage'), '@id': absu(p['path']) + '#webpage', 'url': absu(p['path']),
           'name': p['title_tag'], 'description': p['desc'], 'isPartOf': {'@id': SITE_URL + '/#website'},
           'about': {'@id': ORG_ID}, 'inLanguage': 'en-US', 'datePublished': p.get('_pub', SITE_LAUNCH), 'dateModified': p.get('_mod', TODAY),
@@ -295,10 +309,10 @@ def page_schema(p, crumbs):
                   'provider': {'@id': ORG_ID}, 'url': absu(p['path']),
                   'areaServed': {'@type': 'City', 'name': p['area'].replace('Galleria and Uptown', 'Houston') + ', TX'}})
     if p.get('schema_extra'):
-        g[2].update(p['schema_extra'])
-        g[2].update({'author': {'@id': ORG_ID}, 'publisher': {'@id': ORG_ID}, 'image': SITE_URL + p.get('og_image', '/assets/img/og-image.png'),
-                     'mainEntityOfPage': g[2]['url']})
-        if p.get('canonical'): g[2]['isBasedOn'] = p['canonical']
+        g[3].update(p['schema_extra'])
+        g[3].update({'author': {'@id': ORG_ID}, 'publisher': {'@id': ORG_ID}, 'image': SITE_URL + p.get('og_image', '/assets/img/og-image.png'),
+                     'mainEntityOfPage': g[3]['url']})
+        if p.get('canonical'): g[3]['isBasedOn'] = p['canonical']
     if crumbs:
         g.append({'@type': 'BreadcrumbList', 'itemListElement': [
             {'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': SITE_URL + h} for i, (h, n) in enumerate(crumbs)]})
@@ -313,7 +327,7 @@ def page_schema(p, crumbs):
         pr = dict(p['person']); pr['url'] = absu(p['path']); pr['@id'] = absu(p['path']) + '#person'
         rel = {'worksFor': {'@id': ORG_ID}} if not pr.get('deathDate') else {}
         g.append({'@type': 'Person'} | pr | rel | {'@type': 'Person', 'affiliation': [{'@type': 'Organization', 'name': 'Walter J. Pink & Associates, PC'}, {'@type': 'Organization', 'name': 'Pink Law Enterprise'}]})
-        g[2]['mainEntity'] = {'@id': pr['@id']}
+        g[3]['mainEntity'] = {'@id': pr['@id']}
     return json.dumps({'@context': 'https://schema.org', '@graph': g}, ensure_ascii=False)
 
 def head(p, crumbs):
