@@ -20,19 +20,28 @@ NAV = [
         ('/white-collar-crimes/', 'White-Collar & Fraud'), ('/weapon-firearm-charges/', 'Weapons Charges'),
         ('/federal-crimes/', 'Federal Crimes'), ('/serious-traffic-offenses/', 'Serious Traffic Offenses'),
         ('/expunctions-record-sealing/', 'Expunctions & Record Sealing'), ('/jail-release/', 'Jail Release & Bond')]),
-    ('/case-results/', 'Results'),
-    ('/testimonials/', 'Reviews'),
+    ('/case-results/', 'Results & Reviews', [('/case-results/', 'Case Results'), ('/testimonials/', 'Client Reviews')]),
     ('/attorneys/', 'Attorneys', [
         ('/attorneys/walter-j-pink/', 'Walter J. Pink, Founder'),
         ('/attorneys/ishmael-pink/', 'Ishmael G. A. Pink'), ('/attorneys/augustin-t-pink/', 'Augustin T. Pink'),
         ('/attorneys/clement-b-pink/', 'Clement B. Pink'),
         ('/attorneys/ikenna-okoro/', 'Ikenna Okoro, Of Counsel'), ('/attorneys/femi-aborisade/', 'Femi Aborisade, Of Counsel'),
-        ('/about/', 'About the Firm'), ('/ai-and-your-case/', 'AI & Your Case: Our Promise')]),
+        ('/about/', 'About the Firm')]),
     ('/contact/', 'Contact'),
     ('/other-practices/', 'Other Divisions', [
         ('/other-practices/', 'Pink Law Enterprise Divisions'),
         ('https://www.pinkinjurygroup.com/', 'Personal Injury: PinkInjuryGroup.com'),
         ('https://www.pinkbusinessgroup.com/', 'Business & Transactions: PinkBusinessGroup.com')]),
+    ('/site-map/', 'Directory', [
+        ('/frequently-asked-question-faq/', 'FAQ'),
+        ('/resources/', 'Articles & Resources'),
+        ('/texas-criminal-process/', 'Guides: The Texas Criminal Process'),
+        ('/ai-and-your-case/', 'AI & Your Case: Our Promise'),
+        ('/resources/ai-and-the-law/', 'AI and the Law: What Texas Clients Need to Know'),
+        ('/why-us/', 'Why Choose PinkDefense'),
+        ('/locations/', 'Locations We Serve'),
+        ('/videos/', 'Videos'),
+        ('/site-map/', 'Full Site Map')]),
 ]
 
 FOOT_PRACTICE = [('/dwi-dui/', 'DWI Defense'), ('/drug-charges/', 'Drug Crimes'), ('/violent-crimes/', 'Violent Crimes'),
