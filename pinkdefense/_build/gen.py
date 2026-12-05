@@ -244,7 +244,7 @@ WALTER_ID = SITE_URL + '/attorneys/walter-j-pink/#person'
 
 def org_node():
     return {
-        '@type': ['LegalService', 'LocalBusiness'], '@id': ORG_ID, 'name': FIRM,
+        '@type': ['LegalService', 'LocalBusiness'], '@id': ORG_ID, 'name': FIRM, 'legalName': 'Pink Law Group PLLC',
         'alternateName': ['Pink Defense', 'Pink Defense Group', 'PinkDefense Houston', 'Pink Esquire'],
         'description': f'{FIRM} is a Houston, Texas law practice led by attorney Ishmael G. A. Pink handling criminal defense, DWI, white-collar and federal criminal cases in Harris County and Fort Bend County. {AFFIL}.',
         'url': SITE_URL + '/', 'logo': SITE_URL + '/assets/img/icon-512.png', 'image': SITE_URL + '/assets/img/og-image.png',
