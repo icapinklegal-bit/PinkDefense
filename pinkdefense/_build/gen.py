@@ -37,6 +37,7 @@ FORM_ACTION = f'https://formsubmit.co/{EMAIL}'
 SMS = 'sms:' + TEL + '?&body=' + 'Hi%2C%20I%20would%20like%20to%20speak%20with%20an%20attorney%20about%20a%20case.'
 SMS_ICON = '<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" style="vertical-align:-3px;margin-right:6px"><path fill="currentColor" d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H8l-4 4V6a2 2 0 0 1 2-2z"/></svg>'
 MAP_EMBED = 'https://www.google.com/maps?q=1717+St.+James+Place+Suite+690+Houston+TX+77056&output=embed'
+GBP_URL = 'https://maps.app.goo.gl/2wBAhXsHYKtF9Q6r6'  # Google Business Profile: Pink Law Group PLLC
 MAP_LINK = 'https://www.google.com/maps/search/?api=1&query=1717+St.+James+Place+Suite+690+Houston+TX+77056'
 
 AREAS = ['Houston', 'Harris County', 'Fort Bend County', 'Sugar Land', 'Missouri City', 'Richmond', 'Rosenberg',
@@ -252,7 +253,7 @@ def org_node():
         'address': {'@type': 'PostalAddress', 'streetAddress': f'{STREET}, {SUITE}', 'addressLocality': CITY,
                     'addressRegion': REGION, 'postalCode': ZIP, 'addressCountry': 'US'},
         'geo': {'@type': 'GeoCoordinates', 'latitude': LAT, 'longitude': LNG},
-        'hasMap': MAP_LINK,
+        'hasMap': GBP_URL,
         'areaServed': [{'@type': 'City', 'name': 'Houston, TX'}, {'@type': 'AdministrativeArea', 'name': 'Harris County, TX'},
                        {'@type': 'AdministrativeArea', 'name': 'Fort Bend County, TX'}] +
                       [{'@type': 'City', 'name': f'{a}, TX'} for a in ['Sugar Land', 'Missouri City', 'Richmond', 'Rosenberg', 'Stafford', 'Katy', 'Fulshear', 'Needville']],
@@ -268,7 +269,7 @@ def org_node():
             {'@type': 'Person', '@id': SITE_URL + '/attorneys/clement-b-pink/#person', 'name': 'Clement Bernard Pink', 'alternateName': 'Clement B. Pink',
              'jobTitle': 'Special Counsel', 'url': SITE_URL + '/attorneys/clement-b-pink/', 'sameAs': C.SAME_AS['clement'], **C.cred('clement')},
             {'@id': SITE_URL + '/attorneys/ikenna-okoro/#person'}, {'@id': SITE_URL + '/attorneys/femi-aborisade/#person'}],
-        'sameAs': [YT_CHANNEL],
+        'sameAs': [GBP_URL, YT_CHANNEL],
         'slogan': AFFIL,
         'parentOrganization': {'@id': ENT_ID},
         'contactPoint': {'@type': 'ContactPoint', 'telephone': TEL, 'email': EMAIL, 'contactType': 'Free consultation (call or text)',
@@ -290,7 +291,7 @@ def enterprise_node():
         'subOrganization': [{'@id': ORG_ID},
                             {'@type': 'LegalService', 'name': 'PinkInjury', 'url': INJURY_URL},
                             {'@type': 'LegalService', 'name': 'PinkBusiness', 'url': BUSINESS_URL}],
-        'sameAs': [u for u in dict.fromkeys(C.SAME_AS['wjp'] + [YT_CHANNEL]) if 'llms-info' not in u],
+        'sameAs': [GBP_URL] + [u for u in dict.fromkeys(C.SAME_AS['wjp'] + [YT_CHANNEL]) if 'llms-info' not in u],
         'subjectOf': C.PRESS,
     }
 
