@@ -323,6 +323,7 @@ PRESS_ISHMAEL = [
 SAME_AS = {
     'ishmael': ['https://walterjpink.com/ishmael-g-a-pink/',
                 'https://www.linkedin.com/in/ishmael-pink-846963137/',
+                'https://www.avvo.com/attorneys/77054-tx-ishmael-pink-5021228.html',
                 'https://lawyers.justia.com/lawyer/ishmael-gabriel-ali-pink-1578900',
                 'https://mytexasdefenselawyer.com/attorney-profiles/ishmael-gabriel-ali-pink-24110870',
                 'https://www.instagram.com/ishmael_ali_pink/',
@@ -357,7 +358,14 @@ SAME_AS = {
             'https://www.attorneyatlaw.com/firms/walter-j-pink-associates-pc',
             'https://walter-j-pink-associates-pc.wheree.com/',
             'https://reviews.birdeye.com/walter-j-pink-associates-177751434893398',
-            'https://walterjpink.com/llms-info/'],
+            'https://walterjpink.com/llms-info/',
+            'https://www.linkedin.com/company/walter-j-pink-associates/',
+            'https://foursquare.com/v/5ccc6cf2db1d81002ce953f6'],
+    # Pink Law Group listings (Nextdoor, Bing Places, LinkedIn, Foursquare). Hidden structured data only.
+    'pinklaw': ['https://nextdoor.com/page/pink-law-group-houston-tx/',
+                'https://www.bing.com/forbusiness/singleEntity?bizid=821e524a-1ba2-4b77-9eff-e5be37e9cd84',
+                'https://www.linkedin.com/company/pink-law-group/',
+                'https://foursquare.com/v/6b1601b8def7b67939576d5f'],
 }
 
 NEW_SBOT = {'ishmael': 'https://www.texasbar.com/AM/Template.cfm?Section=Find_A_Lawyer&template=/Customsource/MemberDirectory/MemberDirectoryDetail.cfm&ContactID=359185', 'augustin': 'https://www.texasbar.com/am/template.cfm?section=Find_a_Lawyer&Template=/Customsource/MemberDirectory/MemberDirectoryDetail.cfm&contactid=226090', 'clement': 'https://www.texasbar.com/AM/Template.cfm?Section=Find_A_Lawyer&template=/Customsource/MemberDirectory/MemberDirectoryDetail.cfm&ContactID=200258'}

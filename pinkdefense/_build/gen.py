@@ -269,7 +269,7 @@ def org_node():
             {'@type': 'Person', '@id': SITE_URL + '/attorneys/clement-b-pink/#person', 'name': 'Clement Bernard Pink', 'alternateName': 'Clement B. Pink',
              'jobTitle': 'Special Counsel', 'url': SITE_URL + '/attorneys/clement-b-pink/', 'sameAs': C.SAME_AS['clement'], **C.cred('clement')},
             {'@id': SITE_URL + '/attorneys/ikenna-okoro/#person'}, {'@id': SITE_URL + '/attorneys/femi-aborisade/#person'}],
-        'sameAs': [GBP_URL, YT_CHANNEL],
+        'sameAs': [GBP_URL] + C.SAME_AS['pinklaw'] + [YT_CHANNEL],
         'slogan': AFFIL,
         'parentOrganization': {'@id': ENT_ID},
         'contactPoint': {'@type': 'ContactPoint', 'telephone': TEL, 'email': EMAIL, 'contactType': 'Free consultation (call or text)',
@@ -291,7 +291,7 @@ def enterprise_node():
         'subOrganization': [{'@id': ORG_ID},
                             {'@type': 'LegalService', 'name': 'PinkInjury', 'url': INJURY_URL},
                             {'@type': 'LegalService', 'name': 'PinkBusiness', 'url': BUSINESS_URL}],
-        'sameAs': [GBP_URL] + [u for u in dict.fromkeys(C.SAME_AS['wjp'] + [YT_CHANNEL]) if 'llms-info' not in u],
+        'sameAs': [GBP_URL] + C.SAME_AS['pinklaw'] + [u for u in dict.fromkeys(C.SAME_AS['wjp'] + [YT_CHANNEL]) if 'llms-info' not in u],
         'subjectOf': C.PRESS,
     }
 
