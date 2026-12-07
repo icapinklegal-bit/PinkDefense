@@ -1,8 +1,8 @@
 {
  "about": {
-  "modified": "2026-11-30",
+  "modified": "2026-12-07",
   "published": "2026-11-27",
-  "sig": "832f59c0adecb72d61cf223a91f7a575"
+  "sig": "9c010afcc603cbb4324f915a494ef206"
  },
  "ai-and-your-case": {
   "modified": "2026-12-01",
@@ -150,9 +150,9 @@
   "sig": "89dd1bdabf7fe41caf63b9dee47ccc46"
  },
  "case-results": {
-  "modified": "2026-11-28",
+  "modified": "2026-12-07",
   "published": "2026-11-27",
-  "sig": "45e806b5233208dc09d2ea4a1fcad3e8"
+  "sig": "650a38b8589de5c2911c24bb876af353"
  },
  "contact": {
   "modified": "2026-11-28",
@@ -165,9 +165,9 @@
   "sig": "831fdf0052619b08889001d4c0f29fc5"
  },
  "domestic-family-violence": {
-  "modified": "2026-11-28",
+  "modified": "2026-12-07",
   "published": "2026-11-27",
-  "sig": "7aac2542541596619d74251d6dac0b29"
+  "sig": "9cc0fd53ee69e4761f008ff677730f58"
  },
  "domestic-family-violence/abandoning-or-endangering-a-child": {
   "modified": "2026-11-28",
@@ -665,9 +665,9 @@
   "sig": "2afb3924fcb88842b494321a8e635d06"
  },
  "federal-crimes/federal-sentencing": {
-  "modified": "2026-11-28",
+  "modified": "2026-12-07",
   "published": "2026-11-27",
-  "sig": "4e837bfdd5d423a144ab931d06e9bda6"
+  "sig": "6d322afe416d81ea478f1bbed4d32cf1"
  },
  "felonies": {
   "modified": "2026-11-28",
@@ -845,9 +845,9 @@
   "sig": "e49a9c5ed9e8e9e11752651c95fc630e"
  },
  "other-practices": {
-  "modified": "2026-11-30",
+  "modified": "2026-12-07",
   "published": "2026-11-27",
-  "sig": "4c09c45656df9eb39647dec0837cc359"
+  "sig": "b748e3787f23353597737ce741a0f59b"
  },
  "out-of-county-offenders": {
   "modified": "2026-11-28",
@@ -1050,9 +1050,9 @@
   "sig": "ce10065d46376aa190eeb402005579af"
  },
  "testimonials": {
-  "modified": "2026-11-28",
+  "modified": "2026-12-07",
   "published": "2026-11-27",
-  "sig": "df32d595dbb6a43b537f85df38b72395"
+  "sig": "cc11eb0f7cda0f1c68af5e93299df9dd"
  },
  "texas-criminal-process": {
   "modified": "2026-11-28",
@@ -1230,9 +1230,9 @@
   "sig": "5d338ed7afe023d0c3f842972fcfdfe9"
  },
  "violent-crimes": {
-  "modified": "2026-11-28",
+  "modified": "2026-12-07",
   "published": "2026-11-27",
-  "sig": "94acb2d8330d968ab36ba129bb38e6f6"
+  "sig": "d71eea6f19f6bdf16d7ef5a79cbcf8d4"
  },
  "violent-crimes/assault-by-contact": {
   "modified": "2026-11-28",
@@ -1280,9 +1280,9 @@
   "sig": "b9576f445be5ee00d3d96994fb4e9965"
  },
  "violent-crimes/murder": {
-  "modified": "2026-11-30",
+  "modified": "2026-12-07",
   "published": "2026-11-27",
-  "sig": "0e39229eb149ee0e4996afe289c85aa7"
+  "sig": "43bfca5ff6396cc575e71a0fef9827a1"
  },
  "violent-crimes/public-servant": {
   "modified": "2026-11-30",

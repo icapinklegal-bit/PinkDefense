@@ -23,7 +23,7 @@ NAV = [
         ('/jail-release/', 'Jail Release & Bond')]),
     ('/case-results/', 'Results & Reviews', [('/case-results/', 'Case Results'), ('/testimonials/', 'Client Reviews')]),
     ('/attorneys/', 'Attorneys', [
-        ('/attorneys/walter-j-pink/', 'Walter J. Pink, Founder'),
+        ('/attorneys/walter-j-pink/', 'Walter J. Pink, Founder (d. 2005)'),
         ('/attorneys/ishmael-pink/', 'Ishmael G. A. Pink'), ('/attorneys/augustin-t-pink/', 'Augustin T. Pink'),
         ('/attorneys/clement-b-pink/', 'Clement B. Pink'),
         ('/attorneys/ikenna-okoro/', 'Ikenna Okoro, Of Counsel'), ('/attorneys/femi-aborisade/', 'Femi Aborisade, Of Counsel'),
@@ -75,13 +75,11 @@ REVIEWS = [
     ('Kiundra A.', "Because of Mr. Pink my family has closure and can move on with our lives."),
     ('Lisa D.', "They are not just a remarkable attorney but also a compassionate human being who genuinely cares about their clients."),
     ('Heather B.', "He was always very prompt on answering my calls or texts."),
-    ('Nicole S.', "He is simply the best in the business."),
     ('Sophia T.', "He treated my daughter with respect and dignity."),
     ('Lakeisha P.', "He demonstrated an impressive depth of knowledge in juvenile law."),
     ('Shanta W.', "I highly recommend Mr. Walter Pink to anyone in need of a skilled and dedicated criminal defense lawyer."),
     ('Traveon A.', "I am incredibly grateful for the outstanding legal representation provided by Mr. Walter Pink."),
     ('Cohen S.', "I am delighted to share my exceptional experience with Mr. Pink."),
-    ('Dajah T.', "His work is extravagantly incomparable to others."),
 ]
 
 # Results published by Walter J. Pink & Associates, PC. (matter, outcome, detail)

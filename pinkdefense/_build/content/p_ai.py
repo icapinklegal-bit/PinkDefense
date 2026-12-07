@@ -16,7 +16,7 @@ CFG = {
     'defense': dict(firm='PinkDefense', word='case', stakes='your freedom, your record and your future',
                     fee='For most criminal cases we quote a flat fee up front, after a free consultation. That fee pays for attorney work on your defense.'),
     'injury': dict(firm='PinkInjury', word='claim', stakes="your recovery, your medical bills and your family's future",
-                   fee='Our personal injury cases are handled on a contingency fee: you pay nothing unless we win. When we are paid, it is for attorney work on your claim.'),
+                   fee='Our personal injury cases are handled on a contingency fee: you owe nothing unless we win. When we are paid, it is for attorney work on your claim.'),
     'business': dict(firm='PinkBusiness', word='matter', stakes='your company, your contracts and everything you have built',
                      fee='Whatever fee arrangement we agree on for your matter, it pays for attorney work.'),
 }[SITE]

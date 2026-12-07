@@ -233,7 +233,7 @@ def footer():
   <span class="affil-line">{AFFIL_H}</span>
   Serving {ar}.<br>
   &copy; {datetime.date.today().year} {FIRM}. Attorney Advertising. Houston, Texas. General information only, not legal advice. Contacting us does not create an attorney-client relationship. Past results do not guarantee future outcomes.
-  <br><a href="/disclaimer/">Disclaimer</a> &middot; <a href="/privacy-policy/">Privacy Policy</a> &middot; <a href="/terms-and-conditions/">Terms &amp; Conditions</a> &middot; <a href="/llms.txt">AI summary (llms.txt)</a>
+  <br><a href="/disclaimer/">Disclaimer</a> &middot; <a href="/privacy-policy/">Privacy Policy</a> &middot; <a href="/terms-and-conditions/">Terms &amp; Conditions</a> &middot; <a href="/llms.txt">AI summary (llms.txt)</a> &middot; We accept cash, credit cards, debit cards, Zelle, and other online payment options.
  </div>
 </footer>
 <nav class="mbar" aria-label="Quick actions"><ul><li><a class="call" href="tel:{TEL}">Call</a></li><li><a class="text" href="{SMS}">Text</a></li><li><a href="/attorneys/">Attorneys</a></li><li><a href="/contact/">Contact</a></li></ul></nav>
