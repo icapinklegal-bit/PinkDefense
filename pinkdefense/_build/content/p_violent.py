@@ -8,7 +8,7 @@ P(D, 'Assault & Violent Crimes', 'Houston and Fort Bend County violent crime def
   h1='Houston & Fort Bend Violent Crimes Lawyer', hub_label='Violent Crime Topics', body="""
 Violent-crime charges carry the most serious consequences in Texas law, and many come with a "deadly weapon" finding that limits probation and parole. These cases also tend to move fast, with high bonds and protective conditions set at the first appearance.
 
-Our family of firms has secured dismissals in aggravated assault with a deadly weapon cases, no-bills in murder investigations, and the dismissal of a capital murder charge. We investigate independently, interview witnesses before memories fade, collect surveillance video before it is overwritten, and evaluate self-defense from day one.
+Our affiliates and divisions have secured dismissals in aggravated assault with a deadly weapon cases, no-bills in murder investigations, and the dismissal of a capital murder charge. We investigate independently, interview witnesses before memories fade, collect surveillance video before it is overwritten, and evaluate self-defense from day one.
 
 ## Self-Defense in Texas
 Texas law justifies force when a person reasonably believes it is immediately necessary to protect against another's unlawful force, and deadly force in narrower circumstances, including to prevent certain violent felonies. In many situations there is no duty to retreat. When the evidence raises self-defense, the State must disprove it beyond a reasonable doubt.
@@ -83,7 +83,7 @@ Manslaughter is recklessly causing the death of another person and is a second-d
 
 These cases often arise from accidents, firearms mishandling, or vehicle collisions. Expert analysis and careful attention to the facts can mean the difference between a felony conviction and a dismissal or reduced charge.
 """, [('Criminally negligent homicide', 'SJF'), ('Manslaughter', 'F2')]),
-S('murder', 'Murder & Homicide', 'Murder and capital murder defense in Houston and Fort Bend County from a trial-tested family of firms.', """
+S('murder', 'Murder & Homicide', 'Murder and capital murder defense in Houston and Fort Bend County from trial-tested affiliates and divisions.', """
 Murder under Penal Code § 19.02 is a first-degree felony punishable by five to ninety-nine years or life. If the jury finds the defendant acted under the immediate influence of sudden passion arising from adequate cause, the punishment drops to the second-degree range. Capital murder, which includes killings of peace officers, multiple victims, or murder during certain felonies, carries life without parole or the death penalty.
 
 Homicide investigations begin long before an arrest, and early representation can influence whether a grand jury indicts. Pink Law Enterprise attorneys have obtained no-bills in two murder investigations and the dismissal of a capital murder charge. We retain investigators and forensic experts, examine self-defense, and prepare every case for trial.

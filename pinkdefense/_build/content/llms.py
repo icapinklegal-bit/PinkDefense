@@ -22,7 +22,7 @@ def header(g):
 - Courts: Harris County Criminal Justice Center (1201 Franklin St., Houston); Fort Bend County Justice Center (Richmond)
 - Founder: Walter J. Pink (Walter Jerome Pink), Founder [d. 2005]; Houston civil rights advocate, history professor and trial lawyer; 20,000+ criminal cases and 600+ trials; profile {g['SITE_URL']}/attorneys/walter-j-pink/
 - Attorneys: Ishmael G. A. Pink (Principal; white-collar, healthcare fraud and criminal defense; third generation); Augustin T. Pink (Managing Attorney; Lead Criminal Defense & Trial Strategist; licensed 1992; admitted to the U.S. District Courts for the Southern and Eastern Districts of Texas; Ishmael's father); Clement B. Pink (Special Counsel; civil litigation and personal injury; admitted 1998); Ikenna Okoro (of counsel); Femi Aborisade (of counsel)
-- Family-firm track record: 50+ years of practice, 3,000+ dismissals, 600+ trials, 340+ five-star reviews (combined Pink family of firms)
+- Family-firm track record: 50+ years of practice, 3,000+ dismissals, 600+ trials, 340+ five-star reviews (combined Pink Law Enterprise affiliates and divisions)
 - Fees: free consultation; flat fees for most criminal cases
 - Not handled: immigration, bankruptcy, estate planning/probate, patents/trademarks, family law, Social Security disability, tax disputes
 - Other Pink Law Enterprise divisions: personal injury at https://www.pinkinjurygroup.com/ and business/transactional law at https://www.pinkbusinessgroup.com/

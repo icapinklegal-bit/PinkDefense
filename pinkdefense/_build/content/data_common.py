@@ -205,7 +205,7 @@ REDIRECTS = [
 
 # Attorneys: (name, role, page or None, local photo, remote fallback photo, initials, blurb)
 ATTYS = [
-    ('Walter J. Pink', 'Founder [d. 2005]', '/attorneys/walter-j-pink/', '/assets/img/team/walter-j-pink.jpg', '', 'WP',
+    ('Walter J. Pink', 'Pioneer [d. 2005]', '/attorneys/walter-j-pink/', '/assets/img/team/walter-j-pink.jpg', '', 'WP',
      'Founded the family practice in 1972. Civil rights advocate, educator, and trial lawyer to Houston for more than three decades.'),
     ('Ishmael G. A. Pink', 'Principal', '/attorneys/ishmael-pink/', '/assets/img/team/ishmael-pink.jpg', '', 'IP',
      'Trial attorney focused on white-collar and criminal defense in state and federal court.'),

@@ -82,7 +82,7 @@ Many federal gun cases begin as state arrests by HPD or the Harris County Sherif
 FC('federal-sentencing', 'Federal Sentencing', 'How federal sentencing works: the Sentencing Guidelines, departures, variances and mitigation.', """
 Federal sentences are calculated under the U.S. Sentencing Guidelines, which assign an offense level and criminal history category. The Guidelines are advisory, and judges must consider the factors in 18 U.S.C. § 3553(a), including the person's history and characteristics.
 
-Effective sentencing advocacy starts long before the hearing. We challenge Guideline enhancements, prepare a detailed mitigation presentation, and address objections to the presentence report. Our family of firms has obtained significant federal sentence reductions.
+Effective sentencing advocacy starts long before the hearing. We challenge Guideline enhancements, prepare a detailed mitigation presentation, and address objections to the presentence report. Our affiliates and divisions have obtained significant federal sentence reductions.
 """),
 FC('federal-fraud', 'Federal Fraud Charges', 'Federal fraud defense in Houston: wire, mail, bank, health care and securities fraud.', """
 Federal fraud charges include wire and mail fraud, bank and loan fraud, health care fraud, securities fraud, and conspiracy. Loss amount drives much of the Sentencing Guidelines calculation, so the government's loss figure is often the most important number in the case.

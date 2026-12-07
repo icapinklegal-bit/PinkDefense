@@ -90,7 +90,7 @@ PinkDefense defends people accused of crimes in Houston, Harris County, Sugar La
 """
 
 ABOUT_BODY = """
-PinkDefense is part of the Houston criminal defense practice of Pink Law Enterprise and the Pink family of firms founded in 1972. We defend clients in state and federal court and in white-collar investigations across Harris County and Fort Bend County. Personal injury matters are handled through [PinkInjuryGroup.com](https://www.pinkinjurygroup.com/), and business and transactional matters through [PinkBusinessGroup.com](https://www.pinkbusinessgroup.com/).
+PinkDefense is part of the Houston criminal defense practice of Pink Law Enterprise and its affiliates and divisions, which trace back to 1972. We defend clients in state and federal court and in white-collar investigations across Harris County and Fort Bend County. Personal injury matters are handled through [PinkInjuryGroup.com](https://www.pinkinjurygroup.com/), and business and transactional matters through [PinkBusinessGroup.com](https://www.pinkbusinessgroup.com/).
 
 ## Our History: Founded in 1972 by Walter J. Pink
 {{fig:wjp-portrait}}
@@ -117,7 +117,7 @@ Walter J. Pink died in 2005. The firm he founded became a multi-generational Hou
 - Criminal defense: felonies and misdemeanors, DWI, drug, violent crime, family violence, weapons, sex offenses, federal charges, expunctions and appeals.
 - White-collar: fraud, embezzlement, securities, health care fraud, money laundering, and federal investigations.
 
-The family of firms has also represented businesses and members of the entertainment and sports industries.
+Our affiliates and divisions have also represented businesses and members of the entertainment and sports industries.
 
 ## What We Do Not Handle
 To make sure you get the right help, note that we do not handle immigration, bankruptcy, estate planning or probate, patents or trademarks, family law, Social Security disability, or tax disputes. We are glad to point you toward someone who does.
@@ -140,7 +140,7 @@ def results_html():
 
 def reviews_html():
     items = ''.join(f'<div class="card"><p>&ldquo;{r[1]}&rdquo;</p><p style="margin:0"><strong>{r[0]}</strong>, Google review</p></div>' for r in C.REVIEWS)
-    return ('<h2 id="reviews" style="border:0;margin-top:10px">Reviews from our affiliates and divisions</h2><p>These are excerpts from Google reviews left by clients of the Pink family of firms, including Walter J. Pink &amp; Associates, PC.</p>'
+    return ('<h2 id="reviews" style="border:0;margin-top:10px">Reviews from our affiliates and divisions</h2><p>These are excerpts from Google reviews left by clients of Pink Law Enterprise affiliates and divisions, including Walter J. Pink &amp; Associates, PC.</p>'
             f'<div class="grid g2">{items}</div>'
             '<p class="fine" style="margin-top:20px">Client reviews describe individual experiences. Every case is different, and no review guarantees a particular result.</p>')
 
@@ -156,9 +156,9 @@ PAGES = [
       body=WHY_BODY, kind='info'),
     P('attorneys', 'Our Attorneys', 'Meet the attorneys of PinkDefense: founder Walter J. Pink, Ishmael G. A. Pink, Augustin T. Pink, Clement B. Pink, and of counsel Ikenna Okoro and Femi Aborisade.',
       html=None, body='', kind='info', team=True),
-    P('case-results', 'Case Results', 'Case results from the Pink family of firms: dismissals, no-bills and reduced sentences in Houston-area courts.',
+    P('case-results', 'Case Results', 'Case results from Pink Law Enterprise affiliates and divisions: dismissals, no-bills and reduced sentences in Houston-area courts.',
       kind='info', html_fn=results_html),
-    P('testimonials', 'Client Reviews', 'Client reviews of the Pink family of firms, Walter J. Pink & Associates, PC, from Houston and Fort Bend County clients.',
+    P('testimonials', 'Client Reviews', 'Client reviews of Pink Law Enterprise affiliates and divisions, including Walter J. Pink & Associates, PC, from Houston and Fort Bend County clients.',
       kind='info', html_fn=reviews_html),
     P('videos', 'Videos', 'Watch videos from Walter J. Pink & Associates and PinkDefense on criminal defense and DWI in Houston and Fort Bend County.',
       kind='info', videos=True),
@@ -260,7 +260,7 @@ If you or someone you love has been seriously injured in a car, truck, rideshare
 ## Business & Transactions: [PinkBusinessGroup.com](https://www.pinkbusinessgroup.com/)
 For transactional counsel, commercial agreements, SaaS and technology contracts, securities matters, and business-to-business disputes, visit [PinkBusinessGroup.com](https://www.pinkbusinessgroup.com/). Our business practice advises founders, startups, and privately held companies and litigates commercial conflicts when negotiation is not enough.
 
-## One Family of Firms
+## Affiliates and Divisions
 Each division is part of Pink Law Enterprise and affiliated with Walter J. Pink & Associates. Wherever your matter begins, you can reach us directly at (832) 979-0882 or Ishmael@PinkEsquire.com, and we will make sure it reaches the right team.
 """),
     P('site-map', 'Site Map', 'Complete list of pages on the PinkDefense website.', kind='page', no_side=True, sitemap_page=True),

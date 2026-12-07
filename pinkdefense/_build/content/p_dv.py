@@ -10,7 +10,7 @@ Family violence charges reach far beyond the courtroom. An arrest can come with 
 
 Texas defines family violence broadly to include spouses, former spouses, people who share a child, relatives, people living in the same household, and dating partners. In Harris and Fort Bend Counties, prosecutors handle these cases through specialized units and often proceed even when the complaining witness does not want the case to continue.
 
-The Pink family of firms has obtained dismissals in numerous family violence cases, including a felony charge for impeding breath and a combined burglary and family violence case.
+Pink Law Enterprise affiliates and divisions have obtained dismissals in numerous family violence cases, including a felony charge for impeding breath and a combined burglary and family violence case.
 """),
 S('domestic-assault', 'Domestic Assault', 'Family violence assault charges in Harris and Fort Bend County: penalties, enhancements and long-term consequences.', """
 Assault causing bodily injury to a family or household member or dating partner is a Class A misdemeanor for a first offense. It becomes a third-degree felony if you have a prior family violence conviction or if the State alleges impeding breath or circulation.
