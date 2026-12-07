@@ -537,7 +537,7 @@ def render_home(p):
 </div>
 <main id="main">
 <section class="stats" aria-label="Family firm by the numbers"><div class="container">{stats}</div></section>
-<p class="stats-note">Figures reflect the combined history of the Pink family of firms, including Walter J. Pink &amp; Associates, PC.</p>
+<p class="stats-note">Figures reflect the combined history of Pink Law Enterprise affiliates and divisions, including Walter J. Pink &amp; Associates, PC.</p>
 
 <section class="section"><div class="container">
  <div class="sec-title"><h2>Client Reviews</h2><p>Reviews from our affiliates and divisions</p></div>

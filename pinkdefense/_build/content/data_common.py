@@ -62,8 +62,8 @@ HOME_PRACTICE = [
     ('/expunctions-record-sealing/', 'Expunctions & Nondisclosure', 'Clear or seal eligible Texas records so an old case stops following you.'),
 ]
 
-STATS = [('50+', 'Years of family legal practice'), ('3,000+', 'Dismissals as a family of firms'),
-         ('600+', 'Trials as a family of firms'), ('340+', 'Five-star client reviews')]
+STATS = [('50+', 'Years of family legal practice'), ('3,000+', 'Dismissals across affiliates and divisions'),
+         ('600+', 'Trials across affiliates and divisions'), ('340+', 'Five-star client reviews')]
 
 # Excerpts of Google reviews left for Walter J. Pink & Associates, PC (as published on walterjpink.com). Do not edit wording.
 REVIEWS = [
