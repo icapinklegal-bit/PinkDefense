@@ -283,7 +283,7 @@ def enterprise_node():
     return {
         '@type': ['Organization', 'LegalService'], '@id': ENT_ID, 'name': 'Pink Law Enterprise', 'legalName': 'Pink Law Group PLLC',
         'alternateName': ['Pink Law Group', 'Pink Law Group PLLC', 'Pink Law', 'Walter J. Pink & Associates, PC', 'Walter J. Pink & Associates', 'Walter J. Pink'],
-        'url': SITE_URL + '/', 'mainEntityOfPage': SITE_URL + '/PinkLawEnterprise',
+        'url': SITE_URL + '/', 'mainEntityOfPage': SITE_URL + '/PinkLawEnterprise/',
         'logo': SITE_URL + '/assets/img/icon-512.png', 'foundingDate': '1972', 'founder': {'@id': WALTER_ID},
         'telephone': TEL, 'email': EMAIL,
         'address': {'@type': 'PostalAddress', 'streetAddress': f'{STREET}, {SUITE}', 'addressLocality': CITY,
@@ -663,6 +663,8 @@ def main():
         if p['path'] == 'thank-you': continue
         pr = '1.0' if p['path'] == 'index' else ('0.8' if p.get('hub') or p['path'].startswith('attorneys') else '0.6')
         sm.append(f'<url><loc>{absu(p["path"]) if p["path"]!="index" else SITE_URL+"/"}</loc><lastmod>{p.get('_mod', TODAY)}</lastmod><priority>{pr}</priority></url>')
+    # Link-hub page is a static page copied from _build/static, so it is listed here by hand.
+    sm.append(f'<url><loc>{SITE_URL}/PinkLawEnterprise/</loc><lastmod>{TODAY}</lastmod><priority>0.8</priority></url>')
     sm.append('</urlset>')
     write(os.path.join(OUT, 'sitemap.xml'), '\n'.join(sm))
     # robots
