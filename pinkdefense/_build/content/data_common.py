@@ -325,6 +325,7 @@ SAME_AS = {
                 'https://lawyers.justia.com/lawyer/ishmael-gabriel-ali-pink-1578900',
                 'https://mytexasdefenselawyer.com/attorney-profiles/ishmael-gabriel-ali-pink-24110870',
                 'https://www.instagram.com/ishmael_ali_pink/',
+                'https://www.tiktok.com/@ishgalipink',
                 'https://www.texasbar.com/AM/Template.cfm?Section=Find_A_Lawyer&template=/Customsource/MemberDirectory/MemberDirectoryDetail.cfm&ContactID=359185'],
     'augustin': ['https://walterjpink.com/augustin-t-pink/',
                  'https://www.avvo.com/attorneys/77056-tx-augustin-pink-207748.html',
