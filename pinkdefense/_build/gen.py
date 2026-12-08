@@ -516,7 +516,10 @@ def render_home(p):
     quotes = ''.join(f'<blockquote class="quote"><p class="q">&ldquo;{esc(r[1])}&rdquo;</p><cite>{esc(r[0])}, Google review</cite></blockquote>' for r in C.REVIEWS[:8])
     res = ''.join(f'<div class="result-card"><p class="verdict">{esc(r[1])}</p><p><b>Matter:</b> {esc(r[0])}</p>{f"<p><b>Detail:</b> {esc(r[2])}</p>" if r[2] else ""}</div>' for r in C.RESULTS[:6])
     pas = ''.join(f'<a class="card pa-card" href="{h}"><h3>{esc(t)}</h3><p>{esc(d)}</p><span class="more">Learn more &rarr;</span></a>' for h, t, d in C.HOME_PRACTICE)
-    team = C.team_html()
+    team_all = C.team_html()
+    import re as _re
+    _i = _re.search(r'<div class="[^"]*team-oc[^"]*">', team_all).start()
+    team, oc_team = team_all[:_i], team_all[_i:]
     city_pages = {'Sugar Land': 'sugar-land', 'Missouri City': 'missouri-city', 'Richmond': 'richmond', 'Rosenberg': 'rosenberg',
                   'Stafford': 'stafford', 'Katy': 'katy', 'Fulshear': 'fulshear', 'Pearland': 'pearland', 'Bellaire': 'bellaire',
                   'Pasadena': 'pasadena', 'Galleria / Uptown': 'galleria-uptown'}
@@ -570,6 +573,11 @@ def render_home(p):
 <section class="section section-dark"><div class="container">
  <div class="sec-title"><h2>Serving Houston &amp; Fort Bend County</h2><p>From our office at {STREET} in Houston&rsquo;s Uptown/Galleria area, we handle cases in Harris County criminal and civil courts, the Fort Bend County Justice Center in Richmond, municipal courts across both counties, and the U.S. District Court for the Southern District of Texas.</p></div>
  <ul class="areas">{areas}</ul>
+</div></section>
+
+<section class="section section-oc"><div class="container">
+ <div class="sec-title"><h2>Of Counsel</h2></div>
+ {oc_team}
 </div></section>
 
 <section class="section"><div class="container" style="max-width:900px">
