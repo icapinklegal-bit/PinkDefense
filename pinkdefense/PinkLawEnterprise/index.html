@@ -1,12 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- Google tag (Google Tag Manager container GTM-MXWPBZTW) -->
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MXWPBZTW"></script>
+<!-- Google tag (Google Tag Manager container GTM-MXWPBZTW). Loaded after the page renders so it never slows the first paint. -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  (function(w,d,id){var done=0;function load(){if(done)return;done=1;var s=d.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtm.js?id='+id;d.head.appendChild(s);}
+  ['pointerdown','keydown','touchstart','scroll'].forEach(function(e){w.addEventListener(e,load,{once:true,passive:true});});
+  if(d.readyState==='complete'){setTimeout(load,2500);}else{w.addEventListener('load',function(){setTimeout(load,2500);});}})(window,document,'GTM-MXWPBZTW');
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
@@ -21,6 +23,8 @@
 <meta name="theme-color" content="#1C0406">
 <link rel="icon" href="/assets/img/favicon-32.png?v=dad5fcacac" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png?v=ae9f5aa3a9">
+<link rel="preload" as="image" type="image/webp" href="/assets/img/houston-skyline-800.webp?v=14f9bc2fe1" media="(max-width:760px) and (max-resolution:1.99dppx)" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" href="/assets/img/houston-skyline-1200.webp?v=e405a916af" media="(min-width:761px),(min-resolution:2dppx)" fetchpriority="high">
 <link rel="preload" href="/assets/fonts/montserrat-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/source-sans-3-var.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -270,8 +274,11 @@
   /* Full Houston skyline behind the whole page */
   body{background:#1C0406 !important}
   body::after{content:"";position:fixed;inset:0;z-index:-2;
+    background:url(/assets/img/houston-skyline-800.jpg?v=d5d67aa176) center 35%/cover no-repeat;
+    background:image-set(url(/assets/img/houston-skyline-800.webp?v=14f9bc2fe1) type("image/webp"),url(/assets/img/houston-skyline-800.jpg?v=d5d67aa176) type("image/jpeg")) center 35%/cover no-repeat}
+  @media (min-resolution:2dppx),(min-width:761px){body::after{
     background:url(/assets/img/houston-skyline-1200.jpg?v=cc570da4f0) center 35%/cover no-repeat;
-    background:image-set(url(/assets/img/houston-skyline-1200.webp?v=e405a916af) type("image/webp"),url(/assets/img/houston-skyline-1200.jpg?v=cc570da4f0) type("image/jpeg")) center 35%/cover no-repeat}
+    background:image-set(url(/assets/img/houston-skyline-1200.webp?v=e405a916af) type("image/webp"),url(/assets/img/houston-skyline-1200.jpg?v=cc570da4f0) type("image/jpeg")) center 35%/cover no-repeat}}
   body{position:relative;z-index:0}
   body::before{z-index:-1}
   .page-shade{position:fixed;inset:0;z-index:-1;pointer-events:none;

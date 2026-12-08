@@ -70,7 +70,8 @@ p{margin:0 0 1em}
 
 /* home: full-bleed skyline, header floats over the photo */
 /* Skyline backdrop. Phones load the 1200px file, larger screens the 2000px file. WebP with JPG fallback. */
-.home-top,.page-top{background-color:#1C0406;background-image:url(/assets/img/houston-skyline-1200.jpg?v=cc570da4f0);background-image:image-set(url(/assets/img/houston-skyline-1200.webp?v=e405a916af) type("image/webp"),url(/assets/img/houston-skyline-1200.jpg?v=cc570da4f0) type("image/jpeg"));background-repeat:no-repeat;background-size:cover;background-position:center 38%}
+.home-top,.page-top{background-color:#1C0406;background-image:url(/assets/img/houston-skyline-800.jpg?v=d5d67aa176);background-image:image-set(url(/assets/img/houston-skyline-800.webp?v=14f9bc2fe1) type("image/webp"),url(/assets/img/houston-skyline-800.jpg?v=d5d67aa176) type("image/jpeg"));background-repeat:no-repeat;background-size:cover;background-position:center 38%}
+@media (max-width:760px) and (min-resolution:2dppx){.home-top,.page-top{background-image:url(/assets/img/houston-skyline-1200.jpg?v=cc570da4f0);background-image:image-set(url(/assets/img/houston-skyline-1200.webp?v=e405a916af) type("image/webp"),url(/assets/img/houston-skyline-1200.jpg?v=cc570da4f0) type("image/jpeg"))}}
 @media (min-width:761px){.home-top,.page-top{background-image:url(/assets/img/houston-skyline-2000.jpg?v=bb61d41bd1);background-image:image-set(url(/assets/img/houston-skyline-2000.webp?v=258b6a1084) type("image/webp"),url(/assets/img/houston-skyline-2000.jpg?v=bb61d41bd1) type("image/jpeg"))}}
 .page-top{position:relative;color:#fff}
 .page-top::before{content:"";position:absolute;inset:0;background:

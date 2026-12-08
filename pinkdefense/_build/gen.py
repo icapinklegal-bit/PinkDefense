@@ -10,12 +10,14 @@ OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, '..')
 TODAY = datetime.date.today().isoformat()
 SITE_LAUNCH = '2026-11-27'  # first publish date for pages that existed at launch
 # Paste your Google Analytics / Tag Manager <script> snippet between the quotes to add it to every page.
-ANALYTICS = os.environ.get('ANALYTICS_SNIPPET', '''<!-- Google tag (Google Tag Manager container GTM-MXWPBZTW) -->
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MXWPBZTW"></script>
+ANALYTICS = os.environ.get('ANALYTICS_SNIPPET', '''<!-- Google tag (Google Tag Manager container GTM-MXWPBZTW). Loaded after the page renders so it never slows the first paint. -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  (function(w,d,id){var done=0;function load(){if(done)return;done=1;var s=d.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtm.js?id='+id;d.head.appendChild(s);}
+  ['pointerdown','keydown','touchstart','scroll'].forEach(function(e){w.addEventListener(e,load,{once:true,passive:true});});
+  if(d.readyState==='complete'){setTimeout(load,2500);}else{w.addEventListener('load',function(){setTimeout(load,2500);});}})(window,document,'GTM-MXWPBZTW');
 </script>''')
 
 FIRM = 'PinkDefense'
@@ -379,7 +381,8 @@ def head(p, crumbs):
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 <link rel="preload" href="/assets/fonts/montserrat-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/source-sans-3-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" type="image/webp" href="/assets/img/houston-skyline-1200.webp" media="(max-width:760px)" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" href="/assets/img/houston-skyline-800.webp" media="(max-width:760px) and (max-resolution:1.99dppx)" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" href="/assets/img/houston-skyline-1200.webp" media="(max-width:760px) and (min-resolution:2dppx)" fetchpriority="high">
 <link rel="preload" as="image" type="image/webp" href="/assets/img/houston-skyline-2000.webp" media="(min-width:761px)" fetchpriority="high">
 <link rel="stylesheet" href="/assets/css/site.css">
 <script type="application/ld+json">{page_schema(p, crumbs)}</script>
@@ -690,6 +693,17 @@ def main():
             if fn.endswith(('.html', '.css')):
                 fp = os.path.join(root, fn); t = open(fp, encoding='utf-8').read()
                 t2 = ASSET_RX.sub(ver, t)
+                if t2 != t: open(fp, 'w', encoding='utf-8').write(t2)
+    # Speed: inline site.css into every page so the first paint needs no extra request.
+    css_fp = os.path.join(OUT, 'assets', 'css', 'site.css')
+    css_inline = open(css_fp, encoding='utf-8').read().strip()
+    LINK_RX = re.compile(r'<link rel="stylesheet" href="/assets/css/site\.css(?:\?v=[0-9a-f]+)?">')
+    for root, dirs, files in os.walk(OUT):
+        dirs[:] = [d for d in dirs if d not in ('_build', '.git')]
+        for fn in files:
+            if fn.endswith('.html'):
+                fp = os.path.join(root, fn); t = open(fp, encoding='utf-8').read()
+                t2 = LINK_RX.sub(lambda m: '<style>' + css_inline + '</style>', t)
                 if t2 != t: open(fp, 'w', encoding='utf-8').write(t2)
     # vercel.json
     vj = {'cleanUrls': True, 'trailingSlash': True,
