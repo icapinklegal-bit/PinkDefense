@@ -112,9 +112,9 @@ Please visit [MesquiteLawGroup.com](https://www.mesquitelawgroup.com/) to learn 
 """
 
 WALTER = """
-Walter Jerome Pink founded Walter J. Pink & Associates in Houston in 1972 and spent more than three decades defending people the system was quick to forget. He was a prizefighter, a history professor, a minister, a civil rights activist, and above all a trial lawyer. The practice he built is still run by his family: his sons, [Augustin T. Pink](/attorneys/augustin-t-pink/) and [Clement B. Pink](/attorneys/clement-b-pink/), and his grandson, [Ishmael G. A. Pink](/attorneys/ishmael-pink/).
+Walter Jerome Pink founded Walter J. Pink & Associates in Houston in 1972 and spent three decades defending people the system was quick to forget. He was a prizefighter, a history professor, a minister, a civil rights activist, and above all a trial lawyer. The practice he built is still run by his family: his sons, [Augustin T. Pink](/attorneys/augustin-t-pink/) and [Clement B. Pink](/attorneys/clement-b-pink/), and his grandson, [Ishmael G. A. Pink](/attorneys/ishmael-pink/).
 
-Some in Houston's Black community called him "Moses." Opponents who watched him win cases that looked unwinnable called him "Houdini." His students called him "Doc."
+Some in Houston's Black community called him "Moses." In the boxing ring he was "Kid Tabasco." His students called him "Doc."
 
 ## Roots in Houston's Third Ward
 {{fig:wjp-portrait}}
@@ -141,7 +141,7 @@ He graduated from law school in May 1972, cum laude and second in his class. He 
 
 ## A Trial Lawyer for the People
 {{fig:wjp-forceful}}
-Over more than three decades, Walter Pink handled more than 20,000 criminal cases and tried more than 600 of them, most before juries. His trials ran from capital murder to traffic offenses, with most of his work devoted to major felonies, and he also handled personal injury and wrongful death cases. He tried cases in Texas, Louisiana, New Mexico, Alabama, Georgia, Florida, Mississippi, New York, Nebraska, Nevada, and Maryland, and he took cases to verdict in federal court. He never tried fewer than fifteen cases in a year.
+Over three decades, Walter Pink handled more than 20,000 criminal cases and tried more than 600 of them, most before juries. His trials ran from capital murder to traffic offenses, with most of his work devoted to major felonies, and he also handled personal injury and wrongful death cases. He tried cases in Texas, Louisiana, New Mexico, Alabama, Georgia, Florida, Mississippi, New York, Nebraska, Nevada, and Maryland, and he took cases to verdict in federal court. He never tried fewer than fifteen cases in a year.
 
 His courtroom method was deliberate. He read every document the State produced during trial, unhurried by waiting judges, jurors, lawyers, or spectators, and he kept control of the room even when the government brought its full resources against his client. He became known for obtaining acquittals in cases that looked open and shut, and he kept stacks of computer printouts of his cases to prove his record.
 
@@ -163,7 +163,7 @@ He held one rule above all others. In his words: "I will not compromise the righ
 That stance cost him. He was jailed for contempt of court several times, and he said each time he was standing up for a client's rights. In [Ex parte Pink](https://law.justia.com/cases/texas/court-of-criminal-appeals/1988/69759-4.html), the Texas Court of Criminal Appeals, sitting en banc, set aside one such contempt judgment from a Harris County trial, holding that his conduct did not obstruct the administration of justice.
 
 ## In His Own Words
-In his 1981 essay on the criminal justice system, written under the name Walter J. "Houdini" Pink, he argued that the system punished poverty, that all-white juries were no accident, and that respect for the law is the most important element in preventing crime. He closed with a prayer he lived by: "Lord, please keep me dissatisfied so that I may continue to fight to make this world a better place if I can."
+In his 1981 essay on the criminal justice system, he argued that the system punished poverty, that all-white juries were no accident, and that respect for the law is the most important element in preventing crime. He closed with a prayer he lived by: "Lord, please keep me dissatisfied so that I may continue to fight to make this world a better place if I can."
 
 {{fig:wjp-essay}}
 
@@ -171,7 +171,7 @@ In his 1981 essay on the criminal justice system, written under the name Walter 
 He believed his life had been divinely orchestrated. Called to the ministry after being well "seasoned" by the world, he was ordained at Christian Crusade Church M.B. in Houston under Dr. John A. Peck, and his later religious study was in Al-Islam and the Holy Qur'an. He said his first and foremost love was teaching, and that as a trial lawyer he had been equally successful.
 
 ## Legacy
-Walter J. Pink died in 2005. His work earned formal recognition from the Texas Senate, and the firm he founded in 1972 became a multi-generational Houston institution. His son Augustin was licensed in 1992 and leads the firm's criminal defense as Managing Attorney. His son Clement was admitted in 1998 and serves as Special Counsel. His grandson Ishmael, the third generation of Pink trial lawyers, practices with [PinkDefense](/about/).
+Walter J. Pink died in 2002. His work earned formal recognition from the Texas Senate, and the firm he founded in 1972 became a multi-generational Houston institution. His son Augustin was licensed in 1992 and leads the firm's criminal defense as Managing Attorney. His son Clement was admitted in 1998 and serves as Special Counsel. His grandson Ishmael, the third generation of Pink trial lawyers, practices with [PinkDefense](/about/).
 
 The family still practices the way he taught it: prepare harder than the other side, protect the client's rights without compromise, and be ready to try the case.
 
@@ -205,13 +205,13 @@ def person(name, page, job, extra=None):
     return d
 
 PAGES = [
-P('attorneys/walter-j-pink', 'Walter J. Pink', 'Walter J. Pink (d. 2005) founded Walter J. Pink & Associates in Houston in 1972: civil rights advocate, professor, and trial lawyer with 600+ trials.',
+P('attorneys/walter-j-pink', 'Walter J. Pink', 'Walter J. Pink (d. 2002) founded Walter J. Pink & Associates in Houston in 1972: civil rights advocate, professor, and trial lawyer with 600+ trials.',
   WALTER, kind='info', cat='attorneys', h1='Walter J. Pink: Founder of the Pink Family of Law Firms', schema_type='ProfilePage',
   title_tag='Walter J. Pink, Founder (1972) | PinkDefense',
   pre_html=lambda: bio_html('/attorneys/walter-j-pink/', '', 'Founder of Walter J. Pink &amp; Associates. Civil rights advocate, educator, and trial lawyer.', cta=False),
   person=person('Walter Jerome Pink', '/attorneys/walter-j-pink/', 'Founder', {
-      'alternateName': ['Walter J. Pink', 'Walter Pink', 'W. J. Pink', 'Walter J. "Houdini" Pink', 'Dr. Walter J. Pink'],
-      'honorificSuffix': 'J.D.', 'deathDate': '2005', 'birthPlace': {'@type': 'Place', 'name': 'Houston, Texas'},
+      'alternateName': ['Walter J. Pink', 'Walter Pink', 'W. J. Pink', 'Kid Tabasco', 'Dr. Walter J. Pink'],
+      'honorificSuffix': 'J.D.', 'deathDate': '2002', 'birthPlace': {'@type': 'Place', 'name': 'Houston, Texas'},
       'image': 'https://www.pinkdefensegroup.com/assets/img/walter-j-pink/portrait.jpg', 'sameAs': C.SAME_AS['walter'], **C.cred('walter'),
       'description': 'Houston civil rights advocate, history professor, minister, and criminal defense trial lawyer who founded Walter J. Pink & Associates in 1972.',
       'alumniOf': [{'@type': 'HighSchool', 'name': 'Jack Yates High School'}, {'@type': 'CollegeOrUniversity', 'name': 'Texas Southern University'}, {'@type': 'CollegeOrUniversity', 'name': 'The Johns Hopkins University'}],

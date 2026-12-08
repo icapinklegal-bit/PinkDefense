@@ -101,14 +101,14 @@ In the 1960s he marched in Dr. Martin Luther King Jr.'s nonviolent demonstration
 ## A Firm Built in the Courtroom
 Over more than 30 years of practice he handled more than 20,000 criminal cases, tried more than 600 criminal trials, and received formal recognition from the Texas Senate. In 1979 alone he won 20 not-guilty verdicts, and in the first five months of 1981 he tried 23 jury trials. He defended clients in Texas and in ten other states, and in federal court, from capital murder to traffic cases.
 
-He made a special cause of the poor and the overlooked. He traveled to the Rio Grande Valley to defend people who could not afford a lawyer, handled much of his criminal work pro bono, and was jailed for contempt more than once while standing up for a client. In 1988 the Texas Court of Criminal Appeals set aside one of those contempt judgments. Opponents called him "Houdini" for winning cases that looked open and shut. His rule was simple: never compromise a client's rights for the State, the court, politics, or public pressure.
+He made a special cause of the poor and the overlooked. He traveled to the Rio Grande Valley to defend people who could not afford a lawyer, handled much of his criminal work pro bono, and was jailed for contempt more than once while standing up for a client. In 1988 the Texas Court of Criminal Appeals set aside one of those contempt judgments. He kept winning cases that looked open and shut. His rule was simple: never compromise a client's rights for the State, the court, politics, or public pressure.
 
 {{fig:wjp-forceful}}
 
-Walter J. Pink died in 2005. The firm he founded became a multi-generational Houston institution, and the standard he set still guides every case we take. [Read his full story](/attorneys/walter-j-pink/).
+Walter J. Pink died in 2002. The firm he founded became a multi-generational Houston institution, and the standard he set still guides every case we take. [Read his full story](/attorneys/walter-j-pink/).
 
 ## Three Generations
-- **[Walter J. Pink](/attorneys/walter-j-pink/)**, Founder [d. 2005], opened the firm in 1972 after careers as a prizefighter, professor, and civil rights activist.
+- **[Walter J. Pink](/attorneys/walter-j-pink/)**, Founder [d. 2002], opened the firm in 1972 after careers as a prizefighter, professor, and civil rights activist.
 - **[Augustin T. Pink](/attorneys/augustin-t-pink/)**, his son and the firm's Managing Attorney, has practiced since 1992 and leads criminal defense strategy, with more than 30 years in Texas and federal courts and matters handled in Africa and South America.
 - **[Clement B. Pink](/attorneys/clement-b-pink/)**, his son and Special Counsel, focuses on civil litigation and personal injury and has secured more than $25 million in settlements for clients.
 - **[Ishmael G. A. Pink](/attorneys/ishmael-pink/)**, his grandson and a two-time University of Texas graduate, practices with PinkDefense and carries the family's trial-first approach into criminal and white-collar defense.

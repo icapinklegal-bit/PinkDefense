@@ -139,7 +139,7 @@ DWI penalties in Texas depend on prior convictions, the alcohol concentration, a
 - **Ignition interlock:** required in many repeat and high-BAC cases.
 - **Classes and community service:** DWI education, a victim impact panel, and community service hours.
 - **Insurance:** SR-22 filing and higher premiums.
-""", levels=[('First DWI', 'B'), ('Open container, first DWI', 'B'), ('BAC 0.15+ / Second DWI', 'A'), ('Child passenger under 15', 'SJF'), ('Third DWI / Intoxication assault', 'F3'), ('Intoxication manslaughter', 'F2')]),
+""", levels=[('First DWI', 'B'), ('Open container, first DWI', 'B'), ('BAC 0.15 or more', 'A'), ('Second DWI', 'A'), ('Child passenger under 15', 'SJF'), ('Third DWI / Intoxication assault', 'F3'), ('Intoxication manslaughter', 'F2')]),
 
 S('cost-of-a-dwi', 'The Cost of a DWI', 'What a DWI really costs in Houston: bond, fines, state traffic fines, interlock, insurance and legal fees.', """
 The financial impact of a DWI reaches far beyond the court fine. Typical costs include bond, towing and impound fees, fines and court costs, the state traffic fine of $3,000 to $6,000 after conviction, ignition interlock installation and monthly monitoring, DWI education classes, higher insurance premiums with an SR-22 filing, and time away from work for court settings.

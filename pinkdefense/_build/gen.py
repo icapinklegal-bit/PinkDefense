@@ -260,7 +260,7 @@ def org_node():
         'knowsAbout': ['Criminal defense', 'DWI defense', 'Drug crime defense', 'Family violence defense', 'White-collar crime', 'Healthcare fraud defense',
                        'Federal criminal defense', 'Expunction and nondisclosure', 'Sex crime defense', 'Weapons charges', 'Theft and fraud defense'],
         'founder': {'@type': 'Person', '@id': WALTER_ID, 'name': 'Walter Jerome Pink', 'alternateName': 'Walter J. Pink',
-                    'jobTitle': 'Founder', 'deathDate': '2005', 'url': SITE_URL + '/attorneys/walter-j-pink/', 'sameAs': C.SAME_AS['walter'], **C.cred('walter')},
+                    'jobTitle': 'Founder', 'deathDate': '2002', 'url': SITE_URL + '/attorneys/walter-j-pink/', 'sameAs': C.SAME_AS['walter'], **C.cred('walter')},
         'employee': [
             {'@type': 'Person', '@id': SITE_URL + '/attorneys/ishmael-pink/#person', 'name': 'Ishmael Gabriel Ali Pink', 'jobTitle': 'Principal',
              'url': SITE_URL + '/attorneys/ishmael-pink/', 'sameAs': C.SAME_AS['ishmael'], **C.cred('ishmael'), 'subjectOf': C.PRESS_ISHMAEL},
@@ -404,8 +404,20 @@ def siblings(p):
     par = p['path'].rsplit('/', 1)[0]
     return [q for q in children(par) if q['path'] != p['path']]
 
+# Statutory minimum jail terms for intoxication offenses (Penal Code 49.04, 49.05, 49.06, 49.09(a))
+MIN_CONF = {
+    'First DWI': '72 hours to 180 days in county jail',
+    'BAC under 0.15': '72 hours to 180 days in county jail',
+    'Open container, first DWI': '6 days to 180 days in county jail',
+    'Second DWI': '30 days to 1 year in county jail',
+    'DWI by a person under 21': '72 hours to 180 days in county jail',
+    'First BWI': '72 hours to 180 days in county jail',
+    'BWI with prior': '30 days to 1 year in county jail',
+    'First FWI': '72 hours to 180 days in county jail',
+}
+
 def penalty_table(levels):
-    rows = ''.join(f'<tr><td>{esc(note)}</td><td>{esc(C.LEVELS[k][0])}</td><td>{esc(C.LEVELS[k][1])}</td><td>{esc(C.LEVELS[k][2])}</td></tr>' for note, k in levels)
+    rows = ''.join(f'<tr><td>{esc(note)}</td><td>{esc(C.LEVELS[k][0])}</td><td>{esc(MIN_CONF.get(note, C.LEVELS[k][1]))}</td><td>{esc(C.LEVELS[k][2])}</td></tr>' for note, k in levels)
     return f'''<h2 id="penalties">Possible Penalties Under Texas Law</h2>
 <div class="tbl-wrap"><table class="pen"><thead><tr><th>Situation</th><th>Offense level</th><th>Confinement range</th><th>Maximum fine</th></tr></thead><tbody>{rows}</tbody></table></div>
 <p class="fine">General ranges under <a href="https://statutes.capitol.texas.gov/GetStatute.aspx?Code=PE&amp;Value=12" target="_blank" rel="noopener">Texas Penal Code &sect;&sect; 12.21 through 12.35</a>. Enhancements for prior convictions, deadly weapons, or protected locations can raise these ranges. Probation, deferred adjudication, or diversion may be available depending on the facts.</p>'''
@@ -455,7 +467,7 @@ def build_body(p):
         extra += penalty_table(p['levels']); heads.append(('penalties', 'Possible Penalties Under Texas Law'))
     cat = C.CATS.get(p.get('cat'))
     if kind == 'criminal' and not p.get('hub'):
-        h = f"Defending {p['title']} Cases in Houston &amp; Fort Bend County"
+        h = f"{p['title']}: How We Help in Houston &amp; Fort Bend County"
         sid = 'how-we-defend'
         extra += f'<h2 id="{sid}">{h}</h2>' + md(cat['defense'] if cat else C.DEFAULT_DEFENSE)[0]
         heads.append((sid, html.unescape(h)))

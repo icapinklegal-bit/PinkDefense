@@ -23,7 +23,7 @@ NAV = [
         ('/jail-release/', 'Jail Release & Bond')]),
     ('/case-results/', 'Results & Reviews', [('/case-results/', 'Case Results'), ('/testimonials/', 'Client Reviews')]),
     ('/attorneys/', 'Attorneys', [
-        ('/attorneys/walter-j-pink/', 'Walter J. Pink, Founder (d. 2005)'),
+        ('/attorneys/walter-j-pink/', 'Walter J. Pink, Founder (d. 2002)'),
         ('/attorneys/ishmael-pink/', 'Ishmael G. A. Pink'), ('/attorneys/augustin-t-pink/', 'Augustin T. Pink'),
         ('/attorneys/clement-b-pink/', 'Clement B. Pink'),
         ('/attorneys/ikenna-okoro/', 'Ikenna Okoro, Of Counsel'), ('/attorneys/femi-aborisade/', 'Femi Aborisade, Of Counsel'),
@@ -203,8 +203,8 @@ REDIRECTS = [
 
 # Attorneys: (name, role, page or None, local photo, remote fallback photo, initials, blurb)
 ATTYS = [
-    ('Walter J. Pink', 'Pioneer [d. 2005]', '/attorneys/walter-j-pink/', '/assets/img/team/walter-j-pink.jpg', '', 'WP',
-     'Founded the family practice in 1972. Civil rights advocate, educator, and trial lawyer to Houston for more than three decades.'),
+    ('Walter J. Pink', 'Pioneer [d. 2002]', '/attorneys/walter-j-pink/', '/assets/img/team/walter-j-pink.jpg', '', 'WP',
+     'Founded the family practice in 1972. Civil rights advocate, educator, and trial lawyer to Houston for three decades.'),
     ('Ishmael G. A. Pink', 'Principal', '/attorneys/ishmael-pink/', '/assets/img/team/ishmael-pink.jpg', '', 'IP',
      'Trial attorney focused on white-collar and criminal defense in state and federal court.'),
     ('Augustin T. Pink', 'Managing Attorney', '/attorneys/augustin-t-pink/', '/assets/img/team/augustin-t-pink.jpg', '', 'AP',
@@ -247,7 +247,7 @@ def photo(local, remote, ini, cls='ph', eager=False):
 def atty_card(a):
     name, role, page, local, remote, ini, blurb = a
     r = esc(role)
-    if ' [' in r:  # e.g. "Founder [d. 2005]": keep the date note in its written case
+    if ' [' in r:  # e.g. "Founder [d. 2002]": keep the date note in its written case
         r1, r2 = r.split(' [', 1); r = f'{r1} <span class="role-note">[{r2}</span>'
     inner = f'{photo(local, remote, ini)}<h3>{esc(name)}</h3><div class="role">{r}</div>' + (f'<p>{esc(blurb)}</p>' if blurb else '')
     if page:
@@ -299,7 +299,7 @@ FIGS = {
                      '&ldquo;Houston attorney to speak at King rally,&rdquo; Houma, Louisiana', 'king-rally-speaker', cls='fig fig-right'),
     'wjp-essay': _fig(['criminal-justice-system-1981-1', 'criminal-justice-system-1981-2', 'criminal-justice-system-1981-3', 'criminal-justice-system-1981-4'],
                       ['The Criminal Justice System, Slavery in 1981, by Walter J. Pink, page 1', 'page 2', 'page 3', 'page 4'],
-                      '&ldquo;The Criminal Justice System: Slavery in 1981,&rdquo; by Walter J. (Houdini) Pink', 'criminal-justice-system-1981', cls='fig fig-row4'),
+                      '&ldquo;The Criminal Justice System: Slavery in 1981,&rdquo; by Walter J. Pink', 'criminal-justice-system-1981', cls='fig fig-row4'),
     'wjp-photos': _fig(['photo-2', 'photo-3'], ['Walter J. Pink with a colleague', 'Walter J. Pink with friends at an event'],
                        'Walter J. Pink', cls='fig fig-row2'),
 }

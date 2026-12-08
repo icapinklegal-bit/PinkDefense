@@ -34,7 +34,7 @@ If you upload through the GitHub website, old files are not deleted automaticall
 - `assets/img/houston-skyline-2200.jpg`
 
 ## What's in it
-- Every page has: the "Affiliate of Walter J. Pink & Pink Law Enterprises" banner; Houston and Fort Bend geo meta tags (`geo.region`, `geo.placename`, `geo.position`, `ICBM`); a canonical URL; Open Graph and Twitter tags; and JSON-LD schema (LegalService + LocalBusiness, WebPage, BreadcrumbList, plus Service, FAQPage or Person where they apply).
+- Every page has: the "Affiliate of Walter J. Pink & Pink Law Enterprise" banner; Houston and Fort Bend geo meta tags (`geo.region`, `geo.placename`, `geo.position`, `ICBM`); a canonical URL; Open Graph and Twitter tags; and JSON-LD schema (LegalService + LocalBusiness, WebPage, BreadcrumbList, plus Service, FAQPage or Person where they apply).
 - AI and search discovery: `llms.txt`, `llms-full.txt`, a `robots.txt` that explicitly allows GPTBot, ClaudeBot, PerplexityBot, Google-Extended and others, and `sitemap.xml`.
 - `vercel.json` handles clean URLs and security headers, and redirects old WordPress, Kevin Bennett and walterjpink.com-style paths to the new pages.
 
