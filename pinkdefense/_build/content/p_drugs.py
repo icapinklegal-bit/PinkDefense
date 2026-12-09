@@ -14,7 +14,7 @@ MJL = [('2 ounces or less', 'B'), ('More than 2 oz, up to 4 oz', 'A'), ('More th
 PAGES = [
 P(D, 'Drug Charges', 'Houston and Fort Bend County drug crime lawyer: possession, delivery, trafficking, fentanyl, cocaine, meth and prescription drug charges. Call (832) 979-0882.', hub=True, cat=D,
   h1='Houston & Fort Bend County Drug Crime Lawyer', hub_label='Drug Charge Topics', body="""
-Texas prosecutes drug offenses under the Health and Safety Code, which sorts substances into penalty groups. The penalty depends on the group, the weight (including adulterants and dilutants), and whether the State alleges simple possession or intent to deliver. A small difference in weight can move a case from a state jail felony to a first-degree felony.
+Texas prosecutes drug offenses under [Chapter 481 of the Health and Safety Code](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=HS&Value=481), which sorts substances into penalty groups. The penalty depends on the group, the weight (including adulterants and dilutants), and whether the State alleges simple possession or intent to deliver. A small difference in weight can move a case from a state jail felony to a first-degree felony.
 
 ## Common Drug Charges in Houston
 We defend possession of cocaine, methamphetamine, heroin, fentanyl, ecstasy, prescription pills and [THC vapes and concentrates](/drug-charges/thc-vape-and-concentrate-charges/), as well as possession with intent to deliver, manufacture, trafficking and prescription fraud. Many cases arise from traffic stops on I-45, I-10, US-59/I-69 and Highway 6, from searches of apartments and vehicles, and from investigations by HPD's narcotics units, county task forces, and federal agencies.

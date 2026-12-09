@@ -270,10 +270,10 @@
   "sig": "3cd0d1c7ee37f697634a3c4e71b36232"
  },
  "drug-charges": {
-  "csig": "6447fc7ed9b1aa1979894b60fec620fb",
+  "csig": "193d18a44af412e9f9aed9c851cc32bf",
   "modified": "2026-12-08",
   "published": "2026-11-27",
-  "sig": "995aca68b677de7280184e9a7bbf57db"
+  "sig": "967ac384b1ceb38b8df544023bce5d96"
  },
  "drug-charges/diversion-of-controlled-substance": {
   "csig": "96def7590d6b94f7888bcc02774f1050",

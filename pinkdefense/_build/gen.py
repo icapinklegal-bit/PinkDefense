@@ -74,6 +74,10 @@ CODE_RX = '|'.join(re.escape(k) for k in sorted(CODES, key=len, reverse=True) if
 def _tx(code, ch, sec=None):
     return f'https://statutes.capitol.texas.gov/GetStatute.aspx?Code={code}&amp;Value={ch}' + (f'.{sec}' if sec else '')
 
+XCODES = {'Civil Practice &amp; Remedies': 'CP', 'Civil Practice and Remedies': 'CP', 'Insurance': 'IN', 'Business Organizations': 'BO',
+          'Alcoholic Beverage': 'AL', 'Business &amp; Commerce': 'BC', 'Business and Commerce': 'BC', 'Property': 'PR', 'Labor': 'LA', 'Finance': 'FI',
+          'Penal': 'PE', 'Transportation': 'TN', 'Health and Safety': 'HS', 'Government': 'GV', 'Family': 'FA', 'Education': 'ED', 'Estates': 'ES', 'Tax': 'TX'}
+XCODE_RX = '|'.join(re.escape(k) for k in sorted(XCODES, key=len, reverse=True))
 STATUTE_RULES = [
     (re.compile(r'((?:Texas )?(' + CODE_RX + r') Code §§? ?(\d+[A-Z]?)\.(\d+[A-Z]?)(?:\([a-z0-9]+\))*)'), lambda m: _tx(CODES[m.group(2)], m.group(3), m.group(4))),
     (re.compile(r'((' + CODE_RX + r') Code Chapter (\d+[A-Z]?))'), lambda m: _tx(CODES[m.group(2)], m.group(3))),
@@ -83,6 +87,9 @@ STATUTE_RULES = [
     (re.compile(r'(Article I, Section 9 of the Texas Constitution)'), lambda m: _tx('CN', '1', '9')),
     (re.compile(r'((\d+) U\.S\.C\. §§? ?(\d+[a-z]?(?:-\d+[a-z]?)?)(?:\([a-z0-9]+\))*)'), lambda m: f'https://www.govinfo.gov/link/uscode/{m.group(2)}/{m.group(3)}?link-type=html'),
     (re.compile(r'(Sentencing Guidelines)'), lambda m: 'https://www.ussc.gov/guidelines'),
+    (re.compile(r'(Chapter (\d+[A-Z]?)(?:,| of the) (?:Texas )?(' + XCODE_RX + r') Code)'), lambda m: _tx(XCODES[m.group(3)], m.group(2))),
+    (re.compile(r'((?:Texas )?(' + XCODE_RX + r') Code,? Chapter (\d+[A-Z]?))'), lambda m: _tx(XCODES[m.group(2)], m.group(3))),
+    (re.compile(r'(Rule 506(?:\([bc]\))?)'), lambda m: 'https://www.ecfr.gov/current/title-17/section-230.506'),
     (re.compile(r'(Fourth Amendment)'), lambda m: 'https://constitution.congress.gov/constitution/amendment-4/'),
     (re.compile(r'((?<![A-Za-z] )(?:§|Section) (\d{1,2}[A-Z]?)\.(\d+[A-Z]?)(?:\([a-z0-9]+\))*)'), lambda m: _tx('PE', m.group(2), m.group(3))),
 ]
