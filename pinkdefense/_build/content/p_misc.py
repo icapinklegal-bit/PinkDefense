@@ -45,7 +45,7 @@ Intentionally fleeing in a vehicle from a person you know is a peace officer att
 
 The State must prove you knew an officer was trying to stop you and that the attempted detention was lawful. Delayed pull-overs to find a safe location are not evading.
 """),
-T('racing', 'Street Racing', 'Racing on a highway charges in Houston and Fort Bend County.', """
+T('racing', 'Street Racing', 'Street racing and takeover charges in Houston and Fort Bend County: misdemeanor and felony penalties, vehicle seizure, and the defenses that matter.', """
 Racing on a highway, including drag races, speed competitions, and "takeovers," is a Class B misdemeanor. It becomes a Class A misdemeanor with a prior conviction or open container, a state jail or third-degree felony if someone is injured, and a second-degree felony if someone dies. Vehicles can be seized in some cases.
 
 Houston has increased enforcement against street takeovers. Identification of drivers and proof of an actual race are central issues.
@@ -76,7 +76,7 @@ A person under 21 who possesses alcohol commits a Class C misdemeanor, with exce
 
 First offenses are often eligible for deferred disposition and later expunction.
 """, [('First or second offense', 'C')], hub=True, hub_label='Related Topics'),
-AL('minor-in-possession/underage-drinking', 'Underage Drinking', 'Underage drinking charges in Houston and Fort Bend County.', """
+AL('minor-in-possession/underage-drinking', 'Underage Drinking', 'Underage drinking charges in Houston and Fort Bend County: possession, consumption, purchase and driving by a minor. Protect scholarships and your record.', """
 Underage drinking charges include possession, consumption, purchase, and driving under the influence by a minor. A third offense can carry jail time and is not eligible for deferred disposition.
 
 Parents should know that these cases can affect scholarships and college admissions. We focus on outcomes that leave no permanent record.

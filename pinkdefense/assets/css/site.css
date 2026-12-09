@@ -331,3 +331,4 @@ table.pen tr:nth-child(even) td{background:var(--paper)}
 @media print{.fig-img{box-shadow:none}}
 .role-note{text-transform:none;letter-spacing:.02em}
 .content .back-top{clear:both}
+.updated{font-size:.88rem;color:#5b5b5b;margin:14px 0 0}

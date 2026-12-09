@@ -421,7 +421,7 @@ MIN_CONF = {
 
 def penalty_table(levels):
     rows = ''.join(f'<tr><td>{esc(note)}</td><td>{esc(C.LEVELS[k][0])}</td><td>{esc(MIN_CONF.get(note, C.LEVELS[k][1]))}</td><td>{esc(C.LEVELS[k][2])}</td></tr>' for note, k in levels)
-    return f'''<h2 id="penalties">Possible Penalties Under Texas Law</h2>
+    return f'''<h2 id="penalties">What Are the Possible Penalties Under Texas Law?</h2>
 <div class="tbl-wrap"><table class="pen"><thead><tr><th>Situation</th><th>Offense level</th><th>Confinement range</th><th>Maximum fine</th></tr></thead><tbody>{rows}</tbody></table></div>
 <p class="fine">General ranges under <a href="https://statutes.capitol.texas.gov/GetStatute.aspx?Code=PE&amp;Value=12" target="_blank" rel="noopener">Texas Penal Code &sect;&sect; 12.21 through 12.35</a>. Enhancements for prior convictions, deadly weapons, or protected locations can raise these ranges. Probation, deferred adjudication, or diversion may be available depending on the facts.</p>'''
 
@@ -467,7 +467,7 @@ def build_body(p):
     extra = ''
     kind = p.get('kind')
     if p.get('levels'):
-        extra += penalty_table(p['levels']); heads.append(('penalties', 'Possible Penalties Under Texas Law'))
+        extra += penalty_table(p['levels']); heads.append(('penalties', 'What Are the Possible Penalties Under Texas Law?'))
     cat = C.CATS.get(p.get('cat'))
     if kind == 'criminal' and not p.get('hub'):
         h = f"{p['title']}: How We Help in Houston &amp; Fort Bend County"
@@ -510,6 +510,12 @@ def render_interior(p):
     cr = '<nav class="crumbs" aria-label="Breadcrumb"><ol>' + ''.join(
         (f'<li><a href="{h}">{esc(n)}</a></li>' if i < len(crumbs) - 1 else f'<li aria-current="page">{esc(n)}</li>') for i, (h, n) in enumerate(crumbs)) + '</ol></nav>'
     main = p.get('html') or build_body(p)
+    if p.get('kind') in ('criminal', 'pi', 'civil', 'info') and p['path'] not in ('contact', 'thank-you') and p.get('_mod'):
+        def _fd(x):
+            dd = datetime.date.fromisoformat(x); return f'{dd:%B} {dd.day}, {dd.year}'
+        pub, mod = p.get('_pub', p['_mod']), p['_mod']
+        stamp = (f'Published <time datetime="{pub}">{_fd(pub)}</time> &middot; ' if pub != mod else '') + f'Last updated <time datetime="{mod}">{_fd(mod)}</time>'
+        main = f'<p class="updated">{stamp}</p>' + main
     side = '' if p.get('no_side') else sidebar(p['path'])
     layout = f'<div class="layout"><article class="content">{main}</article>{side}</div>' if side else f'<article class="content" style="padding-bottom:60px">{main}</article>'
     cta = '' if p['path'] in ('contact', 'thank-you') else f'<div class="cta-row"><a class="btn btn-ghost" href="/contact/">Request Your Free Consultation</a></div>'
@@ -549,7 +555,7 @@ def render_home(p):
 {header('')}
 <section class="home-hero" aria-label="Introduction"><div class="container">
  <h1><span class="over">Texas Tough</span>Criminal Defense Attorneys</h1>
- <p class="lede">Three generations of Trial Attorneys. Three generations of Pink. Aggressive, trial-ready representation fighting all across Texas and the United States with our Federal Lawyers. Headquartered in Houston, Texas, in the heart of Harris County and Fort Bend County.</p>
+ <p class="lede">PinkDefense is the criminal defense division of Pink Law Enterprise, affiliated with Walter J. Pink &amp; Associates, PC. We defend people charged with DWI, drug, assault, theft, sex, weapons, white-collar and federal crimes in Houston, Harris County and Fort Bend County. Three generations of Trial Attorneys. Three generations of Pink. Aggressive, trial-ready representation fighting all across Texas and the United States with our Federal Lawyers. Headquartered in Houston, Texas, in the heart of Harris County and Fort Bend County.</p>
  <div class="cta"><a class="btn btn-grad" href="#contact">Schedule a Free Consultation</a><a class="btn btn-line" href="tel:{TEL}">Call {PHONE}</a><a class="btn btn-line" href="{SMS}">{SMS_ICON}Text an Attorney</a></div>
 </div></section>
 </div>
@@ -635,17 +641,38 @@ def main():
         if len(d) < 110 and p['path'] != 'thank-you':
             for add in (' Free consultation: (832) 979-0882.', ' Call (832) 979-0882.'):
                 if len(d + add) <= 160: d = d + add; break
+        # Fill toward the 150-160 character window with accurate, page-neutral phrases.
+        if p['path'] != 'thank-you':
+            fill = [' Serving Houston and Fort Bend County.', ' Free consultation: (832) 979-0882.', ' Call or text (832) 979-0882.',
+                    ' Free consultation.', ' Houston and Fort Bend County.', ' Call (832) 979-0882.',
+                    ' Speak with an attorney today.', ' Talk to an attorney.', ' Call today.']
+            for _ in range(3):
+                if len(d) >= 150: break
+                opts = [a for a in fill if len(d + a) <= 160 and not ('979-0882' in a and '979-0882' in d)
+                        and not ('Fort Bend' in a and 'Fort Bend' in d) and not ('consultation' in a.lower() and 'consultation' in d.lower())
+                        and a.strip() not in d and not ('attorney' in a and ('with an attorney' in d or 'to an attorney' in d))]
+                if not opts: break
+                hit = [a for a in opts if len(d + a) >= 150]
+                d = d + (min(hit, key=len) if hit else max(opts, key=len))
         p['desc'] = d
     dates_fp = os.path.join(HERE, 'page-dates.json')
     dates = json.load(open(dates_fp)) if os.path.exists(dates_fp) else {}
     first_run = not dates
     for p in PAGES:
+        # 'modified' only moves when the visible page content changes. Title-tag or meta-description
+        # tweaks are not content updates and must not bump dates (bulk date bumps read as a spam signal).
         sig = hashlib.md5(json.dumps([p.get(k) for k in ('title', 'title_tag', 'desc', 'h1', 'body', 'faq')], default=str).encode()).hexdigest()
+        csig = hashlib.md5(json.dumps([p.get(k) for k in ('title', 'h1', 'body', 'faq', 'levels')], default=str).encode()).hexdigest()
         rec = dates.get(p['path'])
         if not rec:
-            rec = {'published': SITE_LAUNCH if first_run else TODAY, 'modified': TODAY, 'sig': sig}
-        elif rec['sig'] != sig:
-            rec.update(modified=TODAY, sig=sig)
+            rec = {'published': SITE_LAUNCH if first_run else TODAY, 'modified': TODAY, 'sig': sig, 'csig': csig}
+        elif 'csig' not in rec:
+            if rec['sig'] != sig: rec['modified'] = TODAY
+            rec.update(sig=sig, csig=csig)
+        elif rec['csig'] != csig:
+            rec.update(modified=TODAY, sig=sig, csig=csig)
+        else:
+            rec['sig'] = sig
         dates[p['path']] = rec
         p['_pub'], p['_mod'] = rec['published'], rec['modified']
     with open(dates_fp, 'w') as f: json.dump(dates, f, indent=1, sort_keys=True)
