@@ -29,13 +29,13 @@ An ordinary assault conviction is serious. An assault with a family violence fin
 - **The affirmative finding.** Under Article 42.013 of the Code of Criminal Procedure, the judge enters a finding of family violence on the judgment. That finding follows you permanently.
 - **Felony enhancement.** A later family violence assault becomes a third-degree felony because of the prior finding, even a prior deferred adjudication.
 - **No sealing.** Deferred adjudication normally allows an [order of nondisclosure](/expunctions-record-sealing/order-of-nondisclosure/), but not when there is a family violence finding (Government Code § 411.074). Expunction is also unavailable after deferred adjudication.
-- **Immigration.** A crime of domestic violence is a separate ground of deportability under [8 U.S.C. § 1227(a)(2)(E)](https://www.law.cornell.edu/uscode/text/8/1227). Non-citizens need advice before any plea.
-- **Custody and divorce.** A family violence finding can affect conservatorship and possession under the Family Code and is often raised in a pending divorce.
+- **Immigration.** A crime of domestic violence is a separate ground of deportability under [8 U.S.C. § 1227(a)(2)(E)](https://www.govinfo.gov/link/uscode/8/1227?link-type=html). Non-citizens need advice before any plea.
+- **Custody and divorce.** A family violence finding can affect conservatorship and possession under [Family Code § 153.004](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=FA&Value=153.004) and is often raised in a pending divorce.
 
 ## Your Gun Rights
 Gun rights are one of the most common reasons clients call us.
 - A person convicted of a misdemeanor family violence offense may not possess a firearm under Texas law for five years after release from confinement or community supervision (Penal Code § 46.04).
-- Federal law makes it a crime to possess a firearm or ammunition after a misdemeanor crime of domestic violence conviction, with no automatic end date ([18 U.S.C. § 922(g)(9)](https://www.law.cornell.edu/uscode/text/18/922)). Since 2022 that federal ban also reaches dating relationships, with a limited path to restoration for some first offenders.
+- Federal law makes it a crime to possess a firearm or ammunition after a misdemeanor crime of domestic violence conviction, with no automatic end date ([18 U.S.C. § 922(g)(9)](https://www.govinfo.gov/link/uscode/18/922?link-type=html)). Since 2022 that federal ban also reaches dating relationships, with a limited path to restoration for some first offenders.
 - A qualifying protective order separately bars firearm possession while it is in effect.
 
 For hunters, gun owners, security officers, police officers, and military members, the difference between a family violence finding and a plain assault resolution can mean keeping or losing a career.

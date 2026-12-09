@@ -64,7 +64,7 @@ Alcohol-related offenses are common around Houston's nightlife districts, colleg
 Most first-time alcohol offenses can be resolved through deferred disposition, classes, or dismissal, followed by expunction. Handling the case correctly the first time matters, because repeat offenses lose those options.
 """),
 AL('public-intoxication', 'Public Intoxication', 'Public intoxication charges in Houston: Class C penalties and keeping a clean record.', """
-Public intoxication is appearing in a public place while intoxicated to the degree that you may endanger yourself or others. It is a Class C misdemeanor, punishable by a fine. Minors face additional consequences under the Alcoholic Beverage Code.
+Public intoxication is appearing in a public place while intoxicated to the degree that you may endanger yourself or others. It is a Class C misdemeanor, punishable by a fine. Minors face additional consequences under [Alcoholic Beverage Code § 106.071](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=AL&Value=106.071).
 
 Officers make these arrests based on judgment calls. We challenge whether the person was actually a danger and pursue dismissal or deferred disposition followed by expunction.
 """, [('Public intoxication', 'C')]),
@@ -85,12 +85,12 @@ AL('furnishing-alcohol-to-minors', 'Furnishing Alcohol to Minors', 'Furnishing a
 Purchasing alcohol for or giving alcohol to a person under 21 is a Class A misdemeanor, with an exception for a parent, guardian, or spouse who is visibly present. Making alcohol available at a party can also lead to charges, and to civil liability if someone is hurt.
 """, [('Furnishing alcohol to a minor', 'A')]),
 AL('possession-of-fake-id', 'Fake ID & Fictitious License Charges', 'Fake ID, fictitious or altered license, and misrepresentation of age charges in Houston: penalties for students and young adults, and how we defend them.', """
-Fake ID charges are common near college campuses and bars. Depending on the facts, prosecutors may charge a Class A misdemeanor under the Transportation Code or a more serious offense for manufacturing or selling.
+Fake ID charges are common near college campuses and bars. Depending on the facts, prosecutors may charge a Class A misdemeanor under [Transportation Code § 521.451](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=TN&Value=521.451) or a more serious offense for manufacturing or selling.
 
 Because a misdemeanor conviction can affect admissions and employment, we work toward dismissal or reduction and expunction.
 
 ## Fictitious or Altered Licenses
-Possessing a fictitious, altered, or borrowed driver license or ID card can be charged under the Transportation Code or the Penal Code. Penalties range from a Class C misdemeanor for some underage cases to a Class A misdemeanor or felony for manufacturing or possessing with intent to use.
+Possessing a fictitious, altered, or borrowed driver license or ID card can be charged under [Transportation Code § 521.453](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=TN&Value=521.453) or [Penal Code § 37.10](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=PE&Value=37.10). Penalties range from a Class C misdemeanor for some underage cases to a Class A misdemeanor or felony for manufacturing or possessing with intent to use.
 
 ## Misrepresentation of Age
 A minor who falsely states they are 21 or older, or presents false identification, to obtain alcohol commits a Class C misdemeanor. Using a false ID can also lead to more serious charges.
@@ -159,7 +159,7 @@ A call that your child has been arrested is frightening. The most important firs
 Our attorney-client relationship is with the student, even when parents pay the fee, but with the student's permission we keep families informed and involved.
 """),
 ST('hazing', 'Hazing', 'Hazing charges under the Texas Education Code: penalties for students and organizations.', """
-Texas criminalizes hazing under the Education Code, including participating in, encouraging, or failing to report hazing. Penalties range from a Class B misdemeanor to a state jail felony when hazing causes death. Organizations can also be prosecuted.
+Texas criminalizes hazing under [Education Code § 37.152](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=ED&Value=37.152), including participating in, encouraging, or failing to report hazing. Penalties range from a Class B misdemeanor to a state jail felony when hazing causes death. Organizations can also be prosecuted.
 
 Hazing cases can involve many students and complex group dynamics. Immunity may be available for people who report or cooperate.
 """, [('Hazing (most cases)', 'B'), ('Causing bodily injury', 'A'), ('Causing death', 'SJF')]),

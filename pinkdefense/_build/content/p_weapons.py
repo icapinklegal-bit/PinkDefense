@@ -75,7 +75,7 @@ Federal drug charges under 21 U.S.C. §§ 841 and 846 often carry mandatory mini
 Defenses include challenging wiretaps and searches, contesting membership in the conspiracy, disputing drug quantity, and seeking relief under the safety-valve provision, which can allow a sentence below the mandatory minimum for qualifying defendants.
 """),
 FC('federal-firearm-charges', 'Federal Firearm Charges', 'Federal gun charges in the Southern District of Texas: felon in possession, 924(c) and straw purchases.', """
-Common federal firearm charges include possession by a prohibited person under 18 U.S.C. § 922(g), using or carrying a firearm during a drug trafficking crime or crime of violence under § 924(c), which carries consecutive mandatory minimums, and false statements in firearm purchases (straw purchases).
+Common federal firearm charges include possession by a prohibited person under 18 U.S.C. § 922(g), using or carrying a firearm during a drug trafficking crime or crime of violence under 18 U.S.C. § 924(c), which carries consecutive mandatory minimums, and false statements in firearm purchases (straw purchases).
 
 Many federal gun cases begin as state arrests by HPD or the Harris County Sheriff's Office and are later adopted federally. We evaluate the search, knowledge of possession, and constitutional challenges that continue to develop in the courts.
 """),

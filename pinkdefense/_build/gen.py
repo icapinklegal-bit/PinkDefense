@@ -81,7 +81,9 @@ STATUTE_RULES = [
      lambda m: _tx({'Penal Code': 'PE', 'Code of Criminal Procedure': 'CR', 'Health and Safety Code': 'HS', 'Government Code': 'GV', 'Transportation Code': 'TN'}[m.group(3)], m.group(2))),
     (re.compile(r'(Article (\d+)\.(\d+[A-Z]?)(?: of the Code of Criminal Procedure)?)'), lambda m: _tx('CR', m.group(2), m.group(3))),
     (re.compile(r'(Article I, Section 9 of the Texas Constitution)'), lambda m: _tx('CN', '1', '9')),
-    (re.compile(r'(Fourth Amendment)'), lambda m: 'https://www.law.cornell.edu/constitution/fourth_amendment'),
+    (re.compile(r'((\d+) U\.S\.C\. §§? ?(\d+[a-z]?(?:-\d+[a-z]?)?)(?:\([a-z0-9]+\))*)'), lambda m: f'https://www.govinfo.gov/link/uscode/{m.group(2)}/{m.group(3)}?link-type=html'),
+    (re.compile(r'(Sentencing Guidelines)'), lambda m: 'https://www.ussc.gov/guidelines'),
+    (re.compile(r'(Fourth Amendment)'), lambda m: 'https://constitution.congress.gov/constitution/amendment-4/'),
     (re.compile(r'((?<![A-Za-z] )(?:§|Section) (\d{1,2}[A-Z]?)\.(\d+[A-Z]?)(?:\([a-z0-9]+\))*)'), lambda m: _tx('PE', m.group(2), m.group(3))),
 ]
 
@@ -183,7 +185,7 @@ def form_html(idp, dark=True):
  <label for="{idp}-m">Briefly describe your situation</label><textarea id="{idp}-m" name="message" required></textarea>
  <fieldset class="optin"><legend>Communications Opt-in</legend>
   <label class="check" for="{idp}-sms"><input type="checkbox" id="{idp}-sms" name="sms_opt_in" value="Yes, I would like to receive communications.">
-  <span>Yes, by checking this box, you agree to receive SMS messages from Pink Defense Group related to customer care SMS messages. You may reply STOP to opt out at any time. Reply HELP to {PHONE} for assistance. Messages and data rates may apply. Message frequency will vary. Learn more on our <a href="/privacy-policy/">Privacy Policy</a> page and <a href="/terms-and-conditions/">Terms &amp; Conditions</a>. I would like to receive communications.</span></label>
+  <span>Yes, by checking this box, you agree to receive SMS messages from Pink Law Enterprise related to customer care SMS messages. You may reply STOP to opt out at any time. Reply HELP to {PHONE} for assistance. Messages and data rates may apply. Message frequency will vary. Learn more on our <a href="/privacy-policy/">Privacy Policy</a> page and <a href="/terms-and-conditions/">Terms &amp; Conditions</a>. I would like to receive communications.</span></label>
  </fieldset>
  <button class="btn btn-grad" type="submit">Schedule a Consultation</button>
 </form>
@@ -420,7 +422,7 @@ MIN_CONF = {
 }
 
 def penalty_table(levels):
-    rows = ''.join(f'<tr><td>{esc(note)}</td><td>{esc(C.LEVELS[k][0])}</td><td>{esc(MIN_CONF.get(note, C.LEVELS[k][1]))}</td><td>{esc(C.LEVELS[k][2])}</td></tr>' for note, k in levels)
+    rows = ''.join(f'<tr><td>{link_statutes(esc(note))}</td><td>{esc(C.LEVELS[k][0])}</td><td>{esc(MIN_CONF.get(note, C.LEVELS[k][1]))}</td><td>{esc(C.LEVELS[k][2])}</td></tr>' for note, k in levels)
     return f'''<h2 id="penalties">What Are the Possible Penalties Under Texas Law?</h2>
 <div class="tbl-wrap"><table class="pen"><thead><tr><th>Situation</th><th>Offense level</th><th>Confinement range</th><th>Maximum fine</th></tr></thead><tbody>{rows}</tbody></table></div>
 <p class="fine">General ranges under <a href="https://statutes.capitol.texas.gov/GetStatute.aspx?Code=PE&amp;Value=12" target="_blank" rel="noopener">Texas Penal Code &sect;&sect; 12.21 through 12.35</a>. Enhancements for prior convictions, deadly weapons, or protected locations can raise these ranges. Probation, deferred adjudication, or diversion may be available depending on the facts.</p>'''

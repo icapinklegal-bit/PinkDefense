@@ -13,7 +13,7 @@ These investigations often begin quietly with a forensic interview, a sexual ass
 We handle these cases with discretion. We examine forensic interviews and medical findings, recover digital evidence, investigate motives and timelines, and retain qualified experts. Every client is presumed innocent, and we defend every case as if it is going to trial.
 """),
 S('sexual-assault', 'Sexual Assault', 'Sexual assault and aggravated sexual assault charges in Harris and Fort Bend County: penalties and defenses.', """
-Sexual assault under Penal Code § 22.011 involves sexual contact or penetration without consent, as defined by statute. It is a second-degree felony. Aggravated sexual assault under § 22.021, which involves serious bodily injury, threats, weapons, drugs, multiple actors, or certain victims, is a first-degree felony.
+Sexual assault under Penal Code § 22.011 involves sexual contact or penetration without consent, as defined by statute. It is a second-degree felony. Aggravated sexual assault under Penal Code § 22.021, which involves serious bodily injury, threats, weapons, drugs, multiple actors, or certain victims, is a first-degree felony.
 
 Consent, identity, and credibility are the most common issues. We review the timeline of reports, text and social-media communications, SANE examination findings, DNA results, and witness accounts. Conviction requires registration as a sex offender.
 """, [('Sexual assault', 'F2'), ('Aggravated sexual assault', 'F1')]),

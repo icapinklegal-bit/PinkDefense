@@ -6,10 +6,10 @@
   "sig": "64f06b7e46dd29a43597fc1442c90768"
  },
  "ai-and-your-case": {
-  "csig": "0cbc7b6beb67ca24f8099e07f5e3100b",
-  "modified": "2026-12-01",
+  "csig": "9c28683ce5d7d19282330782c03f6131",
+  "modified": "2026-12-08",
   "published": "2026-12-01",
-  "sig": "45cdd261a8f2cf6ca5f8e566d0d129c7"
+  "sig": "4916033edb0214a9ee59e9de77b76eab"
  },
  "alcohol-offenses": {
   "csig": "160c838316d193ea0351afcfa18cf2c9",
@@ -30,16 +30,16 @@
   "sig": "7bf8b5675541ce4e3b4889fc96ab1532"
  },
  "alcohol-offenses/possession-of-fake-id": {
-  "csig": "327edd503f6a5ad3b78a7109b60ccff2",
+  "csig": "001615a6fa336402c94c9974b10a37ac",
   "modified": "2026-12-08",
   "published": "2026-11-27",
-  "sig": "f36b71448b9d35e074d94c6587039190"
+  "sig": "ebc951df254ee9cc3d093bd876b02843"
  },
  "alcohol-offenses/public-intoxication": {
-  "csig": "f3790a524ba67b29cd1f3c2939f69072",
-  "modified": "2026-11-28",
+  "csig": "73f60991f36ee489e4d242dc215421cf",
+  "modified": "2026-12-08",
   "published": "2026-11-27",
-  "sig": "9df07a399dd2ee46b5b8d54ccc96116e"
+  "sig": "51673f4939db83111ce2074a4cdcab9a"
  },
  "appeals": {
   "csig": "32d87d8013dd987aa2fcf3196510de91",
@@ -60,10 +60,10 @@
   "sig": "4fed2f53c3cf5b2b3f37b920275010f3"
  },
  "appeals/writ-of-habeas-corpus": {
-  "csig": "40ce2caa33b52ffe6467d5304723593c",
-  "modified": "2026-12-04",
+  "csig": "47154b9d056ee583359ed6b8a09d860d",
+  "modified": "2026-12-08",
   "published": "2026-12-04",
-  "sig": "32bced8d06fd0e87f24edf4257c5a8ea"
+  "sig": "a298497e3e28bcef8d2ce8e6623dfbeb"
  },
  "arrests": {
   "csig": "9fe3bae6bdd9ce2513007cf3e8d84e48",
@@ -150,10 +150,10 @@
   "sig": "38690c797552797a6f2e4490c4d778e3"
  },
  "attorneys/walter-j-pink": {
-  "csig": "94ec995dcc07464644dbcbdd4e2a9c11",
-  "modified": "2026-12-07",
+  "csig": "dc43dc9cdf2b357e0828ef0ab92b3f01",
+  "modified": "2026-12-08",
   "published": "2026-11-29",
-  "sig": "1fcd69ad382dbcde016731026241c1d1"
+  "sig": "425204ff50a30edeeb92ad786f8ca569"
  },
  "case-results": {
   "csig": "7fa87820fca3a01d6d81091dd4a05d86",
@@ -192,10 +192,10 @@
   "sig": "77019525b80b78666d71ef2c8377e5a3"
  },
  "domestic-family-violence/assault-family-violence": {
-  "csig": "e42108261535ac43b3255008376f70d8",
+  "csig": "97c110709f2f0c60fca36ded141fbf99",
   "modified": "2026-12-08",
   "published": "2026-12-08",
-  "sig": "2a199d3ce4a0966751fdf918c08e9863"
+  "sig": "ee65e35248e984403e0b8a1c1bf54cda"
  },
  "domestic-family-violence/child-abuse-and-injury-to-a-child": {
   "csig": "d597bda2268bd487322bd8e62fa9c7a6",
@@ -258,10 +258,10 @@
   "sig": "cfcfbc6a9af5bc4a36d49bd08ca6a442"
  },
  "domestic-family-violence/protective-order-hearings": {
-  "csig": "24d478c15e12c7584a27a9b9fdd780ec",
+  "csig": "9d3a35146feb6f114966a5a1a35af74e",
   "modified": "2026-12-08",
   "published": "2026-11-27",
-  "sig": "ac3ec70c2b71479f50b454a18506d1ed"
+  "sig": "a0d5219d7981de2bf8532d5d2df93511"
  },
  "domestic-family-violence/violation-of-protective-order": {
   "csig": "b698b9ef6fc168f4b7de013fc5ec6082",
@@ -300,10 +300,10 @@
   "sig": "f11db2baa35628a9c9dd3d7efdba7232"
  },
  "drug-charges/possession-of-a-controlled-substance": {
-  "csig": "81b73a4d1dfbfb391b7f28584cec5053",
+  "csig": "f963908eaae3cf6f5bef3f9e6ccad6ba",
   "modified": "2026-12-08",
   "published": "2026-11-27",
-  "sig": "892bd6c6863c91d8755d57f5050c1274"
+  "sig": "fedc9d9f7b92cf40d11cf55f7dd872cf"
  },
  "drug-charges/possession-of-a-dangerous-drug": {
   "csig": "4de2097ff3b7032bdcb320174b2c5234",
@@ -384,8 +384,8 @@
   "sig": "cccc5c9b84da35279bf6102a9ef6e092"
  },
  "drug-charges/state-jail-felony-drug-charges": {
-  "csig": "ab6cbf107cf1593295167ac694f7e634",
-  "modified": "2026-11-28",
+  "csig": "4f82b9ba4c38999b5c255085c8fd882f",
+  "modified": "2026-12-08",
   "published": "2026-11-27",
   "sig": "5365f7d17215ba79a37ecf5ce45349f6"
  },
@@ -558,10 +558,10 @@
   "sig": "aa693e61598cdb2292beb99f605000e5"
  },
  "dwi-dui/felony-dwi": {
-  "csig": "d164bea81ce0c8637af7bbe37785cdf6",
-  "modified": "2026-11-28",
+  "csig": "5a6acc5aa4c102043ef002e032582801",
+  "modified": "2026-12-08",
   "published": "2026-11-27",
-  "sig": "9ad36a73a5cda14983013f0f48ea5d51"
+  "sig": "29c809334d63d5ea5eef0c22ae5ba5cd"
  },
  "dwi-dui/field-sobriety-test": {
   "csig": "d9e85be2d2e1787a312a80006138bba2",
@@ -702,10 +702,10 @@
   "sig": "7de558d8b76c7e99e373a257347fc5f6"
  },
  "dwi-dui/underage-dwi": {
-  "csig": "7a6486d07436f5497f8688b93641b93f",
-  "modified": "2026-11-28",
+  "csig": "55e6d42cab5c2c83a98ed317f03b2d3b",
+  "modified": "2026-12-08",
   "published": "2026-11-27",
-  "sig": "22c0a972796b56f5bc74ed47ff37d8a5"
+  "sig": "f5b8ac261d338b1a590488c0ff21678f"
  },
  "expunctions-record-sealing": {
   "csig": "f1568f674eb13d1372d88002a861630c",
@@ -750,10 +750,10 @@
   "sig": "8aa0a12f09103e8643d715444dc1060e"
  },
  "expunctions-record-sealing/order-of-nondisclosure": {
-  "csig": "beb6349f8a0feaa1202c3a8b2c10c26f",
+  "csig": "3e41ecb364930fb791393229dd9b9593",
   "modified": "2026-12-08",
   "published": "2026-12-08",
-  "sig": "de55ab633864bf2c15b1ff3ae4a12422"
+  "sig": "83e21fe0f64f9fd5f9f631499e536f4a"
  },
  "expunctions-record-sealing/sealing-criminal-records": {
   "csig": "176d56048e74d4e3faa78689b2419a94",
@@ -774,10 +774,10 @@
   "sig": "e8019c6660704f41cc0d1f97b169185e"
  },
  "federal-crimes/federal-firearm-charges": {
-  "csig": "531c22b4397775c4084aa7639c564a26",
-  "modified": "2026-11-28",
+  "csig": "80ba58525553515124a8f0f4c726b366",
+  "modified": "2026-12-08",
   "published": "2026-11-27",
-  "sig": "a932612716c969037a4034e502b093b6"
+  "sig": "a6cc9952a56a3d5f0fcc55f54c7e7f55"
  },
  "federal-crimes/federal-fraud": {
   "csig": "39e592a439918febe68d55263e630cb3",
@@ -840,10 +840,10 @@
   "sig": "1259dc8636fb8772180deb271a814f46"
  },
  "healthcare-fraud": {
-  "csig": "c0a15e5db84cef4b6a2e9b186f95b88d",
-  "modified": "2026-11-28",
+  "csig": "30b3a33238edc855e5bed9a401a66459",
+  "modified": "2026-12-08",
   "published": "2026-11-28",
-  "sig": "d1925e3871f1ea5baa7d6a4fc95b7dfe"
+  "sig": "54806af2ed8aa4c7e9e78aae1c1f0ad9"
  },
  "index": {
   "csig": "d31ae8139dd1a3fc052f6614820f0e3b",
@@ -1026,10 +1026,10 @@
   "sig": "0dd5d379f91a37d9d72a0d50acf178d3"
  },
  "privacy-policy": {
-  "csig": "50f0353cd6a1fa8e579c7296b824f299",
-  "modified": "2026-11-30",
+  "csig": "ef359fb4d0b177a13379a1d0670fa9fd",
+  "modified": "2026-12-08",
   "published": "2026-11-27",
-  "sig": "79f70a80e3c89f25135615e9e494e836"
+  "sig": "8a817acc52367e40a4b5267da63524e8"
  },
  "probation-violations": {
   "csig": "95edc9b35695b9787c1374660fc8308c",
@@ -1044,10 +1044,10 @@
   "sig": "53a69628ba102df831cdf8fb6027dc53"
  },
  "resources/ai-and-the-law": {
-  "csig": "c68c2a577920afc2ec04aea9ebab47ba",
-  "modified": "2026-12-01",
+  "csig": "f11f9bcbdead0d45b6424515d1693b71",
+  "modified": "2026-12-08",
   "published": "2026-12-01",
-  "sig": "91316c9ffd01094a904a6477f4517ef2"
+  "sig": "43f6fdbaced7b4b9596cef7d829d2005"
  },
  "serious-traffic-offenses": {
   "csig": "34c1f6ffacc582c770f12dbc98e035b7",
@@ -1164,10 +1164,10 @@
   "sig": "0586460c50b3a228835292228ed8436c"
  },
  "sex-crimes/sexual-assault": {
-  "csig": "37b58ba8b0bc70f246eb15ccd2a7543d",
-  "modified": "2026-11-28",
+  "csig": "43c5705468b75087f466d8d925dd696b",
+  "modified": "2026-12-08",
   "published": "2026-11-27",
-  "sig": "a8f46bc91bcc97024fd697fb9ba1a60e"
+  "sig": "9e83df5759a53b788bb3565afed944d0"
  },
  "sex-crimes/sexual-assault-of-a-child": {
   "csig": "67f2f8effb150ab0c95a82bbbd08bb3c",
@@ -1212,10 +1212,10 @@
   "sig": "c2355608cc1e9aabc7b7e2698f4c4cf6"
  },
  "student-defense/hazing": {
-  "csig": "1463d4528274a984ee68b1f7b3f98bb7",
-  "modified": "2026-11-28",
+  "csig": "feedf1cc1454a44e91dea990494e69f0",
+  "modified": "2026-12-08",
   "published": "2026-11-27",
-  "sig": "876fe26815db9e0309d02d6fb9b68fe1"
+  "sig": "d54bf87070c025c48d0253ee6b3ac742"
  },
  "student-defense/note-to-parents": {
   "csig": "adc46a6a21afce7eaa952949ac817cdb",
@@ -1230,10 +1230,10 @@
   "sig": "9318a6757b69a7954af080483c418903"
  },
  "terms-and-conditions": {
-  "csig": "2e7dc915e0c373395d91ea761a1e0479",
-  "modified": "2026-11-30",
+  "csig": "5447c012ad941c51e6b010cc392f7cbc",
+  "modified": "2026-12-08",
   "published": "2026-11-28",
-  "sig": "eef83f0e9011602c3f3557f527d494cf"
+  "sig": "a3e0222d7a8ca59179256b8786058d55"
  },
  "testimonials": {
   "csig": "a084df288d3dcd0414a576847fbb8a10",

@@ -160,7 +160,7 @@ Walter Pink made a special cause of defending Black clients, the poor, and anyon
 ## No Compromise
 He held one rule above all others. In his words: "I will not compromise the rights of any client for the State, the Court, politics, nor public pressure of any kind." He withdrew from cases where a client insisted on his innocence but wanted to plead guilty out of fear or because of time already spent in jail.
 
-That stance cost him. He was jailed for contempt of court several times, and he said each time he was standing up for a client's rights. In [Ex parte Pink](https://law.justia.com/cases/texas/court-of-criminal-appeals/1988/69759-4.html), the Texas Court of Criminal Appeals, sitting en banc, set aside one such contempt judgment from a Harris County trial, holding that his conduct did not obstruct the administration of justice.
+That stance cost him. He was jailed for contempt of court several times, and he said each time he was standing up for a client's rights. In Ex parte Pink, 746 S.W.2d 758 (Tex. Crim. App. 1988), the Texas Court of Criminal Appeals, sitting en banc, set aside one such contempt judgment from a Harris County trial, holding that his conduct did not obstruct the administration of justice.
 
 ## In His Own Words
 In his 1981 essay on the criminal justice system, he argued that the system punished poverty, that all-white juries were no accident, and that respect for the law is the most important element in preventing crime. He closed with a prayer he lived by: "Lord, please keep me dissatisfied so that I may continue to fight to make this world a better place if I can."
@@ -225,7 +225,7 @@ P('attorneys/walter-j-pink', 'Walter J. Pink', 'Walter J. Pink (d. 2002) founded
                     {'@type': 'NewsArticle', 'headline': 'Pink: uncommon forceful lawyer', 'author': {'@type': 'Person', 'name': 'Allen Essex'}, 'url': 'https://www.pinkdefensegroup.com/assets/docs/walter-j-pink/uncommon-forceful-lawyer.pdf'},
                     {'@type': 'NewsArticle', 'headline': 'Houston attorney to speak at King rally', 'url': 'https://www.pinkdefensegroup.com/assets/docs/walter-j-pink/king-rally-speaker.pdf'},
                     {'@type': 'NewsArticle', 'headline': 'Perez jury continues deliberations', 'url': 'https://www.pinkdefensegroup.com/assets/docs/walter-j-pink/perez-jury-deliberations.pdf'},
-                    {'@type': 'CreativeWork', 'name': 'Ex parte Pink, 746 S.W.2d 758 (Tex. Crim. App. 1988)', 'url': 'https://law.justia.com/cases/texas/court-of-criminal-appeals/1988/69759-4.html'}]})),
+                    {'@type': 'CreativeWork', 'name': 'Ex parte Pink, 746 S.W.2d 758 (Tex. Crim. App. 1988)'}]})),
 P('attorneys/clement-b-pink', 'Clement B. Pink', 'Clement B. Pink, Special Counsel at Walter J. Pink & Associates: civil litigation, personal injury and complex corporate litigation. Admitted 1998.',
   CLEMENT, kind='info', cat='attorneys', h1='Clement B. Pink: Special Counsel', schema_type='ProfilePage', no_related=True, no_callout=True,
   pre_html=lambda: bio_html('/attorneys/clement-b-pink/', cta=False),

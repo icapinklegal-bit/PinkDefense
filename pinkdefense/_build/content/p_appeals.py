@@ -67,7 +67,7 @@ The type of writ depends on the case:
 - **Felony convictions with a final sentence:** Article 11.07. The writ is filed in the convicting court and decided by the Texas Court of Criminal Appeals.
 - **Community supervision or deferred adjudication:** Article 11.072, decided by the trial court.
 - **Misdemeanor convictions:** Article 11.09.
-- **Federal review of a state conviction:** [28 U.S.C. § 2254](https://www.law.cornell.edu/uscode/text/28/2254), which generally must be filed within one year after the state conviction becomes final.
+- **Federal review of a state conviction:** [28 U.S.C. § 2254](https://www.govinfo.gov/link/uscode/28/2254?link-type=html), which generally must be filed within one year after the state conviction becomes final.
 
 Habeas cases are built on investigation. We gather affidavits, records, and expert opinions that the trial jury never saw, and we file a writ only when the facts support it.
 """),

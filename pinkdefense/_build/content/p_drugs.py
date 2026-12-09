@@ -36,7 +36,7 @@ Texas classifies controlled substances into penalty groups in Chapter 481 of the
 Marijuana is treated separately by weight. Knowing exactly which group the State alleges, and whether the lab confirmed it, is the first step in any drug defense.
 """),
 S('possession-of-a-controlled-substance', 'Possession of a Controlled Substance', 'Possession of a controlled substance charges in Houston and Fort Bend County: penalty groups, weights and defenses.', """
-Possession of a controlled substance means knowingly exercising care, custody, control or management over a drug listed in the Health and Safety Code. When drugs are found in a shared car or home, the State must show "affirmative links" connecting you to them, such as ownership, proximity, conduct, or statements. Presence alone is not enough.
+Possession of a controlled substance means knowingly exercising care, custody, control or management over a drug listed in [Chapter 481 of the Health and Safety Code](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=HS&Value=481). When drugs are found in a shared car or home, the State must show "affirmative links" connecting you to them, such as ownership, proximity, conduct, or statements. Presence alone is not enough.
 
 The punishment depends on the penalty group and the aggregate weight, which includes any cutting agents. The table below shows the ranges for Penalty Group 1, the most common group in Houston felony drug cases.
 """, PG1),
@@ -44,7 +44,7 @@ S('state-jail-felony-drug-charges', 'State Jail Felony Drug Charges', 'State jai
 Possessing less than one gram of a Penalty Group 1 drug, such as cocaine or methamphetamine, is a state jail felony. These "under a gram" cases make up a large share of felony dockets in Harris County.
 
 For many first-time defendants, Texas law requires that the sentence be probated rather than served in a state jail. Some cases can be reduced to a Class A misdemeanor under Penal Code § 12.44. Pretrial intervention and drug court may lead to dismissal. Lab weight and trace-amount issues are also important: very small residue may not support prosecution at all.
-""", [('Under 1 gram, Penalty Group 1', 'SJF'), ('If reduced under § 12.44(a)', 'A')]),
+""", [('Under 1 gram, Penalty Group 1', 'SJF'), ('If reduced under Penal Code § 12.44(a)', 'A')]),
 S('possession-of-cocaine', 'Possession of Cocaine', 'Cocaine possession charges in Houston and Fort Bend County: Penalty Group 1 weights, penalties and defenses.', """
 Cocaine, including crack cocaine, is a Penalty Group 1 controlled substance. Possession of less than a gram is a state jail felony; larger amounts quickly become second- or first-degree felonies.
 

@@ -1,6 +1,6 @@
 from mk import P
 
-LII = 'https://www.law.cornell.edu/uscode/text'
+LII = 'https://www.govinfo.gov/link/uscode'
 TX = 'https://statutes.capitol.texas.gov/GetStatute.aspx?'
 
 BODY = f"""
@@ -23,13 +23,13 @@ At its core, healthcare fraud means knowingly using false information to get pai
 ## The Federal Laws Involved
 Most Houston healthcare fraud prosecutions are federal. These are the statutes we see charged or cited most often:
 
-- **Health care fraud, [18 U.S.C. § 1347]({LII}/18/1347).** Knowingly and willfully executing a scheme to defraud a health care benefit program. Up to 10 years per count, up to 20 years if the scheme causes serious bodily injury, and up to life if it results in death.
-- **Conspiracy, [18 U.S.C. § 1349]({LII}/18/1349).** Carries the same penalties as the underlying fraud. Prosecutors often charge it alongside § 1347 so they can reach everyone connected to a scheme.
-- **Anti-Kickback Statute, [42 U.S.C. § 1320a-7b(b)]({LII}/42/1320a-7b).** Makes it a felony to offer, pay, solicit or receive anything of value in exchange for referrals of federal program business. Up to 10 years and a $100,000 fine per violation. Safe harbors protect some arrangements.
-- **Eliminating Kickbacks in Recovery Act, [18 U.S.C. § 220]({LII}/18/220).** Reaches kickbacks involving labs, recovery homes and clinical treatment facilities, including those paid by private insurance.
-- **False statements, [18 U.S.C. § 1035]({LII}/18/1035).** Covers false statements in connection with health care benefits or payment. Up to 5 years.
-- **Stark Law, [42 U.S.C. § 1395nn]({LII}/42/1395nn).** A civil law that bars physicians from referring Medicare patients for certain services to businesses they have a financial relationship with, unless an exception applies.
-- **False Claims Act, [31 U.S.C. §§ 3729 through 3733]({LII}/31/3729).** The government's main civil tool. It allows up to three times the government's losses plus a penalty for each claim, and it lets whistleblowers file sealed "qui tam" lawsuits.
+- **Health care fraud, [18 U.S.C. § 1347]({LII}/18/1347?link-type=html).** Knowingly and willfully executing a scheme to defraud a health care benefit program. Up to 10 years per count, up to 20 years if the scheme causes serious bodily injury, and up to life if it results in death.
+- **Conspiracy, [18 U.S.C. § 1349]({LII}/18/1349?link-type=html).** Carries the same penalties as the underlying fraud. Prosecutors often charge it alongside § 1347 so they can reach everyone connected to a scheme.
+- **Anti-Kickback Statute, [42 U.S.C. § 1320a-7b(b)]({LII}/42/1320a-7b?link-type=html).** Makes it a felony to offer, pay, solicit or receive anything of value in exchange for referrals of federal program business. Up to 10 years and a $100,000 fine per violation. Safe harbors protect some arrangements.
+- **Eliminating Kickbacks in Recovery Act, [18 U.S.C. § 220]({LII}/18/220?link-type=html).** Reaches kickbacks involving labs, recovery homes and clinical treatment facilities, including those paid by private insurance.
+- **False statements, [18 U.S.C. § 1035]({LII}/18/1035?link-type=html).** Covers false statements in connection with health care benefits or payment. Up to 5 years.
+- **Stark Law, [42 U.S.C. § 1395nn]({LII}/42/1395nn?link-type=html).** A civil law that bars physicians from referring Medicare patients for certain services to businesses they have a financial relationship with, unless an exception applies.
+- **False Claims Act, [31 U.S.C. §§ 3729 through 3733]({LII}/31/3729?link-type=html).** The government's main civil tool. It allows up to three times the government's losses plus a penalty for each claim, and it lets whistleblowers file sealed "qui tam" lawsuits.
 
 Wire fraud, mail fraud, money laundering and aggravated identity theft charges are also common add-ons, and each can raise the sentencing exposure significantly.
 
@@ -77,7 +77,7 @@ These are document cases, and they are won by knowing the records better than th
 ## Consequences Beyond Prison
 A healthcare fraud case can cost you far more than a fine. Possible consequences include:
 
-- Exclusion from Medicare, Medicaid and other federal programs under [42 U.S.C. § 1320a-7]({LII}/42/1320a-7). For many providers, exclusion ends their career.
+- Exclusion from Medicare, Medicaid and other federal programs under [42 U.S.C. § 1320a-7]({LII}/42/1320a-7?link-type=html). For many providers, exclusion ends their career.
 - Discipline by the Texas Medical Board, the Texas Board of Nursing, the Texas State Board of Pharmacy or another licensing board.
 - Payment suspensions, recoupment demands and civil False Claims Act liability running alongside the criminal case.
 - Forfeiture of money, property and business assets tied to the alleged scheme.

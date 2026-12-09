@@ -274,7 +274,7 @@ When you submit a contact form, we receive the name, phone number, email, county
 Our hosting provider may log basic technical data such as IP address, browser type and pages visited. If analytics are enabled, they collect aggregate usage information. Google Maps and Google Fonts are provided by Google and are subject to Google's privacy policy.
 
 ## SMS Text Messages
-If you check the Communications Opt-in box on one of our forms, you agree to receive customer care text messages from Pink Defense Group about your inquiry or matter. Opting in is optional and is not a condition of hiring us.
+If you check the Communications Opt-in box on one of our forms, you agree to receive customer care text messages from Pink Law Enterprise about your inquiry or matter. Opting in is optional and is not a condition of hiring us.
 
 - Messaging frequency may vary.
 - Message and data rates may apply.
@@ -296,13 +296,13 @@ URL: https://www.pinkdefensegroup.com/terms-and-conditions/
 
 Website terms and SMS messaging terms for PinkDefense and Walter J. Pink & Associates. Houston and Fort Bend County defense attorneys. Free consultation.
 
-These terms apply to your use of this website and to text messages you agree to receive from Pink Defense Group.
+These terms apply to your use of this website and to text messages you agree to receive from Pink Law Enterprise.
 
 ## Use of This Website
 The information on this site is general information about Texas and federal law. It is not legal advice, and reading it or contacting us does not create an attorney-client relationship. See our Disclaimer for more.
 
 ## SMS Messaging Program
-- Program: Pink Defense Group customer care text messages, such as replies to your inquiry, appointment reminders, and case-related updates.
+- Program: Pink Law Enterprise customer care text messages, such as replies to your inquiry, appointment reminders, and case-related updates.
 - How you join: By checking the Communications Opt-in box on one of our forms. Opting in is optional and is not required to hire us or receive a consultation.
 - Frequency: Message frequency varies.
 - Cost: Message and data rates may apply, according to your mobile plan.
@@ -538,7 +538,7 @@ Felony DWI charges in Houston: third DWI, DWI with a child passenger, intoxicati
 Several situations turn a DWI into a felony in Texas:
 
 - Two or more prior DWI convictions (third-degree felony).
-- A passenger younger than 15 (state jail felony under § 49.045).
+- A passenger younger than 15 (state jail felony under Penal Code § 49.045).
 - Serious bodily injury to another person (intoxication assault, third-degree felony).
 - A death (intoxication manslaughter, second-degree felony).
 
@@ -983,7 +983,7 @@ URL: https://www.pinkdefensegroup.com/dwi-dui/underage-dwi/
 
 DUI and DWI charges for drivers under 21 in Texas: zero tolerance, license suspension and record protection. Free consultation: (832) 979-0882. Call today.
 
-Texas has a zero-tolerance policy for drivers under 21. A minor who operates a vehicle with any detectable amount of alcohol can be charged with Driving Under the Influence by a Minor (DUI) under the Alcoholic Beverage Code, a Class C offense that still carries a license suspension, alcohol education, and community service.
+Texas has a zero-tolerance policy for drivers under 21. A minor who operates a vehicle with any detectable amount of alcohol can be charged with Driving Under the Influence by a Minor (DUI) under Alcoholic Beverage Code § 106.041, a Class C offense that still carries a license suspension, alcohol education, and community service.
 
 If the State believes the minor was intoxicated, it may instead file a DWI, which carries adult penalties. A first DUI by a minor may be expunged if certain conditions are met. Early defense protects school, scholarships and future employment.
 
@@ -1138,7 +1138,7 @@ URL: https://www.pinkdefensegroup.com/drug-charges/possession-of-a-controlled-su
 
 Possession of a controlled substance charges in Houston and Fort Bend County: penalty groups, weights and defenses. Free consultation: (832) 979-0882.
 
-Possession of a controlled substance means knowingly exercising care, custody, control or management over a drug listed in the Health and Safety Code. When drugs are found in a shared car or home, the State must show "affirmative links" connecting you to them, such as ownership, proximity, conduct, or statements. Presence alone is not enough.
+Possession of a controlled substance means knowingly exercising care, custody, control or management over a drug listed in Chapter 481 of the Health and Safety Code. When drugs are found in a shared car or home, the State must show "affirmative links" connecting you to them, such as ownership, proximity, conduct, or statements. Presence alone is not enough.
 
 The punishment depends on the penalty group and the aggregate weight, which includes any cutting agents. The table below shows the ranges for Penalty Group 1, the most common group in Houston felony drug cases.
 
@@ -1696,7 +1696,7 @@ An ordinary assault conviction is serious. An assault with a family violence fin
 - Felony enhancement. A later family violence assault becomes a third-degree felony because of the prior finding, even a prior deferred adjudication.
 - No sealing. Deferred adjudication normally allows an order of nondisclosure, but not when there is a family violence finding (Government Code § 411.074). Expunction is also unavailable after deferred adjudication.
 - Immigration. A crime of domestic violence is a separate ground of deportability under 8 U.S.C. § 1227(a)(2)(E). Non-citizens need advice before any plea.
-- Custody and divorce. A family violence finding can affect conservatorship and possession under the Family Code and is often raised in a pending divorce.
+- Custody and divorce. A family violence finding can affect conservatorship and possession under Family Code § 153.004 and is often raised in a pending divorce.
 
 ## Your Gun Rights
 Gun rights are one of the most common reasons clients call us.
@@ -1928,7 +1928,7 @@ URL: https://www.pinkdefensegroup.com/sex-crimes/sexual-assault/
 
 Sexual assault and aggravated sexual assault charges in Harris and Fort Bend County: penalties and defenses. Free consultation: (832) 979-0882. Call today.
 
-Sexual assault under Penal Code § 22.011 involves sexual contact or penetration without consent, as defined by statute. It is a second-degree felony. Aggravated sexual assault under § 22.021, which involves serious bodily injury, threats, weapons, drugs, multiple actors, or certain victims, is a first-degree felony.
+Sexual assault under Penal Code § 22.011 involves sexual contact or penetration without consent, as defined by statute. It is a second-degree felony. Aggravated sexual assault under Penal Code § 22.021, which involves serious bodily injury, threats, weapons, drugs, multiple actors, or certain victims, is a first-degree felony.
 
 Consent, identity, and credibility are the most common issues. We review the timeline of reports, text and social-media communications, SANE examination findings, DNA results, and witness accounts. Conviction requires registration as a sex offender.
 
@@ -2558,7 +2558,7 @@ URL: https://www.pinkdefensegroup.com/federal-crimes/federal-firearm-charges/
 
 Federal gun charges in the Southern District of Texas: felon in possession, 924(c) and straw purchases. Free consultation: (832) 979-0882. Call today.
 
-Common federal firearm charges include possession by a prohibited person under 18 U.S.C. § 922(g), using or carrying a firearm during a drug trafficking crime or crime of violence under § 924(c), which carries consecutive mandatory minimums, and false statements in firearm purchases (straw purchases).
+Common federal firearm charges include possession by a prohibited person under 18 U.S.C. § 922(g), using or carrying a firearm during a drug trafficking crime or crime of violence under 18 U.S.C. § 924(c), which carries consecutive mandatory minimums, and false statements in firearm purchases (straw purchases).
 
 Many federal gun cases begin as state arrests by HPD or the Harris County Sheriff's Office and are later adopted federally. We evaluate the search, knowledge of possession, and constitutional challenges that continue to develop in the courts.
 
@@ -2695,7 +2695,7 @@ URL: https://www.pinkdefensegroup.com/alcohol-offenses/public-intoxication/
 
 Public intoxication charges in Houston: Class C penalties and keeping a clean record. Free consultation: (832) 979-0882. Houston and Fort Bend County.
 
-Public intoxication is appearing in a public place while intoxicated to the degree that you may endanger yourself or others. It is a Class C misdemeanor, punishable by a fine. Minors face additional consequences under the Alcoholic Beverage Code.
+Public intoxication is appearing in a public place while intoxicated to the degree that you may endanger yourself or others. It is a Class C misdemeanor, punishable by a fine. Minors face additional consequences under Alcoholic Beverage Code § 106.071.
 
 Officers make these arrests based on judgment calls. We challenge whether the person was actually a danger and pursue dismissal or deferred disposition followed by expunction.
 
@@ -2734,12 +2734,12 @@ URL: https://www.pinkdefensegroup.com/alcohol-offenses/possession-of-fake-id/
 
 Fake ID, fictitious or altered license, and misrepresentation of age charges in Houston: penalties for students and young adults, and how we defend them.
 
-Fake ID charges are common near college campuses and bars. Depending on the facts, prosecutors may charge a Class A misdemeanor under the Transportation Code or a more serious offense for manufacturing or selling.
+Fake ID charges are common near college campuses and bars. Depending on the facts, prosecutors may charge a Class A misdemeanor under Transportation Code § 521.451 or a more serious offense for manufacturing or selling.
 
 Because a misdemeanor conviction can affect admissions and employment, we work toward dismissal or reduction and expunction.
 
 ## Fictitious or Altered Licenses
-Possessing a fictitious, altered, or borrowed driver license or ID card can be charged under the Transportation Code or the Penal Code. Penalties range from a Class C misdemeanor for some underage cases to a Class A misdemeanor or felony for manufacturing or possessing with intent to use.
+Possessing a fictitious, altered, or borrowed driver license or ID card can be charged under Transportation Code § 521.453 or Penal Code § 37.10. Penalties range from a Class C misdemeanor for some underage cases to a Class A misdemeanor or felony for manufacturing or possessing with intent to use.
 
 ## Misrepresentation of Age
 A minor who falsely states they are 21 or older, or presents false identification, to obtain alcohol commits a Class C misdemeanor. Using a false ID can also lead to more serious charges.
@@ -2874,7 +2874,7 @@ URL: https://www.pinkdefensegroup.com/student-defense/hazing/
 
 Hazing charges under the Texas Education Code: penalties for students and organizations. Houston and Fort Bend County defense attorneys. Free consultation.
 
-Texas criminalizes hazing under the Education Code, including participating in, encouraging, or failing to report hazing. Penalties range from a Class B misdemeanor to a state jail felony when hazing causes death. Organizations can also be prosecuted.
+Texas criminalizes hazing under Education Code § 37.152, including participating in, encouraging, or failing to report hazing. Penalties range from a Class B misdemeanor to a state jail felony when hazing causes death. Organizations can also be prosecuted.
 
 Hazing cases can involve many students and complex group dynamics. Immunity may be available for people who report or cooperate.
 
@@ -3380,7 +3380,7 @@ Walter Pink made a special cause of defending Black clients, the poor, and anyon
 ## No Compromise
 He held one rule above all others. In his words: "I will not compromise the rights of any client for the State, the Court, politics, nor public pressure of any kind." He withdrew from cases where a client insisted on his innocence but wanted to plead guilty out of fear or because of time already spent in jail.
 
-That stance cost him. He was jailed for contempt of court several times, and he said each time he was standing up for a client's rights. In Ex parte Pink, the Texas Court of Criminal Appeals, sitting en banc, set aside one such contempt judgment from a Harris County trial, holding that his conduct did not obstruct the administration of justice.
+That stance cost him. He was jailed for contempt of court several times, and he said each time he was standing up for a client's rights. In Ex parte Pink, 746 S.W.2d 758 (Tex. Crim. App. 1988), the Texas Court of Criminal Appeals, sitting en banc, set aside one such contempt judgment from a Harris County trial, holding that his conduct did not obstruct the administration of justice.
 
 ## In His Own Words
 In his 1981 essay on the criminal justice system, he argued that the system punished poverty, that all-white juries were no accident, and that respect for the law is the most important element in preventing crime. He closed with a prayer he lived by: "Lord, please keep me dissatisfied so that I may continue to fight to make this world a better place if I can."
@@ -3934,32 +3934,28 @@ AI can finish in minutes a task that once took a lawyer hours. That raises a fai
 Our answer is simple. Every dollar you spend with us pays for attorney work. We do not bill clients for AI, and we never charge for time a machine saved. Read the details in AI and Your Case: Our Promise.
 
 ## When AI Writes the Brief: Recent Cases From Texas Courts
-The cases below come from Texas federal courts. In each one, a court found citations, quotations or legal arguments in a lawyer's filing that did not hold up. These rulings are public records, and the links let you read the sources yourself.
+The cases below come from Texas federal courts. In each one, a court found citations, quotations or legal arguments in a lawyer's filing that did not hold up. These rulings are public court records. Where an official government copy is available, we link to it.
 
 ### McCormick v. Texakoma Financial, Inc.
 U.S. District Court, Eastern District of Texas (Sherman), June 11, 2026. A response to a summary judgment motion cited a case that does not exist, attributed invented quotations to a real case, and cited real cases for points they do not support. The attorney told the court it appeared a law clerk had used AI to help draft it, and blamed staff for filing the wrong version. Judge Amos L. Mazzant rejected that explanation, calling it "a contrived attempt to shift the blame to others." The sanctions included a public reprimand, a $5,000 penalty, a review of every filing the attorney had signed since January 1, 2026, two hours of continuing legal education on ethical AI use or candor to the court, and a signed verification on future filings in that court for one year. The filing itself was struck.
 
-Sources: Court opinion (FindLaw) | Docket (Justia) | Docket (PacerMonitor)
-
 ### Fletcher v. Experian Information Solutions, Inc.
 U.S. Court of Appeals for the Fifth Circuit, opinion published February 18, 2026. In an appeal from a consumer credit case, the court's show-cause order identified 16 fabricated quotations and 5 other serious misrepresentations of law or fact in a reply brief, 21 material errors in all. The attorney first blamed publicly available versions of the cases, then admitted using generative AI to help organize and structure the argument. Chief Judge Jennifer Walker Elrod, writing for the panel, acknowledged that AI can be helpful "if done properly and carefully," but found the attorney had not been candid with the court, and imposed a $2,500 sanction. The court noted that more candor would likely have meant a lighter penalty.
 
-Sources: Opinion (Justia) | Opinion (GovInfo) | The Texas Lawbook
+Official record: Opinion (GovInfo)
 
 ### Gauthier v. Goodyear Tire & Rubber Co.
 U.S. District Court, Eastern District of Texas (Beaumont), November 25, 2024. In a wrongful termination lawsuit, the plaintiff's response to a summary judgment motion cited two cases that do not exist and included quotations that could not be found in the cases cited. The attorney said he used a generative AI tool and did not verify the results. Judge Marcia A. Crone pointed out that the court's local rules already warn lawyers that AI tools can produce factual and legal inaccuracies, and found that even after Goodyear flagged the problem, the attorney took no action to verify his research. He was ordered to pay a $2,000 penalty, complete a continuing legal education course on generative AI, and give his own client a copy of the order.
 
-Sources: Reuters | Dave ADR
+Official record: Court record (GovInfo)
 
 ### United States v. Khalwinder Singh Bhengura
-U.S. District Court, Northern District of Texas, November 2026. This one is a criminal case. After a jury convicted the defendant, his defense team asked the court to release him from custody while he awaited sentencing. Judge Mark T. Pittman denied the request and wrote that the arguments were "so clearly generated by artificial intelligence." According to Business Insider, he described the filings as "blatant AI slop." The court found that the motions misused precedent, including cases about pretrial detention offered to support release after a conviction, and put counsel on notice that sanctions were on the table. The defense lawyers disputed the judge's characterization, according to Business Insider. For anyone facing criminal charges, the lesson is hard to miss: when your liberty is on the line, the arguments made for you have to be real.
-
-Sources: Business Insider | Bloomberg Law | AI Hallucination Cases database
+U.S. District Court, Northern District of Texas, November 2026. This one is a criminal case. After a jury convicted the defendant, his defense team asked the court to release him from custody while he awaited sentencing. Judge Mark T. Pittman denied the request and wrote that the arguments were "so clearly generated by artificial intelligence." The court found that the motions misused precedent, including cases about pretrial detention offered to support release after a conviction, and put counsel on notice that sanctions were on the table. For anyone facing criminal charges, the lesson is hard to miss: when your liberty is on the line, the arguments made for you have to be real.
 
 ### Garcia Perez v. Blanche
 U.S. District Court, Western District of Texas (Austin), August 18, 2026. In a habeas petition challenging immigration detention, the petitioner's reply cited cases in support of its argument. Judge Robert Pitman found that most of them "do not exist," including one supposedly written by his own court, and that none could be found on Westlaw or on the dockets of the courts that supposedly issued them. The court did not decide whether AI was used, but it "strongly cautioned" counsel that future inaccurate citations "hallucinated" by generative AI tools could lead to sanctions. The court still considered the petitioner's argument, explaining that it would not punish the petitioner for his counsel's mistakes. Not every client gets that grace.
 
-Sources: Court order (GovInfo) | Legal AI Governance tracker
+Official record: Court order (GovInfo)
 
 ## What the Texas Rules Require
 Texas lawyers do not need new rules to know what is expected of them. Opinion 705 explains how the existing Texas Disciplinary Rules of Professional Conduct apply to generative AI. It warns that lawyers "cannot blindly rely upon or use answers given by generative AI tools," and compares relying on AI to relying on "inexperienced or overconfident nonlawyer assistants." The State Bar of Texas collects its current guidance for lawyers in its Artificial Intelligence Toolkit.
@@ -3988,13 +3984,13 @@ Whoever you hire, you have the right to ask:
 A good lawyer will answer every one of these without hesitation. We are glad to. Call or text an attorney at (832) 979-0882.
 
 ## Sources
-- Texas Center for Legal Ethics, Professional Ethics Committee Opinion 705 (February 2025)
+- Professional Ethics Committee for the State Bar of Texas, Opinion 705 (February 2025)
 - Texas Disciplinary Rules of Professional Conduct, Rule 1.01
 - Texas Disciplinary Rules of Professional Conduct, Rule 1.05
 - Texas Disciplinary Rules of Professional Conduct, Rule 5.03
 - State Bar of Texas, Artificial Intelligence Toolkit
 
-This article is general information about Texas law and recent court decisions, not legal advice. It summarizes public court records and news reports as of December 1, 2026. Cases can be appealed, modified or reconsidered.
+This article is general information about Texas law and recent court decisions, not legal advice. It summarizes public court records as of December 1, 2026. Cases can be appealed, modified or reconsidered.
 
 ---
 

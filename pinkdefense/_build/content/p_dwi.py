@@ -47,7 +47,7 @@ S('felony-dwi', 'Felony DWI', 'Felony DWI charges in Houston: third DWI, DWI wit
 Several situations turn a DWI into a felony in Texas:
 
 - **Two or more prior DWI convictions** (third-degree felony).
-- **A passenger younger than 15** (state jail felony under § 49.045).
+- **A passenger younger than 15** (state jail felony under Penal Code § 49.045).
 - **Serious bodily injury to another person** (intoxication assault, third-degree felony).
 - **A death** (intoxication manslaughter, second-degree felony).
 
@@ -303,7 +303,7 @@ Pilots also face FAA reporting obligations and certificate actions, so the crimi
 """, levels=[('First FWI', 'B')]),
 
 S('underage-dwi', 'Underage DWI', 'DUI and DWI charges for drivers under 21 in Texas: zero tolerance, license suspension and record protection.', """
-Texas has a zero-tolerance policy for drivers under 21. A minor who operates a vehicle with any detectable amount of alcohol can be charged with Driving Under the Influence by a Minor (DUI) under the Alcoholic Beverage Code, a Class C offense that still carries a license suspension, alcohol education, and community service.
+Texas has a zero-tolerance policy for drivers under 21. A minor who operates a vehicle with any detectable amount of alcohol can be charged with Driving Under the Influence by a Minor (DUI) under [Alcoholic Beverage Code § 106.041](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=AL&Value=106.041), a Class C offense that still carries a license suspension, alcohol education, and community service.
 
 If the State believes the minor was intoxicated, it may instead file a DWI, which carries adult penalties. A first DUI by a minor may be expunged if certain conditions are met. Early defense protects school, scholarships and future employment.
 """, levels=[('DUI by a minor (first)', 'C'), ('DWI by a person under 21', 'B')]),
