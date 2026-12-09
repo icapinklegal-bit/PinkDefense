@@ -42,13 +42,15 @@ CASES = [
         ('The Texas Lawbook', 'https://texaslawbook.net/fifth-circuit-sanctions-opinion-gives-practical-advice-for-ai-use/')]),
     ('gauthier-v-goodyear-tire-rubber-co', 'Gauthier v. Goodyear Tire & Rubber Co.', [
         ('Court record (GovInfo)', 'https://www.govinfo.gov/app/details/USCOURTS-txed-1_23-cv-00281'),
-        ('Reuters', 'https://www.reuters.com/legal/government/texas-lawyer-fined-ai-use-latest-sanction-over-fake-citations-2024-11-26/')]),
+        ('Reuters', 'https://www.reuters.com/legal/government/texas-lawyer-fined-ai-use-latest-sanction-over-fake-citations-2024-11-26/'),
+        ('Dave ADR', 'https://daveadr.com/blog/oh-no-ai-strikes-again-but-is-that-three-strikes-against-using-it')]),
     ('united-states-v-khalwinder-singh-bhengura', 'United States v. Khalwinder Singh Bhengura', [
         ('Bloomberg Law', 'https://news.bloomberglaw.com/litigation/judge-blasts-lawyers-for-ai-use-in-noncitizen-voting-case-motion'),
         ('Business Insider', 'https://www.businessinsider.com/judge-rips-lawyers-using-chatgpt-ai-slop-voting-case-2026-11'),
         ('AI Hallucination Cases database', 'https://www.damiencharlotin.com/hallucinations/2941-united-states-v-khalwinder-singh-bhengura/')]),
     ('garcia-perez-v-blanche', 'Garcia Perez v. Blanche', [
-        ('Court order (GovInfo)', 'https://www.govinfo.gov/app/details/USCOURTS-txwd-1_26-cv-00786/USCOURTS-txwd-1_26-cv-00786-0')]),
+        ('Court order (GovInfo)', 'https://www.govinfo.gov/app/details/USCOURTS-txwd-1_26-cv-00786/USCOURTS-txwd-1_26-cv-00786-0'),
+        ('Legal AI Governance tracker', 'https://legalaigovernance.com/tracker/cases/garcia-perez-v-blanche/')]),
 ]
 
 def case_link(i):
