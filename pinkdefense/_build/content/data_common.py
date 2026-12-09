@@ -9,7 +9,7 @@ LEVELS = {
     'F3':  ('Third-degree felony', '2 to 10 years in prison', '$10,000'),
     'F2':  ('Second-degree felony', '2 to 20 years in prison', '$10,000'),
     'F1':  ('First-degree felony', '5 to 99 years or life in prison', '$10,000'),
-    'F1_400': ('First-degree felony', '10 to 99 years or life in prison', '$100,000'),
+    'F1_400': ('First-degree felony', '5 to 99 years or life in prison', '$50,000'),
     'CAP': ('Capital felony', 'Life without parole (or death if the State seeks it)', 'N/A'),
 }
 

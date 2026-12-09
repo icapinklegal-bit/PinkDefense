@@ -30,7 +30,7 @@ Knowingly preventing or interfering with another person's ability to place an em
 This charge is often added to family violence arrests. It requires proof that the person was trying to call for help and that the interference was knowing, both of which are often disputed.
 """, [('First offense', 'A'), ('With prior conviction', 'SJF')]),
 S('protective-order-hearings', 'Protective Order Hearings', 'Protective order hearings in Harris and Fort Bend County: emergency orders, final orders and defending your rights.', """
-There are two main types of protective orders. A magistrate's order of emergency protection is often issued automatically at a family violence arrest and can last 31 to 61 days, or up to 91 days if a weapon was involved. A protective order under the Family Code requires a hearing and can last up to two years, and longer in serious cases.
+There are two main types of protective orders. A magistrate's order of emergency protection is often issued automatically at a family violence arrest and usually lasts 61 to 91 days, or 91 to 121 days if a deadly weapon was used or exhibited. A protective order under the Family Code requires a hearing and can last up to two years, and longer in serious cases.
 
 A protective order can remove you from your home, restrict contact with your children, and prohibit you from possessing firearms. Anything you say at the hearing can be used in the criminal case. We represent clients at these hearings to protect both their rights and their criminal defense.
 """),

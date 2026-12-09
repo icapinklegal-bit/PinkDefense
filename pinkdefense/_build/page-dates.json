@@ -192,10 +192,10 @@
   "sig": "77019525b80b78666d71ef2c8377e5a3"
  },
  "domestic-family-violence/assault-family-violence": {
-  "csig": "ed98d2661c39a2926028b8ec0108120d",
+  "csig": "e42108261535ac43b3255008376f70d8",
   "modified": "2026-12-08",
   "published": "2026-12-08",
-  "sig": "7eaad896f7f3061b79b66c8ea643e2c7"
+  "sig": "2a199d3ce4a0966751fdf918c08e9863"
  },
  "domestic-family-violence/child-abuse-and-injury-to-a-child": {
   "csig": "d597bda2268bd487322bd8e62fa9c7a6",
@@ -258,10 +258,10 @@
   "sig": "cfcfbc6a9af5bc4a36d49bd08ca6a442"
  },
  "domestic-family-violence/protective-order-hearings": {
-  "csig": "dda1e29f1a3e31e4ea55d9abb6ed7fbd",
-  "modified": "2026-11-28",
+  "csig": "24d478c15e12c7584a27a9b9fdd780ec",
+  "modified": "2026-12-08",
   "published": "2026-11-27",
-  "sig": "f72edc84c9df28470d83a309ed6a65f1"
+  "sig": "ac3ec70c2b71479f50b454a18506d1ed"
  },
  "domestic-family-violence/violation-of-protective-order": {
   "csig": "b698b9ef6fc168f4b7de013fc5ec6082",
@@ -750,10 +750,10 @@
   "sig": "8aa0a12f09103e8643d715444dc1060e"
  },
  "expunctions-record-sealing/order-of-nondisclosure": {
-  "csig": "da605de8a16e694c24d8872f28e72486",
+  "csig": "beb6349f8a0feaa1202c3a8b2c10c26f",
   "modified": "2026-12-08",
   "published": "2026-12-08",
-  "sig": "bef42814df176b64ae57f2b7ccff09e5"
+  "sig": "de55ab633864bf2c15b1ff3ae4a12422"
  },
  "expunctions-record-sealing/sealing-criminal-records": {
   "csig": "176d56048e74d4e3faa78689b2419a94",

@@ -18,7 +18,7 @@ The State has to prove the relationship. In some cases it is less clear than the
 
 ## What Happens in the First 72 Hours
 After an AFV arrest in Houston, you will see a magistrate, usually at the Joint Processing Center in downtown Houston or the Fort Bend County Jail in Richmond. Expect three things:
-- **An emergency protective order.** Under Article 17.292 of the Code of Criminal Procedure, the magistrate can order you to stay away from the accuser and the home and to surrender firearms. These orders usually last 31 to 61 days, and up to 91 days if a weapon was alleged.
+- **An emergency protective order.** Under Article 17.292 of the Code of Criminal Procedure, the magistrate can order you to stay away from the accuser and the home and bar you from possessing a firearm. These orders usually last 61 to 91 days, and 91 to 121 days if the State alleges a deadly weapon was used or exhibited.
 - **Bond conditions.** Family violence bonds often include no contact, no return to the residence, GPS monitoring, or an ignition interlock if alcohol was involved.
 - **A short window to act.** Your first court setting, the State's charging decision, and any protective order hearing all come quickly. Evidence such as text messages, doorbell video, and witness statements is easiest to preserve early.
 
