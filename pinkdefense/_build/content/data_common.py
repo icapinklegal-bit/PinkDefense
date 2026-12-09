@@ -26,7 +26,7 @@ NAV = [
         ('/jail-release/', 'Jail Release & Bond')]),
     ('/case-results/', 'Results & Reviews', [('/case-results/', 'Case Results'), ('/testimonials/', 'Client Reviews')]),
     ('/attorneys/', 'Attorneys', [
-        ('/attorneys/walter-j-pink/', 'Walter J. Pink, Founder (d. 2002)'),
+        ('/attorneys/walter-j-pink/', 'Walter J. Pink, Pioneer (d. 2002)'),
         ('/attorneys/ishmael-pink/', 'Ishmael G. A. Pink'), ('/attorneys/augustin-t-pink/', 'Augustin T. Pink'),
         ('/attorneys/clement-b-pink/', 'Clement B. Pink'),
         ('/attorneys/ikenna-okoro/', 'Ikenna Okoro, Of Counsel'), ('/attorneys/femi-aborisade/', 'Femi Aborisade, Of Counsel'),
