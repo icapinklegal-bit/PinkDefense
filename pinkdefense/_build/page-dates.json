@@ -150,10 +150,10 @@
   "sig": "38690c797552797a6f2e4490c4d778e3"
  },
  "attorneys/walter-j-pink": {
-  "csig": "94ec995dcc07464644dbcbdd4e2a9c11",
-  "modified": "2026-12-08",
+  "csig": "84586eed9b4b88cebf4ed2d69f32d104",
+  "modified": "2026-12-09",
   "published": "2026-11-29",
-  "sig": "1fcd69ad382dbcde016731026241c1d1"
+  "sig": "db60560ad0f301032c22b1392cd70019"
  },
  "case-results": {
   "csig": "7fa87820fca3a01d6d81091dd4a05d86",

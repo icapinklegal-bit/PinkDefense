@@ -206,8 +206,8 @@ def person(name, page, job, extra=None):
 
 PAGES = [
 P('attorneys/walter-j-pink', 'Walter J. Pink', 'Walter J. Pink (d. 2002) founded Walter J. Pink & Associates in Houston in 1972: civil rights advocate, professor, and trial lawyer with 600+ trials.',
-  WALTER, kind='info', cat='attorneys', h1='Walter J. Pink: Founder of the Pink Family of Law Firms', schema_type='ProfilePage',
-  title_tag='Walter J. Pink, Founder (1972) | PinkDefense',
+  WALTER, kind='info', cat='attorneys', h1='Walter J. Pink: Pioneer of the Legal Practice', schema_type='ProfilePage',
+  title_tag='Walter J. Pink: Pioneer of the Legal Practice | PinkDefense',
   pre_html=lambda: bio_html('/attorneys/walter-j-pink/', '', 'Founder of Walter J. Pink &amp; Associates. Civil rights advocate, educator, and trial lawyer.', cta=False),
   person=person('Walter Jerome Pink', '/attorneys/walter-j-pink/', 'Founder', {
       'alternateName': ['Walter J. Pink', 'Walter Pink', 'W. J. Pink', 'Kid Tabasco', 'Dr. Walter J. Pink'],
