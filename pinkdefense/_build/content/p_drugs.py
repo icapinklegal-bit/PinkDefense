@@ -6,10 +6,10 @@ def S(slug, title, desc, body, levels=None, faq=None, **kw):
 def MJ(slug, title, desc, body, levels=None, faq=None, **kw):
     return P(f'{M}/{slug}', title, desc, body, levels, faq, cat=M, **kw)
 
-PG1 = [('Less than 1 gram', 'SJF'), ('1 to less than 4 grams', 'F3'), ('4 to less than 200 grams', 'F2'), ('200 to less than 400 grams', 'F1'), ('400 grams or more (10 to 99 years, fine up to $100,000)', 'F1')]
+PG1 = [('Less than 1 gram', 'SJF'), ('1 to less than 4 grams', 'F3'), ('4 to less than 200 grams', 'F2'), ('200 to less than 400 grams', 'F1'), ('400 grams or more', 'F1_10_100K')]
 PG2 = [('Less than 1 gram', 'SJF'), ('1 to less than 4 grams', 'F3'), ('4 to less than 400 grams', 'F2'), ('400 grams or more', 'F1_400')]
-PG3 = [('Less than 28 grams', 'A'), ('28 to less than 200 grams', 'F3'), ('200 to less than 400 grams', 'F2'), ('400 grams or more (5 to 99 years, fine up to $50,000)', 'F1')]
-MJL = [('2 ounces or less', 'B'), ('More than 2 oz, up to 4 oz', 'A'), ('More than 4 oz, up to 5 lbs', 'SJF'), ('More than 5 lbs, up to 50 lbs', 'F3'), ('More than 50 lbs, up to 2,000 lbs', 'F2'), ('More than 2,000 lbs (5 to 99 years)', 'F1')]
+PG3 = [('Less than 28 grams', 'A'), ('28 to less than 200 grams', 'F3'), ('200 to less than 400 grams', 'F2'), ('400 grams or more', 'F1_400')]
+MJL = [('2 ounces or less', 'B'), ('More than 2 oz, up to 4 oz', 'A'), ('More than 4 oz, up to 5 lbs', 'SJF'), ('More than 5 lbs, up to 50 lbs', 'F3'), ('More than 50 lbs, up to 2,000 lbs', 'F2'), ('More than 2,000 lbs', 'F1_400')]
 
 PAGES = [
 P(D, 'Drug Charges', 'Houston and Fort Bend County drug crime lawyer: possession, delivery, trafficking, fentanyl, cocaine, meth and prescription drug charges. Call (832) 979-0882.', hub=True, cat=D,
@@ -115,7 +115,7 @@ S('possession-with-intent-to-distribute', 'Possession With Intent to Deliver', '
 Texas charges possession with intent to deliver under the same statute as manufacture and delivery, with higher penalties than simple possession. Prosecutors usually try to prove intent through quantity, packaging, scales, cash, or text messages rather than any observed sale.
 
 Each of those factors has innocent explanations. We challenge the inference of intent and push to reduce the charge to simple possession, which can make a significant difference in exposure.
-""", [('Penalty Group 1, less than 1 gram', 'SJF'), ('Penalty Group 1, 1 to less than 4 grams', 'F2'), ('Penalty Group 1, 4 to less than 400 grams', 'F1'), ('Penalty Group 1, 400 grams or more (15 to 99 years)', 'F1')]),
+""", [('Penalty Group 1, less than 1 gram', 'SJF'), ('Penalty Group 1, 1 to less than 4 grams', 'F2'), ('Penalty Group 1, 4 to less than 200 grams', 'F1'), ('Penalty Group 1, 200 to less than 400 grams', 'F1_10_100K'), ('Penalty Group 1, 400 grams or more', 'F1_15_250K')]),
 S('drug-trafficking', 'Drug Trafficking', 'Drug trafficking and delivery defense in Houston: state and federal charges along the I-10 and US-59 corridors.', """
 Houston's highways and port make it a focus of state and federal trafficking investigations. Large-quantity cases may be charged in state court as manufacture or delivery, or federally under 21 U.S.C. § 841 with mandatory minimum sentences.
 
@@ -154,7 +154,7 @@ MJ('marijuana-distribution', 'Marijuana Distribution', 'Delivery and distributio
 Delivery of marijuana ranges from a Class B misdemeanor for giving away a quarter ounce or less to a first-degree felony for large quantities. Offering to sell also counts as delivery under Texas law.
 
 Distribution cases often rely on informants, undercover purchases, or text messages. We challenge identification, entrapment and the reliability of the evidence used to prove intent.
-""", [('1/4 oz or less, no payment', 'B'), ('1/4 oz or less, for payment', 'A'), ('More than 1/4 oz, up to 5 lbs', 'SJF'), ('More than 5 lbs, up to 50 lbs', 'F2'), ('More than 50 lbs, up to 2,000 lbs', 'F1')]),
+""", [('1/4 oz or less, no payment', 'B'), ('1/4 oz or less, for payment', 'A'), ('More than 1/4 oz, up to 5 lbs', 'SJF'), ('More than 5 lbs, up to 50 lbs', 'F2'), ('More than 50 lbs, up to 2,000 lbs', 'F1'), ('More than 2,000 lbs', 'F1_10_100K')]),
 MJ('marijuana-cultivation-and-growhouses', 'Marijuana Cultivation & Grow Houses', 'Marijuana cultivation and grow house charges in Houston: weight calculations, searches and defenses.', """
 Texas generally prosecutes cultivation as possession, based on the weight of the usable marijuana. Grow-house cases often begin with utility records, thermal observations, informant tips, or odor, and usually involve a search warrant.
 

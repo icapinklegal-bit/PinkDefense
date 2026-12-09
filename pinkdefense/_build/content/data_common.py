@@ -9,7 +9,9 @@ LEVELS = {
     'F3':  ('Third-degree felony', '2 to 10 years in prison', '$10,000'),
     'F2':  ('Second-degree felony', '2 to 20 years in prison', '$10,000'),
     'F1':  ('First-degree felony', '5 to 99 years or life in prison', '$10,000'),
-    'F1_400': ('First-degree felony', '5 to 99 years or life in prison', '$50,000'),
+    'F1_400': ('First-degree felony (enhanced range)', '5 to 99 years or life in prison', '$50,000'),
+    'F1_10_100K': ('First-degree felony (enhanced range)', '10 to 99 years or life in prison', '$100,000'),
+    'F1_15_250K': ('First-degree felony (enhanced range)', '15 to 99 years or life in prison', '$250,000'),
     'CAP': ('Capital felony', 'Life without parole (or death if the State seeks it)', 'N/A'),
 }
 
@@ -114,6 +116,10 @@ Every charge has elements the State must prove beyond a reasonable doubt. We sta
 
 LOCAL_CRIM = """
 In Houston, most felony and misdemeanor cases are heard at the Harris County Criminal Justice Center at 1201 Franklin Street downtown, and arrests are processed through the Harris County Joint Processing Center. In Fort Bend County, cases are handled at the Fort Bend County Justice Center in Richmond. Arresting agencies include the Houston Police Department, Harris County Sheriff's Office and constables, the Fort Bend County Sheriff's Office, Sugar Land, Missouri City, Rosenberg, Stafford and Katy police, and the Texas Department of Public Safety. Each court and prosecutor's office has its own practices and diversion programs, and knowing them is part of building a strategy.
+"""
+
+LOCAL_FED = """
+Federal criminal cases in the Houston area are prosecuted by the United States Attorney's Office for the Southern District of Texas. Cases from Houston, Harris County and Fort Bend County are generally heard in the Houston Division at the Bob Casey United States Courthouse, 515 Rusk Street, downtown. Investigations are usually run by federal agencies such as the FBI, DEA, HSI, IRS Criminal Investigation and the HHS Office of Inspector General. Detention hearings, plea agreements and sentencing follow federal rules and the Sentencing Guidelines, not the state system, so early federal-specific strategy matters.
 """
 
 PI_COMMON = """

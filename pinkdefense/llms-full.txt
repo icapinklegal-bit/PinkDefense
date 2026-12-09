@@ -494,10 +494,10 @@ URL: https://www.pinkdefensegroup.com/dwi-dui/first-dwi/
 
 What a first DWI means in Houston and Fort Bend County: penalties, license suspension, deferred adjudication and how to fight the charge. Free consultation.
 
-A first DWI in Texas is usually a Class B misdemeanor. Even so, it carries a mandatory minimum of 72 hours in jail if jail is imposed (six days if an open container was in the vehicle), a fine of up to $2,000, a possible license suspension, and a state traffic fine of $3,000 after conviction ($6,000 if the alcohol concentration was 0.16 or more).
+A first DWI in Texas is usually a Class B misdemeanor. Even so, it carries a mandatory minimum of 72 hours in jail if jail is imposed (six days if an open container was in the vehicle), a fine of up to $2,000, a possible license suspension, and a state traffic fine of $3,000 after conviction ($6,000 if the alcohol concentration was 0.15 or more, under Transportation Code § 709.001).
 
 ## Options for First-Time Offenders
-Many first-time clients avoid jail entirely. Depending on the facts and the court, outcomes can include dismissal, reduction to a non-DWI offense such as obstructing a highway, community supervision, or deferred adjudication, which became available for most DWIs in 2019. A first DWI conviction or deferred adjudication may later qualify for an order of nondisclosure.
+Many first-time clients avoid jail entirely. Depending on the facts and the court, outcomes can include dismissal, reduction to a non-DWI offense such as obstructing a highway, community supervision, or deferred adjudication. Since 2019, Code of Criminal Procedure art. 42A.102 allows deferred adjudication for a first DWI, but not if the alcohol concentration was 0.15 or more, the driver held a commercial license or permit, a child passenger was in the vehicle, a prior intoxication offense makes the charge enhanceable, or the charge is intoxication assault or intoxication manslaughter. A first DWI conviction or deferred adjudication may later qualify for an order of nondisclosure.
 
 ## Do Not Miss the ALR Deadline
 Your license can be suspended for 90 days for a failed test or 180 days for a refusal unless you request an ALR hearing within 15 days of arrest. That hearing also gives us an early chance to question the arresting officer under oath.
@@ -680,7 +680,7 @@ Texas DWI penalties: jail ranges, fines, license suspensions, state traffic fine
 
 DWI penalties in Texas depend on prior convictions, the alcohol concentration, and whether anyone was injured or a child was in the vehicle. Beyond jail and fines, a conviction can bring:
 
-- State traffic fine: $3,000 for a first conviction within 36 months, $4,500 for subsequent convictions, or $6,000 if the concentration was 0.16 or more.
+- State traffic fine: $3,000 for a first conviction within 36 months, $4,500 for subsequent convictions, or $6,000 if the concentration was 0.15 or more (Transportation Code § 709.001).
 - License suspension: 90 days to one year for a first conviction, longer for repeat offenses (often avoidable with an occupational license or interlock).
 - Ignition interlock: required in many repeat and high-BAC cases.
 - Classes and community service: DWI education, a victim impact panel, and community service hours.
@@ -2807,7 +2807,12 @@ URL: https://www.pinkdefensegroup.com/arrests/failure-to-identify/
 
 Failure to identify and giving false information to police in Texas. Houston and Fort Bend County defense attorneys. Free consultation: (832) 979-0882.
 
-In Texas, you are generally not required to identify yourself to an officer unless you have been lawfully arrested. Refusing to give your name, address, or date of birth after a lawful arrest is a Class C misdemeanor. Giving a false name or information to an officer who has lawfully arrested or detained you is a Class B misdemeanor, and more serious if you are a fugitive.
+In Texas, a pedestrian who is only detained, and not arrested, generally does not have to give an officer their name. Penal Code § 38.02 makes failure to identify a crime in these situations:
+
+- Refusing after a lawful arrest: Intentionally refusing to give your name, residence address, or date of birth to an officer who has lawfully arrested you and asked for it is a Class C misdemeanor.
+- Drivers stopped by police: Since September 1, 2023, a driver who is lawfully detained, does not provide or display a driver's license, and intentionally refuses to give their name, driver's license number, residence address, or date of birth commits a Class C misdemeanor. It becomes a Class B misdemeanor if the driver gives a false name.
+- Giving false information: Giving a false or fictitious name, residence address, or date of birth to an officer who has lawfully arrested or detained you, or who asked because they believed you were a witness to a crime, is a Class B misdemeanor.
+- Fugitives: If the person was a fugitive from justice at the time, refusing after arrest becomes a Class B misdemeanor and giving false information becomes a Class A misdemeanor.
 
 ---
 

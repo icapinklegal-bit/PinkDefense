@@ -125,8 +125,13 @@ AR('fleeing-or-eluding', 'Fleeing a Police Officer', 'Fleeing or attempting to e
 Fleeing or attempting to elude a police officer under Transportation Code § 545.421 involves wilfully failing to stop a vehicle when given a visual or audible signal by a uniformed officer in a marked vehicle. It is generally a Class B misdemeanor, separate from felony evading arrest in a vehicle.
 """, [('Fleeing or eluding', 'B')]),
 AR('failure-to-identify', 'Failure to Identify', 'Failure to identify and giving false information to police in Texas.', """
-In Texas, you are generally not required to identify yourself to an officer unless you have been lawfully arrested. Refusing to give your name, address, or date of birth after a lawful arrest is a Class C misdemeanor. Giving a false name or information to an officer who has lawfully arrested or detained you is a Class B misdemeanor, and more serious if you are a fugitive.
-""", [('Refusing after lawful arrest', 'C'), ('Giving false information', 'B')]),
+In Texas, a pedestrian who is only detained, and not arrested, generally does not have to give an officer their name. [Penal Code § 38.02](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=PE&Value=38.02) makes failure to identify a crime in these situations:
+
+- **Refusing after a lawful arrest:** Intentionally refusing to give your name, residence address, or date of birth to an officer who has lawfully arrested you and asked for it is a Class C misdemeanor.
+- **Drivers stopped by police:** Since September 1, 2023, a driver who is lawfully detained, does not provide or display a driver's license, and intentionally refuses to give their name, driver's license number, residence address, or date of birth commits a Class C misdemeanor. It becomes a Class B misdemeanor if the driver gives a false name.
+- **Giving false information:** Giving a false or fictitious name, residence address, or date of birth to an officer who has lawfully arrested or detained you, or who asked because they believed you were a witness to a crime, is a Class B misdemeanor.
+- **Fugitives:** If the person was a fugitive from justice at the time, refusing after arrest becomes a Class B misdemeanor and giving false information becomes a Class A misdemeanor.
+""", [('Refusing to identify after lawful arrest', 'C'), ('Driver refusing to identify during a lawful stop', 'C'), ('Giving false information', 'B'), ('Giving false information as a fugitive', 'A')]),
 AR('interference-with-public-duties', 'Interference With Public Duties', 'Interference with public duties charges in Houston: what counts and defenses.', """
 Interfering with a peace officer, emergency medical worker, or firefighter performing duties is a Class B misdemeanor. Speech alone is a defense under the statute, so arguing with or criticizing an officer is not a crime by itself, and recording police from a reasonable distance is generally protected.
 """, [('Interference with public duties', 'B')]),

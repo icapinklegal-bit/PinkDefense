@@ -18,10 +18,10 @@ We review the legal basis for the stop, the officer's field sobriety testing, th
 """, levels=[('First DWI', 'B'), ('First DWI with BAC 0.15 or more', 'A'), ('Second DWI', 'A'), ('Third or more DWI', 'F3')], kind='criminal'),
 
 S('first-dwi', 'First DWI', 'What a first DWI means in Houston and Fort Bend County: penalties, license suspension, deferred adjudication and how to fight the charge.', """
-A first DWI in Texas is usually a Class B misdemeanor. Even so, it carries a mandatory minimum of 72 hours in jail if jail is imposed (six days if an open container was in the vehicle), a fine of up to $2,000, a possible license suspension, and a state traffic fine of $3,000 after conviction ($6,000 if the alcohol concentration was 0.16 or more).
+A first DWI in Texas is usually a Class B misdemeanor. Even so, it carries a mandatory minimum of 72 hours in jail if jail is imposed (six days if an open container was in the vehicle), a fine of up to $2,000, a possible license suspension, and a state traffic fine of $3,000 after conviction ($6,000 if the alcohol concentration was 0.15 or more, under [Transportation Code § 709.001](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=TN&Value=709.001)).
 
 ## Options for First-Time Offenders
-Many first-time clients avoid jail entirely. Depending on the facts and the court, outcomes can include dismissal, reduction to a non-DWI offense such as obstructing a highway, community supervision, or deferred adjudication, which became available for most DWIs in 2019. A first DWI conviction or deferred adjudication may later qualify for an order of nondisclosure.
+Many first-time clients avoid jail entirely. Depending on the facts and the court, outcomes can include dismissal, reduction to a non-DWI offense such as obstructing a highway, community supervision, or deferred adjudication. Since 2019, [Code of Criminal Procedure art. 42A.102](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=CR&Value=42A.102) allows deferred adjudication for a first DWI, but not if the alcohol concentration was 0.15 or more, the driver held a commercial license or permit, a child passenger was in the vehicle, a prior intoxication offense makes the charge enhanceable, or the charge is intoxication assault or intoxication manslaughter. A first DWI conviction or deferred adjudication may later qualify for an order of nondisclosure.
 
 ## Do Not Miss the ALR Deadline
 Your license can be suspended for 90 days for a failed test or 180 days for a refusal unless you request an ALR hearing within 15 days of arrest. That hearing also gives us an early chance to question the arresting officer under oath.
@@ -134,7 +134,7 @@ Officers must read the statutory warning (form DIC-24) before requesting a speci
 S('dwi-penalties', 'DWI Penalties in Texas', 'Texas DWI penalties: jail ranges, fines, license suspensions, state traffic fines and ignition interlock requirements.', """
 DWI penalties in Texas depend on prior convictions, the alcohol concentration, and whether anyone was injured or a child was in the vehicle. Beyond jail and fines, a conviction can bring:
 
-- **State traffic fine:** $3,000 for a first conviction within 36 months, $4,500 for subsequent convictions, or $6,000 if the concentration was 0.16 or more.
+- **State traffic fine:** $3,000 for a first conviction within 36 months, $4,500 for subsequent convictions, or $6,000 if the concentration was 0.15 or more ([Transportation Code § 709.001](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=TN&Value=709.001)).
 - **License suspension:** 90 days to one year for a first conviction, longer for repeat offenses (often avoidable with an occupational license or interlock).
 - **Ignition interlock:** required in many repeat and high-BAC cases.
 - **Classes and community service:** DWI education, a victim impact panel, and community service hours.

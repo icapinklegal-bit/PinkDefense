@@ -78,10 +78,10 @@
   "sig": "a14c3dab5f7a019b0c53dbe080b3aaa7"
  },
  "arrests/failure-to-identify": {
-  "csig": "ee03ef5b697f913b16a5450697d95c48",
-  "modified": "2026-11-28",
+  "csig": "94088766be47b656f9f8c7333fce64e2",
+  "modified": "2026-12-08",
   "published": "2026-11-27",
-  "sig": "a3690b861079b2ccb303d0fa67846d08"
+  "sig": "99a4180a8186292d4ee6d24d0e46b399"
  },
  "arrests/fleeing-or-eluding": {
   "csig": "ac4b1fe92b6d3994025e6797db513280",
@@ -288,8 +288,8 @@
   "sig": "160be3c859edbf46585d8ed6c9fa5e82"
  },
  "drug-charges/opioid-possession": {
-  "csig": "9300781d849bcc2f3fe67e9a98fc744a",
-  "modified": "2026-11-28",
+  "csig": "c79c501ff4f678201532eb4ecee8fd93",
+  "modified": "2026-12-08",
   "published": "2026-11-27",
   "sig": "ac02c6dff2dc811eec72a507de8a2a6e"
  },
@@ -300,8 +300,8 @@
   "sig": "f11db2baa35628a9c9dd3d7efdba7232"
  },
  "drug-charges/possession-of-a-controlled-substance": {
-  "csig": "ef614bb2bfe4d984322311fd7cadbd4f",
-  "modified": "2026-11-28",
+  "csig": "81b73a4d1dfbfb391b7f28584cec5053",
+  "modified": "2026-12-08",
   "published": "2026-11-27",
   "sig": "892bd6c6863c91d8755d57f5050c1274"
  },
@@ -318,8 +318,8 @@
   "sig": "541dfe342de17506395f6d3b15b36b18"
  },
  "drug-charges/possession-of-cocaine": {
-  "csig": "013d0bfcd135807b54d1c4618e1b54c5",
-  "modified": "2026-11-28",
+  "csig": "a6e2813a162ae68d64de909d73ae7403",
+  "modified": "2026-12-08",
   "published": "2026-11-27",
   "sig": "78199784c9f295431fcba1b89c588f0b"
  },
@@ -342,14 +342,14 @@
   "sig": "009f00438d080b8637601ca3c0d02166"
  },
  "drug-charges/possession-of-heroin": {
-  "csig": "f973d32b58d7aa478ed250b7056ea426",
-  "modified": "2026-11-28",
+  "csig": "e2a4ea4cf2674670476dc9c93c729dc7",
+  "modified": "2026-12-08",
   "published": "2026-11-27",
   "sig": "0112f8561cba8135cfe0a547675ec4c7"
  },
  "drug-charges/possession-of-methamphetamine": {
-  "csig": "d7ded4f39fca12b2ed26d899e6528b14",
-  "modified": "2026-11-28",
+  "csig": "c6d8be69b0d4b90b53f9e6a3dabce2e0",
+  "modified": "2026-12-08",
   "published": "2026-11-27",
   "sig": "1a3749e7824c80cbbd241232deedd2bf"
  },
@@ -366,14 +366,14 @@
   "sig": "10c35702c11bb6f0994035d840397753"
  },
  "drug-charges/possession-of-xanax": {
-  "csig": "dc9d9d6120c69dcf56d5838e14daced6",
-  "modified": "2026-11-28",
+  "csig": "e741c3e435d0a4c731329444d30b1f23",
+  "modified": "2026-12-08",
   "published": "2026-11-27",
   "sig": "183345ba87386d83cad6c31108f70757"
  },
  "drug-charges/possession-with-intent-to-distribute": {
-  "csig": "e1acd3c3910a50ec85d06474865529a3",
-  "modified": "2026-11-28",
+  "csig": "fcfee119ea4ee9ddd5129c0e67a9b9a3",
+  "modified": "2026-12-08",
   "published": "2026-11-27",
   "sig": "a9ac6b5c4952a2d329aa4f81425bae1f"
  },
@@ -492,10 +492,10 @@
   "sig": "4ca3719d0f84eda05077f1d5d813f1eb"
  },
  "dwi-dui/dwi-penalties": {
-  "csig": "e2df20522e3636a267015d573e1c25b8",
-  "modified": "2026-11-28",
+  "csig": "320baddac8e7429a4596ec7dc8b78339",
+  "modified": "2026-12-08",
   "published": "2026-11-27",
-  "sig": "57e06b0646b674976d4bbb6fcb3a0be3"
+  "sig": "02b0c2e60ab172ee0335835acbc6a593"
  },
  "dwi-dui/dwi-pre-trial-diversion-program": {
   "csig": "c2c02a33deb8e634457efe4811d0ffd4",
@@ -570,10 +570,10 @@
   "sig": "f7b90b52609080967127d19e6c70105c"
  },
  "dwi-dui/first-dwi": {
-  "csig": "8c01fa6e52d1d91390a71d0ce8522a45",
-  "modified": "2026-11-28",
+  "csig": "8488bfc7ccebcd18f35ccb3a2b77492e",
+  "modified": "2026-12-08",
   "published": "2026-11-27",
-  "sig": "3e7f7d3d43b8784c2ac576733ba43fc4"
+  "sig": "f9eba6211c1081b08a4f9892c2c92cb5"
  },
  "dwi-dui/flying-while-intoxicated": {
   "csig": "402b6c93e3d803128c64ab51cb1a6d90",
@@ -948,7 +948,7 @@
   "sig": "c5ff6620afbc2455e06f878fc4fd5f0c"
  },
  "marijuana-defense": {
-  "csig": "0680d53f28cbbab3f4c31999ce1a5ced",
+  "csig": "d0a906858f3b767300e0a31cd6d1c991",
   "modified": "2026-12-08",
   "published": "2026-11-27",
   "sig": "7d8959372180fda3059b00e931c7ce44"
@@ -966,14 +966,14 @@
   "sig": "38b4af79aa9ce67afcb0dac6ef7e75bc"
  },
  "marijuana-defense/marijuana-distribution": {
-  "csig": "1006e198428f9ce48ef29bc60ce4b478",
-  "modified": "2026-11-28",
+  "csig": "d4ed571863b83c5960d99efb78e78f12",
+  "modified": "2026-12-08",
   "published": "2026-11-27",
   "sig": "c069a83457e2aaa97f9a42c137a5523b"
  },
  "marijuana-defense/possession-of-marijuana": {
-  "csig": "9dd625bccd1dbeb12dde48272ba813c4",
-  "modified": "2026-11-28",
+  "csig": "1e74ebd5a6b22f7b9dff2e9b4d528cbf",
+  "modified": "2026-12-08",
   "published": "2026-11-27",
   "sig": "7a2f69880fa9ad445143215d68fea4a7"
  },

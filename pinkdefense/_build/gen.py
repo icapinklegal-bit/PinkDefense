@@ -474,7 +474,7 @@ def build_body(p):
         sid = 'how-we-defend'
         extra += f'<h2 id="{sid}">{h}</h2>' + md(cat['defense'] if cat else C.DEFAULT_DEFENSE)[0]
         heads.append((sid, html.unescape(h)))
-        extra += md(C.LOCAL_CRIM)[0]
+        extra += md(C.LOCAL_FED if p.get('cat') == 'federal-crimes' else C.LOCAL_CRIM)[0]
     if kind == 'pi' and not p.get('hub'):
         extra += '<h2 id="your-claim">Building Your Claim</h2>' + md(C.PI_COMMON)[0]; heads.append(('your-claim', 'Building Your Claim'))
     if p.get('hub'):
