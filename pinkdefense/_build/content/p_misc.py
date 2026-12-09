@@ -24,26 +24,22 @@ When a crash causes serious bodily injury or death and a driver leaves, prosecut
 
 We reconstruct the timeline and investigate what the driver actually perceived. In some cases, the driver did stop or return, or the information given satisfied the statute.
 """),
-T('accidents-involving-vehicles', 'Leaving the Scene: Vehicle Damage', 'Leaving the scene of an accident with vehicle damage in Texas: misdemeanor penalties.', """
+T('accidents-involving-vehicles', 'Leaving the Scene: Property Damage', 'Leaving the scene of a crash with property damage in Texas: attended vehicles, unattended vehicles, fixtures and landscaping, penalties and defenses.', """
 When a crash damages only an attended vehicle, the driver must stop and exchange information. Failing to do so is a Class C misdemeanor if the damage is under $200 and a Class B misdemeanor if it is $200 or more.
 
-Disputes over the amount of damage, whether the driver knew contact occurred, and whether information was exchanged are common defense issues.
-""", [('Damage under $200', 'C'), ('Damage $200 or more', 'B')]),
-T('duty-on-striking-unattended-vehicle', 'Striking an Unattended Vehicle', 'Duty on striking an unattended vehicle in Texas: notice requirements and penalties.', """
+## Striking an Unattended Vehicle
 A driver who hits an unattended vehicle must stop and either locate the owner or leave a written note with their name and address. Failing to do so is a Class C misdemeanor for damage under $200 and a Class B misdemeanor for damage of $200 or more.
-""", [('Damage under $200', 'C'), ('Damage $200 or more', 'B')]),
-T('duty-on-striking-fixture', 'Striking a Fixture or Highway Landscaping', 'Duty on striking a fixture or highway landscaping in Texas.', """
+
+## Striking a Fixture or Highway Landscaping
 Drivers who damage fixtures, signs, fences, or landscaping on or near a highway must take reasonable steps to notify the owner and, in some cases, report to police. Penalties depend on the amount of damage, similar to other leaving-the-scene offenses.
+
+## Common Defense Issues
+Disputes over the amount of damage, whether the driver knew contact occurred, and whether information was exchanged are common defense issues.
 """, [('Damage under $200', 'C'), ('Damage $200 or more', 'B')]),
 T('motor-vehicle-accidents-involving-injury', 'Crashes Involving Injury', 'Criminal exposure after a car crash involving injury in Houston.', """
 A crash that injures someone can lead to criminal charges ranging from failure to stop and render aid, to intoxication assault, to manslaughter, depending on the facts. It also creates civil liability.
 
 If you were involved in a serious crash, speak with a lawyer before giving a recorded statement to police or an insurance company. We coordinate the criminal defense with the insurance and civil issues.
-"""),
-T('evading-arrest-in-vehicle', 'Evading Arrest in a Vehicle', 'Evading arrest or detention in a vehicle in Texas: felony penalties and defenses.', """
-Intentionally fleeing in a vehicle from a person you know is a peace officer attempting a lawful arrest or detention is a felony in Texas, and the penalty increases with prior convictions or if someone is seriously injured or killed.
-
-The State must prove you knew an officer was trying to stop you and that the attempted detention was lawful. Delayed pull-overs to find a safe location are not evading.
 """),
 T('racing', 'Street Racing', 'Street racing and takeover charges in Houston and Fort Bend County: misdemeanor and felony penalties, vehicle seizure, and the defenses that matter.', """
 Racing on a highway, including drag races, speed competitions, and "takeovers," is a Class B misdemeanor. It becomes a Class A misdemeanor with a prior conviction or open container, a state jail or third-degree felony if someone is injured, and a second-degree felony if someone dies. Vehicles can be seized in some cases.
@@ -71,33 +67,33 @@ Public intoxication is appearing in a public place while intoxicated to the degr
 
 Officers make these arrests based on judgment calls. We challenge whether the person was actually a danger and pursue dismissal or deferred disposition followed by expunction.
 """, [('Public intoxication', 'C')]),
-AL('minor-in-possession', 'Minor in Possession', 'Minor in possession of alcohol charges in Texas: penalties and expunction.', """
+AL('minor-in-possession', 'Minor in Possession & Consumption', 'Minor in possession and minor in consumption of alcohol charges in Texas: Class C penalties, deferred disposition, expunction and protecting scholarships.', """
 A person under 21 who possesses alcohol commits a Class C misdemeanor, with exceptions for possession in the presence of a parent, guardian, or spouse who is an adult, and for certain employment. Penalties can include a fine, alcohol awareness classes, community service, and a driver license suspension.
 
 First offenses are often eligible for deferred disposition and later expunction.
-""", [('First or second offense', 'C')], hub=True, hub_label='Related Topics'),
-AL('minor-in-possession/underage-drinking', 'Underage Drinking', 'Underage drinking charges in Houston and Fort Bend County: possession, consumption, purchase and driving by a minor. Protect scholarships and your record.', """
+
+## Minor in Consumption
+Consuming alcohol under 21 is a Class C misdemeanor, with similar exceptions and consequences as possession. The State must prove the person actually consumed alcohol, often through officer observations or admissions.
+
+## Underage Drinking: What Parents Should Know
 Underage drinking charges include possession, consumption, purchase, and driving under the influence by a minor. A third offense can carry jail time and is not eligible for deferred disposition.
 
 Parents should know that these cases can affect scholarships and college admissions. We focus on outcomes that leave no permanent record.
-"""),
-AL('minor-in-consumption', 'Minor in Consumption', 'Minor in consumption of alcohol charges in Texas.', """
-Consuming alcohol under 21 is a Class C misdemeanor, with similar exceptions and consequences as possession. The State must prove the person actually consumed alcohol, often through officer observations or admissions.
 """, [('First or second offense', 'C')]),
 AL('furnishing-alcohol-to-minors', 'Furnishing Alcohol to Minors', 'Furnishing alcohol to a minor charges in Texas: Class A misdemeanor defense.', """
 Purchasing alcohol for or giving alcohol to a person under 21 is a Class A misdemeanor, with an exception for a parent, guardian, or spouse who is visibly present. Making alcohol available at a party can also lead to charges, and to civil liability if someone is hurt.
 """, [('Furnishing alcohol to a minor', 'A')]),
-AL('misrepresentation-of-age', 'Misrepresentation of Age', 'Misrepresentation of age by a minor to buy alcohol in Texas.', """
-A minor who falsely states they are 21 or older, or presents false identification, to obtain alcohol commits a Class C misdemeanor. Using a false ID can also lead to more serious charges.
-""", [('Misrepresentation of age', 'C')]),
-AL('possession-of-a-fictitious-license', 'Possession of a Fictitious License', 'Possession of a fictitious or altered driver license in Texas.', """
-Possessing a fictitious, altered, or borrowed driver license or ID card can be charged under the Transportation Code or the Penal Code. Penalties range from a Class C misdemeanor for some underage cases to a Class A misdemeanor or felony for manufacturing or possessing with intent to use.
-"""),
-AL('possession-of-fake-id', 'Possession of a Fake ID', 'Fake ID charges in Houston: penalties for students and young adults.', """
+AL('possession-of-fake-id', 'Fake ID & Fictitious License Charges', 'Fake ID, fictitious or altered license, and misrepresentation of age charges in Houston: penalties for students and young adults, and how we defend them.', """
 Fake ID charges are common near college campuses and bars. Depending on the facts, prosecutors may charge a Class A misdemeanor under the Transportation Code or a more serious offense for manufacturing or selling.
 
 Because a misdemeanor conviction can affect admissions and employment, we work toward dismissal or reduction and expunction.
-""", [('Possession of a fake license', 'A')]),
+
+## Fictitious or Altered Licenses
+Possessing a fictitious, altered, or borrowed driver license or ID card can be charged under the Transportation Code or the Penal Code. Penalties range from a Class C misdemeanor for some underage cases to a Class A misdemeanor or felony for manufacturing or possessing with intent to use.
+
+## Misrepresentation of Age
+A minor who falsely states they are 21 or older, or presents false identification, to obtain alcohol commits a Class C misdemeanor. Using a false ID can also lead to more serious charges.
+""", [('Possession of a fake license', 'A'), ('Misrepresentation of age by a minor', 'C')]),
 
 # ---------------- Arrests ----------------
 P('arrests', 'Arrests & Police Encounters', 'Your rights during an arrest in Houston and Fort Bend County: searches, resisting arrest, evading and failure to identify charges.', hub=True,
@@ -114,10 +110,15 @@ When police violate these rules, Article 38.23 of the Code of Criminal Procedure
 AR('resisting-arrest', 'Resisting Arrest', 'Resisting arrest, search or transport charges in Houston and Fort Bend County.', """
 Intentionally preventing or obstructing a peace officer from making an arrest, search, or transport by using force against the officer is a Class A misdemeanor, and a third-degree felony if a deadly weapon is used. It is not a defense that the arrest itself was unlawful, but pulling away or going limp may not amount to force against the officer.
 """, [('Resisting arrest', 'A'), ('Using a deadly weapon', 'F3')]),
-AR('evading-arrest-or-detention', 'Evading Arrest or Detention', 'Evading arrest on foot in Texas: penalties and defenses.', """
+AR('evading-arrest-or-detention', 'Evading Arrest or Detention', 'Evading arrest in Texas, on foot or in a vehicle: misdemeanor and felony penalties, what the State must prove, and the defenses that work.', """
 Intentionally fleeing from a person you know is a peace officer attempting a lawful arrest or detention is a Class A misdemeanor when on foot. Fleeing in a vehicle is a felony.
 
 If the officer had no lawful basis to detain you, the State cannot prove this offense. Knowledge that the person was an officer is also required.
+
+## Evading Arrest in a Vehicle
+Intentionally fleeing in a vehicle from a person you know is a peace officer attempting a lawful arrest or detention is a felony in Texas, and the penalty increases with prior convictions or if someone is seriously injured or killed.
+
+The State must prove you knew an officer was trying to stop you and that the attempted detention was lawful. Delayed pull-overs to find a safe location are not evading.
 """, [('Evading on foot', 'A')]),
 AR('fleeing-or-eluding', 'Fleeing a Police Officer', 'Fleeing or attempting to elude a police officer under the Texas Transportation Code.', """
 Fleeing or attempting to elude a police officer under Transportation Code § 545.421 involves wilfully failing to stop a vehicle when given a visual or audible signal by a uniformed officer in a marked vehicle. It is generally a Class B misdemeanor, separate from felony evading arrest in a vehicle.

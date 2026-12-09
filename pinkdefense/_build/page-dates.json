@@ -23,41 +23,17 @@
   "published": "2026-11-27",
   "sig": "3979035a2f2ded5decfa3914db2309ec"
  },
- "alcohol-offenses/minor-in-consumption": {
-  "csig": "fd736af0f69e6c6fc9e269e3100706ec",
-  "modified": "2026-11-28",
-  "published": "2026-11-27",
-  "sig": "b96b7a9aed69d9d5ada571b3f11d062c"
- },
  "alcohol-offenses/minor-in-possession": {
-  "csig": "10e8aec4d9d663780b2df371be6e247c",
-  "modified": "2026-11-28",
+  "csig": "574935b8d712da80005bc6ec682fc3e9",
+  "modified": "2026-12-08",
   "published": "2026-11-27",
-  "sig": "401afd5bd71447dd6f697e64f39a9f87"
- },
- "alcohol-offenses/minor-in-possession/underage-drinking": {
-  "csig": "aa1d516a7dfdc42b474f801fa919b045",
-  "modified": "2026-11-28",
-  "published": "2026-11-27",
-  "sig": "87433fdab22656cc7d1a8787df26c40f"
- },
- "alcohol-offenses/misrepresentation-of-age": {
-  "csig": "92c215c2491e95acc0930fc33755f9ba",
-  "modified": "2026-11-28",
-  "published": "2026-11-27",
-  "sig": "29965e84bbfade755dd6e4b6a71c7601"
- },
- "alcohol-offenses/possession-of-a-fictitious-license": {
-  "csig": "360b502321c190e64b470148dedd6e36",
-  "modified": "2026-11-28",
-  "published": "2026-11-27",
-  "sig": "fd67087b84d5ae7b0c86dba79215d492"
+  "sig": "7bf8b5675541ce4e3b4889fc96ab1532"
  },
  "alcohol-offenses/possession-of-fake-id": {
-  "csig": "2a98b100801dd46028d6b5b5ebc15665",
-  "modified": "2026-11-28",
+  "csig": "327edd503f6a5ad3b78a7109b60ccff2",
+  "modified": "2026-12-08",
   "published": "2026-11-27",
-  "sig": "4172092fbdf1c66f53f2319a5f27a15c"
+  "sig": "f36b71448b9d35e074d94c6587039190"
  },
  "alcohol-offenses/public-intoxication": {
   "csig": "f3790a524ba67b29cd1f3c2939f69072",
@@ -96,10 +72,10 @@
   "sig": "1310d7c7b80fb243107dcd3e643eab4a"
  },
  "arrests/evading-arrest-or-detention": {
-  "csig": "b6c737f0a0d009d98d5625a21820da67",
-  "modified": "2026-11-28",
+  "csig": "f1268c9d872e8c052de015e3fd294a01",
+  "modified": "2026-12-08",
   "published": "2026-11-27",
-  "sig": "fb5b680ee5660d39a85a8359b98613bc"
+  "sig": "a14c3dab5f7a019b0c53dbe080b3aaa7"
  },
  "arrests/failure-to-identify": {
   "csig": "ee03ef5b697f913b16a5450697d95c48",
@@ -1062,34 +1038,16 @@
   "sig": "08b423748cbf9749f02c1943958d2285"
  },
  "serious-traffic-offenses/accidents-involving-vehicles": {
-  "csig": "b2f95b77bc3a5d3d9996b10e7dda3bf0",
-  "modified": "2026-11-28",
+  "csig": "5a51d1b17a15a607cf4fc70622f2a7ab",
+  "modified": "2026-12-08",
   "published": "2026-11-27",
-  "sig": "d80617c40e309fd53b86f0c7732f2896"
+  "sig": "7c7d7aa6da9d3c82d7a5156214b6542a"
  },
  "serious-traffic-offenses/driving-while-license-invalid-or-suspended": {
   "csig": "2dbcb1847a8c8dc014833d458928b2bf",
   "modified": "2026-11-28",
   "published": "2026-11-27",
   "sig": "19f0af3dc3737cea6033dd95896e65db"
- },
- "serious-traffic-offenses/duty-on-striking-fixture": {
-  "csig": "180119c9feb94fe470ea10cfcf99e6ff",
-  "modified": "2026-11-28",
-  "published": "2026-11-27",
-  "sig": "7ab91978780b7915a7227ce92fbd0784"
- },
- "serious-traffic-offenses/duty-on-striking-unattended-vehicle": {
-  "csig": "2d35b333fba29a94afb76b57fcad82c7",
-  "modified": "2026-11-28",
-  "published": "2026-11-27",
-  "sig": "f43dcf5eed84e9a083a138fa24312460"
- },
- "serious-traffic-offenses/evading-arrest-in-vehicle": {
-  "csig": "2ec109d68a5f75f4f03eb972db658e02",
-  "modified": "2026-11-28",
-  "published": "2026-11-27",
-  "sig": "4dbadfc7ca42bffc0266539b098ee66c"
  },
  "serious-traffic-offenses/failing-to-stop": {
   "csig": "d5ee86f813cf89edcbc97190ce953760",
@@ -1660,11 +1618,5 @@
   "modified": "2026-11-28",
   "published": "2026-11-27",
   "sig": "0a198614e5a0497579763c98c147d02b"
- },
- "why-us": {
-  "csig": "79e64a54d59a01da4f41cc83fc675532",
-  "modified": "2026-11-30",
-  "published": "2026-11-27",
-  "sig": "235f93103a19d784796d342019afd90e"
  }
 }

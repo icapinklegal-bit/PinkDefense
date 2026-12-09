@@ -555,7 +555,7 @@ def render_home(p):
 {header('')}
 <section class="home-hero" aria-label="Introduction"><div class="container">
  <h1><span class="over">Texas Tough</span>Criminal Defense Attorneys</h1>
- <p class="lede">PinkDefense is the criminal defense division of Pink Law Enterprise, affiliated with Walter J. Pink &amp; Associates, PC. We defend people charged with DWI, drug, assault, theft, sex, weapons, white-collar and federal crimes in Houston, Harris County and Fort Bend County. Three generations of Trial Attorneys. Three generations of Pink. Aggressive, trial-ready representation fighting all across Texas and the United States with our Federal Lawyers. Headquartered in Houston, Texas, in the heart of Harris County and Fort Bend County.</p>
+ <p class="lede">PinkDefense is the criminal defense division of Pink Law Enterprise, affiliated with Walter J. Pink &amp; Associates, PC. We defend people charged with DWI, drug possession, THC concentrates, assault, white-collar and federal crimes along with expunctions and nondisclosures in Houston, Harris County and Fort Bend County. Three generations of Trial Attorneys. Three generations of Pink. Aggressive, trial-ready representation fighting all across Texas and the United States with our Federal Lawyers. Headquartered in Houston, Texas, in the heart of Harris County and Fort Bend County.</p>
  <div class="cta"><a class="btn btn-grad" href="#contact">Schedule a Free Consultation</a><a class="btn btn-line" href="tel:{TEL}">Call {PHONE}</a><a class="btn btn-line" href="{SMS}">{SMS_ICON}Text an Attorney</a></div>
 </div></section>
 </div>

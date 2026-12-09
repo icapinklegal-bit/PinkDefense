@@ -152,8 +152,6 @@ PAGES = [
       body=PRACTICE_BODY, kind='info', h1='Houston & Fort Bend Criminal Defense'),
     P('about', 'About PinkDefense', 'PinkDefense continues the Houston legacy of Walter J. Pink, who founded Walter J. Pink & Associates in 1972: three generations of Pink trial lawyers in Texas courts.',
       body=ABOUT_BODY, kind='info', schema_type='AboutPage'),
-    P('why-us', 'Why Choose PinkDefense', 'Why Houston and Fort Bend County clients choose PinkDefense: trial-ready preparation, a 50-year family track record, and flat-fee criminal defense.',
-      body=WHY_BODY, kind='info'),
     P('attorneys', 'Our Attorneys', 'Meet the attorneys of PinkDefense: founder Walter J. Pink, Ishmael G. A. Pink, Augustin T. Pink, Clement B. Pink, and of counsel Ikenna Okoro and Femi Aborisade.',
       html=None, body='', kind='info', team=True),
     P('case-results', 'Case Results', 'Case results from Pink Law Enterprise affiliates and divisions: dismissals, no-bills and reduced sentences in Houston-area courts.',

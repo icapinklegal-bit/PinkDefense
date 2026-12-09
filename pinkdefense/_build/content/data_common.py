@@ -39,7 +39,7 @@ NAV = [
         ('/texas-criminal-process/', 'Guides: The Texas Criminal Process'),
         ('/ai-and-your-case/', 'AI & Your Case: Our Promise'),
         ('/resources/ai-and-the-law/', 'AI and the Law: What Texas Clients Need to Know'),
-        ('/why-us/', 'Why Choose PinkDefense'),
+        ('/#why', 'Why Choose PinkDefense'),
         ('/locations/', 'Locations We Serve'),
         ('/videos/', 'Videos'),
         ('/site-map/', 'Full Site Map')]),
@@ -182,7 +182,16 @@ Federal cases are investigated for months before charges. We engage early with A
 
 
 REDIRECTS = [
-    ('/contact-us', '/contact/'), ('/attorney-profile', '/attorneys/'), ('/home/why-us', '/why-us/'),
+    # Dec 2026 merges: near-duplicate short pages folded into one stronger page
+    ('/why-us', '/'),
+    ('/serious-traffic-offenses/duty-on-striking-unattended-vehicle', '/serious-traffic-offenses/accidents-involving-vehicles/'),
+    ('/serious-traffic-offenses/duty-on-striking-fixture', '/serious-traffic-offenses/accidents-involving-vehicles/'),
+    ('/serious-traffic-offenses/evading-arrest-in-vehicle', '/arrests/evading-arrest-or-detention/'),
+    ('/alcohol-offenses/minor-in-consumption', '/alcohol-offenses/minor-in-possession/'),
+    ('/alcohol-offenses/minor-in-possession/underage-drinking', '/alcohol-offenses/minor-in-possession/'),
+    ('/alcohol-offenses/misrepresentation-of-age', '/alcohol-offenses/possession-of-fake-id/'),
+    ('/alcohol-offenses/possession-of-a-fictitious-license', '/alcohol-offenses/possession-of-fake-id/'),
+    ('/contact-us', '/contact/'), ('/attorney-profile', '/attorneys/'), ('/home/why-us', '/'),
     ('/results', '/case-results/'), ('/policies', '/frequently-asked-question-faq/'),
     ('/practice-areas/:cat/:sub', '/:cat/:sub/'), ('/blog/:path*', '/resources/'), ('/video-embed/:path*', '/videos/'),
     ('/videos/:slug', '/videos/'), ('/comments/:path*', '/'), ('/feed', '/'), ('/:path*/feed', '/:path*/'),

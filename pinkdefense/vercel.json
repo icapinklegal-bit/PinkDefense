@@ -3,6 +3,46 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/why-us",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/serious-traffic-offenses/duty-on-striking-unattended-vehicle",
+      "destination": "/serious-traffic-offenses/accidents-involving-vehicles/",
+      "permanent": true
+    },
+    {
+      "source": "/serious-traffic-offenses/duty-on-striking-fixture",
+      "destination": "/serious-traffic-offenses/accidents-involving-vehicles/",
+      "permanent": true
+    },
+    {
+      "source": "/serious-traffic-offenses/evading-arrest-in-vehicle",
+      "destination": "/arrests/evading-arrest-or-detention/",
+      "permanent": true
+    },
+    {
+      "source": "/alcohol-offenses/minor-in-consumption",
+      "destination": "/alcohol-offenses/minor-in-possession/",
+      "permanent": true
+    },
+    {
+      "source": "/alcohol-offenses/minor-in-possession/underage-drinking",
+      "destination": "/alcohol-offenses/minor-in-possession/",
+      "permanent": true
+    },
+    {
+      "source": "/alcohol-offenses/misrepresentation-of-age",
+      "destination": "/alcohol-offenses/possession-of-fake-id/",
+      "permanent": true
+    },
+    {
+      "source": "/alcohol-offenses/possession-of-a-fictitious-license",
+      "destination": "/alcohol-offenses/possession-of-fake-id/",
+      "permanent": true
+    },
+    {
       "source": "/contact-us",
       "destination": "/contact/",
       "permanent": true
@@ -14,7 +54,7 @@
     },
     {
       "source": "/home/why-us",
-      "destination": "/why-us/",
+      "destination": "/",
       "permanent": true
     },
     {
