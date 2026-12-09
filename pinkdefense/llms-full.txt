@@ -1029,7 +1029,7 @@ Orders of nondisclosure for first-time DWI convictions and deferred adjudication
 
 Texas allows certain first-time DWI offenders to seal their records with an order of nondisclosure. Generally, the offense must have been a first DWI with a concentration below 0.15, without an accident involving another person, and the person must have completed their sentence and the required waiting period. The waiting period is shorter if an ignition interlock was used for at least six months.
 
-A nondisclosure order prevents most private employers and landlords from seeing the record through public databases, although law enforcement and certain licensing agencies can still access it.
+A nondisclosure order prevents most private employers and landlords from seeing the record through public databases, although law enforcement and certain licensing agencies can still access it. For every waiting period and requirement, see Order of Nondisclosure.
 
 ---
 
@@ -1107,7 +1107,7 @@ Houston and Fort Bend County drug crime lawyer: possession, delivery, traffickin
 Texas prosecutes drug offenses under the Health and Safety Code, which sorts substances into penalty groups. The penalty depends on the group, the weight (including adulterants and dilutants), and whether the State alleges simple possession or intent to deliver. A small difference in weight can move a case from a state jail felony to a first-degree felony.
 
 ## Common Drug Charges in Houston
-We defend possession of cocaine, methamphetamine, heroin, fentanyl, ecstasy, prescription pills and THC concentrates, as well as possession with intent to deliver, manufacture, trafficking and prescription fraud. Many cases arise from traffic stops on I-45, I-10, US-59/I-69 and Highway 6, from searches of apartments and vehicles, and from investigations by HPD's narcotics units, county task forces, and federal agencies.
+We defend possession of cocaine, methamphetamine, heroin, fentanyl, ecstasy, prescription pills and THC vapes and concentrates, as well as possession with intent to deliver, manufacture, trafficking and prescription fraud. Many cases arise from traffic stops on I-45, I-10, US-59/I-69 and Highway 6, from searches of apartments and vehicles, and from investigations by HPD's narcotics units, county task forces, and federal agencies.
 
 ## Programs That Can Protect Your Record
 Harris and Fort Bend Counties offer pretrial intervention and specialty drug courts for eligible clients. Successful completion can lead to dismissal and, in many cases, expunction. Early representation improves the chance of being accepted.
@@ -1218,6 +1218,79 @@ Possession of Xanax (alprazolam) charges in Texas: Penalty Group 3 penalties and
 Alprazolam, sold as Xanax, is a Penalty Group 3 substance. Possession of less than 28 grams, which includes the full weight of the pills, is a Class A misdemeanor. Larger amounts are felonies.
 
 Counterfeit "Xanax" pills sometimes contain fentanyl or other substances, which can change the charge entirely. We review the lab results carefully and raise prescription and knowledge defenses where they apply.
+
+---
+
+## THC Vape & Concentrate Charges: 2026 Texas Law
+URL: https://www.pinkdefensegroup.com/drug-charges/thc-vape-and-concentrate-charges/
+
+THC vape, wax, edible and delta-8 charges under 2026 Texas law. Why one cartridge is a felony, what changed this year, and how Houston cases get dismissed.
+
+In Texas, a single THC vape cartridge can be a felony. Marijuana flower is a misdemeanor in small amounts, but THC oil, wax, shatter, dabs, and most edibles are treated as concentrates, and concentrates are charged under Penalty Group 2 of the Texas Controlled Substances Act. Possession of less than one gram is a state jail felony.
+
+2026 changed the rules again. Products that were sold openly in Houston smoke shops and gas stations a few months ago, including delta-8 vapes and gummies, can now lead to an arrest. Most of the people we hear from are working adults, students, and parents who believed they were buying a legal hemp product. If that is you, the case is defensible, and the outcome usually depends on what happens before formal charges are filed.
+
+## What Changed in Texas THC Law in 2025 and 2026
+- September 1, 2025: the vape sales ban. Senate Bill 2024 made it a crime to sell or market vapes containing cannabinoids, including hemp-derived THC. Possession was never legalized.
+- September 2025: age limit order. The Governor's Executive Order GA-56 directed state agencies to bar hemp product sales to anyone under 21.
+- March 31, 2026: new state hemp rules. Texas Department of State Health Services rules took effect requiring hemp products to be tested for total THC, which counts THCA, rather than delta-9 THC alone.
+- July 31, 2026: delta-8 becomes a controlled substance. After the Texas Supreme Court upheld the agency's authority on May 1, 2026, the state reinstated its 2021 definitions. Delta-8, delta-10, THCP, and other THC compounds other than delta-9 are now Schedule I controlled substances in Texas, except for trace amounts naturally present in hemp.
+- November 12, 2026: federal hemp change, part one. Under federal law, products containing cannabinoids that the hemp plant cannot naturally produce, such as converted delta-8, no longer qualify as hemp.
+- December 11, 2026: federal hemp change, part two. Federal law now measures hemp by total THC and caps finished hemp products at 0.4 milligrams of total THC per container.
+
+The result is confusing for everyone, including some officers and lab analysts. Confusion creates defense issues, and we use them.
+
+## Why One Cartridge Can Be a Felony
+Texas law excludes extracted resin from the definition of marijuana and places tetrahydrocannabinols, other than marijuana, in Penalty Group 2 (Health and Safety Code § 481.103). Possession is punished under Health and Safety Code § 481.116.
+
+Two rules make these cases more serious than people expect:
+- Weight includes everything. The State weighs the full contents of a cartridge or the entire edible, including oils, flavorings, and other fillers, not just the THC.
+- Small amounts climb fast. A few cartridges or a bag of gummies can pass one gram and become a third-degree felony, and larger quantities can reach a second-degree felony or allegations of intent to deliver.
+
+## Who Is Getting Charged in Houston and Fort Bend County
+The typical case starts with a traffic stop on I-10, I-45, US-59, the Beltway, or the Grand Parkway, where an officer reports an odor or sees a vape pen in a cup holder. Others start at concerts, college campuses, apartment complexes, and airports. Common clients include:
+- Professionals and nurses with licenses to protect.
+- College students and high school seniors, often with parents on the call.
+- Adults who bought delta-8 or "hemp" vapes at a store before the July 31 change.
+- Passengers in a car where a vape was found in a shared space.
+
+## How We Defend THC Vape and Concentrate Cases
+Is it even illegal? Products that meet the Texas definition of hemp are not controlled substances. The State has to prove, through valid laboratory testing, that the product was not legal hemp and which THC compound it contained. Many labs can identify THC but struggle to measure concentration or separate delta-8 from delta-9. Testing delays and lab backlogs are common in Harris County.
+
+The stop and the search. Legal hemp and marijuana smell the same, which weakens odor as a reason to search. We challenge the traffic stop, the length of the detention, consent, and the search of containers and phones under the Fourth Amendment and Article I, Section 9 of the Texas Constitution.
+
+Knowledge and possession. The State must prove you knew the substance was there and knew what it was. Shared vehicles, borrowed bags, and products labeled as legal hemp all matter.
+
+Timing. For delta-8 products, the date of possession matters. Conduct before July 31, 2026 was treated differently under Texas law.
+
+Valid prescriptions. Patients in the Texas Compassionate Use Program may lawfully possess low-THC products dispensed to them. A medical card from another state is not a defense in Texas.
+
+## Outcomes That Protect Your Record
+Most first-time THC concentrate cases do not have to end in a felony conviction. Depending on the county, the amount, and your history, realistic goals include:
+1. No charges filed or a dismissal after lab results come back.
+2. Pretrial intervention or diversion, which ends in dismissal and usually allows expunction.
+3. A reduction to a misdemeanor, or a state jail felony punished as a Class A misdemeanor under Penal Code § 12.44.
+4. Deferred adjudication, which can later qualify for an order of nondisclosure.
+
+Early representation matters because diversion slots and charging decisions are often made in the first weeks. See also Possession of Marijuana, Possession of Adderall, and State Jail Felony Drug Charges.
+
+Q: Is a THC vape a felony in Texas?
+A: Usually, yes. A vape cartridge containing THC oil that is not legal hemp is a Penalty Group 2 concentrate. Less than one gram is a state jail felony, and the State counts the weight of the entire liquid.
+
+Q: Is delta-8 legal in Texas now?
+A: No. Since July 31, 2026, manufactured delta-8, delta-10, THCP, and similar THC compounds are Schedule I controlled substances in Texas. Only trace amounts naturally present in hemp are allowed.
+
+Q: I bought it at a smoke shop. Is that a defense?
+A: Not by itself, but it can be important. The State must prove you knew what the product was, and a store label saying it was legal hemp is evidence on that issue. It also matters whether the purchase was before or after the July 31, 2026 change.
+
+Q: Will Harris County dismiss a THC vape case like a marijuana case?
+A: Not automatically. Harris County diverts many small marijuana flower cases before charges are filed, but THC concentrates are felonies and are handled in district court. Diversion may still be available, and it is worth pursuing early.
+
+Q: Can a THC vape charge be expunged?
+A: Yes, if the case is dismissed, no-billed, or completed through pretrial diversion. If you receive deferred adjudication, you may later qualify for an order of nondisclosure instead.
+
+Q: What about THCA flower?
+A: THCA flower is the subject of ongoing disputes after the 2026 state rules and the December 2026 federal changes that count THCA toward total THC. Whether possession of a particular product is a crime depends on testing and the facts, so talk to an attorney before assuming either way.
 
 ---
 
@@ -1351,7 +1424,7 @@ Marijuana remains illegal in Texas outside of the limited Compassionate Use Prog
 
 The 2019 legalization of hemp with low delta-9 THC has made marijuana prosecutions more complicated, because the State must prove the THC concentration through laboratory testing. Odor or appearance alone may not distinguish legal hemp from illegal marijuana.
 
-THC concentrates, including vape cartridges, wax, and edibles, are treated far more harshly than plant marijuana because they fall in Penalty Group 2. A single vape pen can be a felony.
+THC concentrates, including vape cartridges, wax, and edibles, are treated far more harshly than plant marijuana because they fall in Penalty Group 2. A single vape pen can be a felony, and since July 31, 2026, delta-8 products are controlled substances too. See THC Vape & Concentrate Charges.
 
 ---
 
@@ -1363,17 +1436,6 @@ Marijuana possession charges in Harris and Fort Bend County: penalties, diversio
 Possession of two ounces or less of marijuana is a Class B misdemeanor in Texas, but the penalties grow with weight. Usable marijuana is weighed, not stems or seeds where the lab properly separates them.
 
 In Harris County, eligible people may be offered a diversion program that avoids a conviction. Even where diversion is not offered, we often obtain dismissals by challenging the search, the lab's ability to distinguish hemp, and whether the State can link the marijuana to you.
-
----
-
-## Possession of THC Oil, Vapes & Edibles
-URL: https://www.pinkdefensegroup.com/marijuana-defense/possession-of-thc-oil/
-
-THC vape, wax and edible charges in Texas: Penalty Group 2 felony exposure and defenses. Houston and Fort Bend County defense attorneys. Free consultation.
-
-Texas classifies THC concentrates, including vape oil, wax, shatter, and many edibles, as Penalty Group 2 substances. Possession of less than one gram is a state jail felony, and because the entire weight of an edible or cartridge contents may be counted, charges can quickly escalate.
-
-Laws governing hemp-derived THC products have been the subject of ongoing legislation and litigation. Many products sold in stores are labeled as hemp. The State must prove the product exceeded the legal delta-9 THC limit through valid testing, and must prove you knew what you possessed.
 
 ---
 
@@ -1596,26 +1658,99 @@ Houston and Fort Bend County domestic violence lawyer: family violence assault, 
 
 Family violence charges reach far beyond the courtroom. An arrest can come with an emergency protective order that removes you from your home, bond conditions that bar contact with your partner or children, and a lifetime federal firearm prohibition if you are convicted.
 
-Texas defines family violence broadly to include spouses, former spouses, people who share a child, relatives, people living in the same household, and dating partners. In Harris and Fort Bend Counties, prosecutors handle these cases through specialized units and often proceed even when the complaining witness does not want the case to continue.
+The most common charge we see is assault family violence. Texas defines family violence broadly to include spouses, former spouses, people who share a child, relatives, people living in the same household, and dating partners. In Harris and Fort Bend Counties, prosecutors handle these cases through specialized units and often proceed even when the complaining witness does not want the case to continue.
 
 Pink Law Enterprise affiliates and divisions have obtained dismissals in numerous family violence cases, including a felony charge for impeding breath and a combined burglary and family violence case.
 
 ---
 
-## Domestic Assault
-URL: https://www.pinkdefensegroup.com/domestic-family-violence/domestic-assault/
+## Houston Assault Family Violence Lawyer
+URL: https://www.pinkdefensegroup.com/domestic-family-violence/assault-family-violence/
 
-Family violence assault charges in Harris and Fort Bend County: penalties, enhancements and long-term consequences. Free consultation: (832) 979-0882.
+Charged with assault family violence in Houston or Fort Bend County? Penalties, gun and job consequences, protective orders, and how these cases get dismissed.
 
-Assault causing bodily injury to a family or household member or dating partner is a Class A misdemeanor for a first offense. It becomes a third-degree felony if you have a prior family violence conviction or if the State alleges impeding breath or circulation.
+Assault family violence, often shortened to "AFV" on Harris County and Fort Bend County charging papers, is assault under Penal Code § 22.01 committed against a family member, a household member, or a dating partner. A first offense is usually a Class A misdemeanor, but the label "family violence" carries consequences that last far longer than any jail sentence: a federal gun ban, an enhancement that turns the next accusation into a felony, and, if the case ends with a family violence finding, a record that can never be sealed.
 
-## Consequences Beyond the Sentence
-- An "affirmative finding" of family violence follows you and enhances future charges.
-- A conviction triggers a federal firearm prohibition.
-- Deferred adjudication for family violence cannot be sealed by nondisclosure.
-- The case can affect custody, immigration status, and professional licenses.
+These cases move fast. Many of our clients are arrested after a single 911 call, held overnight, and released on bond conditions that keep them out of their own home before they have spoken to a lawyer. The decisions made in the first few days often decide how the case ends.
 
-That is why the goal in most cases is dismissal, acquittal, or a resolution that avoids a family violence finding.
+## Who Counts as Family Under Texas Law
+Texas defines the relationships broadly. A charge can be filed as family violence when the accuser is:
+- A spouse or former spouse, or a parent of your child (Family Code § 71.003).
+- A relative by blood, marriage, or adoption, including in-laws and step-relatives.
+- Someone who lives in the same household, even if you are not related (Family Code § 71.005).
+- A current or former dating partner (Family Code § 71.0021).
+
+The State has to prove the relationship. In some cases it is less clear than the police report suggests, such as a roommate arrangement or a relationship that ended years ago.
+
+## What Happens in the First 72 Hours
+After an AFV arrest in Houston, you will see a magistrate, usually at the Joint Processing Center in downtown Houston or the Fort Bend County Jail in Richmond. Expect three things:
+- An emergency protective order. Under Article 17.292 of the Code of Criminal Procedure, the magistrate can order you to stay away from the accuser and the home and to surrender firearms. These orders usually last 31 to 61 days, and up to 91 days if a weapon was alleged.
+- Bond conditions. Family violence bonds often include no contact, no return to the residence, GPS monitoring, or an ignition interlock if alcohol was involved.
+- A short window to act. Your first court setting, the State's charging decision, and any protective order hearing all come quickly. Evidence such as text messages, doorbell video, and witness statements is easiest to preserve early.
+
+A no-contact condition applies to you, not the accuser. If the accuser calls or visits and you respond, you can be arrested for violating a protective order even though they started the contact. We can ask the court to modify conditions so you can return home, see your children, or communicate about bills and parenting.
+
+## Why an AFV Charge Is Different From Other Assaults
+An ordinary assault conviction is serious. An assault with a family violence finding is worse in ways most people do not expect.
+- The affirmative finding. Under Article 42.013 of the Code of Criminal Procedure, the judge enters a finding of family violence on the judgment. That finding follows you permanently.
+- Felony enhancement. A later family violence assault becomes a third-degree felony because of the prior finding, even a prior deferred adjudication.
+- No sealing. Deferred adjudication normally allows an order of nondisclosure, but not when there is a family violence finding (Government Code § 411.074). Expunction is also unavailable after deferred adjudication.
+- Immigration. A crime of domestic violence is a separate ground of deportability under 8 U.S.C. § 1227(a)(2)(E). Non-citizens need advice before any plea.
+- Custody and divorce. A family violence finding can affect conservatorship and possession under the Family Code and is often raised in a pending divorce.
+
+## Your Gun Rights
+Gun rights are one of the most common reasons clients call us.
+- A person convicted of a misdemeanor family violence offense may not possess a firearm under Texas law for five years after release from confinement or community supervision (Penal Code § 46.04).
+- Federal law makes it a crime to possess a firearm or ammunition after a misdemeanor crime of domestic violence conviction, with no automatic end date (18 U.S.C. § 922(g)(9)). Since 2022 that federal ban also reaches dating relationships, with a limited path to restoration for some first offenders.
+- A qualifying protective order separately bars firearm possession while it is in effect.
+
+For hunters, gun owners, security officers, police officers, and military members, the difference between a family violence finding and a plain assault resolution can mean keeping or losing a career.
+
+## Your Job and Professional License
+Background checks show family violence charges clearly, and many employers treat them more harshly than other misdemeanors. Nurses, teachers, licensed security officers, commercial drivers, and anyone holding a state license may have reporting duties. We look at your employment and license questions in the first conversation, because they shape what outcome is acceptable.
+
+## How We Defend Assault Family Violence Cases
+Every case is different, but these are the issues we examine first.
+- The accuser's account over time. We compare the 911 call, body-camera statements, written statement, and later statements. Inconsistencies matter.
+- Self-defense. Texas law allows reasonable force to protect yourself (Penal Code § 9.31). Officers arriving at a chaotic scene often guess at who the primary aggressor was.
+- Injury evidence. "Bodily injury" means physical pain or impairment. We review photographs, medical records, and whether the claimed injury fits the story.
+- Hearsay and confrontation. When the accuser does not come to court, prosecutors try to use 911 recordings and statements to officers. Many of those statements can be challenged under the rules of evidence and the Confrontation Clause.
+- Motive. Custody disputes, divorces, immigration issues, and breakups sometimes lead to exaggerated or false allegations.
+- The relationship element. If the State cannot prove the family, household, or dating relationship, the family violence finding fails.
+
+## Outcomes Worth Fighting For
+The goal is the result that protects your record, your gun rights, and your job. Depending on the facts, that can be:
+1. Dismissal of the charge, which can open the door to expunction.
+2. A reduction to an offense with no family violence finding, such as Class C assault by contact or disorderly conduct.
+3. A pretrial intervention or diversion agreement, when available, that ends in dismissal.
+4. A not guilty verdict at trial.
+
+What we work hardest to avoid is a quick plea that carries a family violence finding. Many people accept that kind of plea at their first setting to get out of jail or back home, without understanding that it can never be sealed. Learn more about how family violence charges get dismissed.
+
+## What to Do Right Now
+- Do not contact the accuser, directly or through friends, if a protective order or bond condition prohibits it.
+- Do not post about the incident on social media or discuss it by text.
+- Save evidence that helps you: messages, call logs, photos of your own injuries, and names of witnesses.
+- Write down a timeline of what happened while your memory is fresh, and share it only with your attorney.
+- Call us before your first court date. Assault family violence cases are a core part of our practice in Harris County and Fort Bend County, and we offer a free consultation.
+
+Q: Can my wife, husband, or partner drop the charges?
+A: No. Only the prosecutor can dismiss an assault family violence case. The accuser can sign an affidavit of non-prosecution and tell the prosecutor what they want, which often matters, but the State can still proceed using 911 calls, photos, and officer testimony.
+
+Q: Will I lose my guns over an assault family violence charge?
+A: A conviction triggers a five-year Texas firearm ban and a federal ban with no automatic end date. A protective order also bars possession while it is in effect. Avoiding a conviction and a family violence finding is the best way to protect gun rights.
+
+Q: Can I go home after I bond out?
+A: Not if an emergency protective order or bond condition bars it. We can ask the court to modify those conditions, and judges in Harris and Fort Bend County will sometimes allow a return home or limited contact.
+
+Q: Is deferred adjudication a good deal for an AFV charge?
+A: Often it is not. Deferred adjudication with a family violence finding still enhances future charges and can never be sealed by nondisclosure. A reduction or dismissal is usually worth fighting for first.
+
+Q: Can an assault family violence charge be expunged?
+A: Yes, if it is dismissed under qualifying conditions, no-billed by a grand jury, or ends in acquittal. It cannot be expunged after a conviction or deferred adjudication.
+
+Q: What if we were only dating?
+A: Dating relationships count under Texas Family Code § 71.0021. The State still has to prove the relationship was a continuing romantic or intimate one, which is sometimes disputed.
 
 ---
 
@@ -2766,7 +2901,7 @@ An old arrest can show up on background checks for jobs, apartments, and profess
 - Class C deferred disposition.
 
 ## Who May Qualify for Nondisclosure
-- Many people who completed deferred adjudication.
+- Many people who completed deferred adjudication. See Order of Nondisclosure.
 - Certain first-time misdemeanor convictions, including some first DWIs.
 
 Some offenses, including family violence and many sex offenses, are excluded. We review your complete history and handle filings in Harris County, Fort Bend County, and other Texas counties.
@@ -2795,7 +2930,7 @@ The difference between expunction and nondisclosure in Texas. Houston and Fort B
 
 An expunction treats the arrest as though it never happened. Records are destroyed, and you may generally deny the arrest and charge. A nondisclosure order seals records from the public, but law enforcement, courts, and certain licensing agencies can still see them, and you may need to disclose the matter in some applications.
 
-Eligibility differs. Expunction generally requires that the case not result in a conviction or deferred adjudication (other than Class C). Nondisclosure is available after many deferred adjudications and some convictions.
+Eligibility differs. Expunction generally requires that the case not result in a conviction or deferred adjudication (other than Class C). Nondisclosure is available after many deferred adjudications and some convictions. See Order of Nondisclosure for each path and waiting period.
 
 ---
 
@@ -2810,14 +2945,75 @@ If you completed a program in Harris or Fort Bend County, we can confirm eligibi
 
 ---
 
-## Sealing Criminal Records
-URL: https://www.pinkdefensegroup.com/expunctions-record-sealing/sealing-criminal-records/
+## Houston Order of Nondisclosure Lawyer
+URL: https://www.pinkdefensegroup.com/expunctions-record-sealing/order-of-nondisclosure/
 
-Orders of nondisclosure in Texas: who qualifies and waiting periods. Houston and Fort Bend County defense attorneys. Free consultation: (832) 979-0882.
+Seal your Texas criminal record with an order of nondisclosure. Who qualifies after deferred adjudication or a first DWI, waiting periods, and who can still see it.
 
-An order of nondisclosure under Chapter 411 of the Government Code seals criminal records from public view. Waiting periods range from none for many deferred misdemeanors to five years for felony deferred adjudications, and some offenses are excluded entirely.
+An order of nondisclosure seals a Texas criminal record from the public. Once a judge signs it, courts, the Department of Public Safety, and other criminal justice agencies may no longer release the records to employers, landlords, schools, or background check companies. For many people who finished deferred adjudication or a first DWI, it is the difference between passing and failing a background check.
 
-Once granted, the order prevents most employers, landlords, and the public from accessing the records through official channels.
+The rules are in Chapter 411 of the Government Code, Subchapter E-1. Eligibility depends on how your case ended, the offense, your record before and after, and a waiting period that runs from the end of your case. Our attorneys handle nondisclosure petitions in Harris County, Fort Bend County, and counties across Texas, and we review eligibility at no charge.
+
+## Nondisclosure or Expunction?
+An expunction destroys the records and is available mainly when a case was dismissed, no-billed, or ended in acquittal. A nondisclosure seals records that still exist, and it is available in many cases that ended in deferred adjudication or certain first-time convictions. If you qualify for expunction, that is usually the better remedy. See Expunction vs. Nondisclosure.
+
+## Who Qualifies and When
+- Automatic nondisclosure (Government Code § 411.072). First-time offenders who complete deferred adjudication for most misdemeanors are entitled to an order when the case is discharged and dismissed. Excluded offenses include those under Penal Code Chapters 20, 21, 22, 25, 42, 43, and 46. Many eligible people never received the order because it was not issued at discharge. We can request it now.
+- Deferred adjudication by petition (Government Code § 411.0725). For other deferred adjudication cases: misdemeanors may be filed right after discharge, misdemeanors under Penal Code Chapters 20, 21, 22, 25, 42, 43, or 46 after two years, and felonies after five years. The judge must find that sealing is in the best interest of justice.
+- DWI deferred adjudication (Government Code § 411.0726). A first DWI that ended in deferred adjudication may be sealed two years after discharge, if the alcohol concentration was below 0.15.
+- First DWI conviction with probation (Government Code § 411.0731). Two years after completing community supervision if you used an ignition interlock for at least six months, otherwise five years. The alcohol concentration must have been below 0.15, and the offense cannot have involved an accident with another person.
+- First DWI conviction with jail or a fine only (Government Code § 411.0736). Three years after completing the sentence with six months of ignition interlock use, otherwise five years, under similar conditions.
+- Other misdemeanor convictions (Government Code §§ 411.073 and 411.0735). Some first-time misdemeanor convictions, with probation or with jail or a fine, may be sealed after a waiting period, commonly two years.
+- Specialty court graduates (Government Code § 411.0727). Veterans court and certain other specialty court programs have their own path.
+
+A new conviction or deferred adjudication during the waiting period, other than a fine-only traffic ticket, generally makes you ineligible.
+
+## Who Does Not Qualify
+Under Government Code § 411.074, nondisclosure is not available for:
+- Any case with an affirmative finding of family violence, which is why assault family violence pleas deserve so much care.
+- Offenses requiring sex offender registration.
+- Murder, capital murder, aggravated kidnapping, and human trafficking offenses.
+- Injury to a child, elderly, or disabled person, and abandoning or endangering a child.
+- Violation of a protective order, stalking, and compelling prostitution.
+- Anyone previously convicted of or placed on deferred adjudication for one of these offenses.
+
+## What a Nondisclosure Does, and What It Does Not
+After the order is signed:
+- The records are removed from public court and DPS databases.
+- Private background check companies that buy Texas records are required to stop reporting the sealed information.
+- In most job, housing, and school applications, you may answer as if the arrest and case did not happen.
+
+Some agencies can still see the record. These include police and prosecutors, state licensing boards such as nursing, teaching, insurance, and law, and certain employers that work with children, the elderly, or patients. If you hold or plan to apply for a professional license, answer licensing questions honestly and ask us how the order applies to you. Federal agencies, including immigration authorities, may still see the record through federal databases.
+
+## The Nondisclosure Process
+1. Record review. We obtain your criminal history and court records to confirm the correct section and waiting period.
+2. Petition. We prepare the petition for the court that handled your case and pay the required filing fees.
+3. Notice to the State. The prosecutor's office receives notice and may agree or object.
+4. Hearing. Many petitions are granted without a contested hearing. When one is required, we present why sealing serves the best interest of justice.
+5. Order and follow-up. The signed order goes to DPS, which notifies other agencies. We then confirm that the record no longer appears.
+
+Most nondisclosures take a few months from filing to signed order.
+
+## Past DWI and Drug Cases Are the Most Common
+Many of the people we help completed deferred adjudication for a DWI, THC, or drug possession case years ago and never took the last step. If that is you, your record may already be eligible. See Sealing DWI Records and THC Vape & Concentrate Charges, then call us for a free eligibility review.
+
+Q: How long does an order of nondisclosure take?
+A: Usually a few months from filing to a signed order, depending on the court and whether the State objects. After the order is signed, agencies need additional time to update their records.
+
+Q: Can an employer see a sealed record?
+A: Most private employers cannot see it through official channels or commercial background checks. Some employers, such as schools, hospitals, and child care providers, and state licensing agencies can still access it.
+
+Q: Do I have to tell anyone about a sealed case?
+A: In most applications you may answer as if the case did not happen. Criminal justice agencies, licensing boards, and certain sensitive employers are exceptions, so ask us before answering a license application.
+
+Q: Can I seal a DWI in Texas?
+A: Many first DWIs qualify, whether the case ended in deferred adjudication, probation, or a jail sentence, as long as the alcohol concentration was below 0.15 and the waiting period has passed.
+
+Q: Can I seal a family violence case?
+A: No, not if the judgment includes an affirmative finding of family violence. If the case was dismissed, it may qualify for expunction instead.
+
+Q: I finished deferred years ago. Is it too late?
+A: No. There is no deadline to file once you are eligible. Many of our clients seal records from cases that ended five, ten, or twenty years ago.
 
 ---
 

@@ -9,6 +9,7 @@ LEVELS = {
     'F3':  ('Third-degree felony', '2 to 10 years in prison', '$10,000'),
     'F2':  ('Second-degree felony', '2 to 20 years in prison', '$10,000'),
     'F1':  ('First-degree felony', '5 to 99 years or life in prison', '$10,000'),
+    'F1_400': ('First-degree felony', '10 to 99 years or life in prison', '$100,000'),
     'CAP': ('Capital felony', 'Life without parole (or death if the State seeks it)', 'N/A'),
 }
 
@@ -184,6 +185,9 @@ Federal cases are investigated for months before charges. We engage early with A
 REDIRECTS = [
     # Dec 2026 merges: near-duplicate short pages folded into one stronger page
     ('/why-us', '/'),
+    ('/domestic-family-violence/domestic-assault', '/domestic-family-violence/assault-family-violence/'),
+    ('/marijuana-defense/possession-of-thc-oil', '/drug-charges/thc-vape-and-concentrate-charges/'),
+    ('/expunctions-record-sealing/sealing-criminal-records', '/expunctions-record-sealing/order-of-nondisclosure/'),
     ('/serious-traffic-offenses/duty-on-striking-unattended-vehicle', '/serious-traffic-offenses/accidents-involving-vehicles/'),
     ('/serious-traffic-offenses/duty-on-striking-fixture', '/serious-traffic-offenses/accidents-involving-vehicles/'),
     ('/serious-traffic-offenses/evading-arrest-in-vehicle', '/arrests/evading-arrest-or-detention/'),
@@ -198,7 +202,7 @@ REDIRECTS = [
     ('/wp-admin/:path*', '/'), ('/wp-json/:path*', '/'), ('/wp-content/:path*', '/'),
     ('/dwi-dui/austin-police-department', '/dwi-dui/houston-police-department/'),
     ('/student-defense/ut-student-disciplinary-hearings', '/student-defense/university-disciplinary-hearings/'),
-    ('/expunctions-record-sealing/sealing-criminal-record-process-in-texas-austin-lawyer-for-sealing-records', '/expunctions-record-sealing/sealing-criminal-records/'),
+    ('/expunctions-record-sealing/sealing-criminal-record-process-in-texas-austin-lawyer-for-sealing-records', '/expunctions-record-sealing/order-of-nondisclosure/'),
     ('/dwi-dui/ignitioninterlock-scramdevice-portablealcoholmonitor', '/dwi-dui/scram-and-alcohol-monitoring/'),
     ('/theft-property-crimes/theft-by-check/forms', '/theft-property-crimes/theft-by-check/'),
     ('/about-houston-attorney-walter-j-pink', '/attorneys/walter-j-pink/'), ('/walter-j-pink', '/attorneys/walter-j-pink/'),

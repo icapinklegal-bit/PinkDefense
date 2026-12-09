@@ -1,4 +1,5 @@
 from mk import P
+from new_nd import ND
 def mk(cat):
     def S(slug, title, desc, body, levels=None, faq=None, **kw):
         return P(f'{cat}/{slug}', title, desc, body, levels, faq, cat=cat, **kw)
@@ -176,7 +177,7 @@ An old arrest can show up on background checks for jobs, apartments, and profess
 - Class C deferred disposition.
 
 ## Who May Qualify for Nondisclosure
-- Many people who completed deferred adjudication.
+- Many people who completed deferred adjudication. See [Order of Nondisclosure](/expunctions-record-sealing/order-of-nondisclosure/).
 - Certain first-time misdemeanor convictions, including some first DWIs.
 
 Some offenses, including family violence and many sex offenses, are excluded. We review your complete history and handle filings in Harris County, Fort Bend County, and other Texas counties.
@@ -193,18 +194,14 @@ The process usually takes several months. We follow up to confirm compliance by 
 EX('expunction-vs-nondisclosure', 'Expunction vs. Nondisclosure', 'The difference between expunction and nondisclosure in Texas.', """
 An expunction treats the arrest as though it never happened. Records are destroyed, and you may generally deny the arrest and charge. A nondisclosure order seals records from the public, but law enforcement, courts, and certain licensing agencies can still see them, and you may need to disclose the matter in some applications.
 
-Eligibility differs. Expunction generally requires that the case not result in a conviction or deferred adjudication (other than Class C). Nondisclosure is available after many deferred adjudications and some convictions.
+Eligibility differs. Expunction generally requires that the case not result in a conviction or deferred adjudication (other than Class C). Nondisclosure is available after many deferred adjudications and some convictions. See [Order of Nondisclosure](/expunctions-record-sealing/order-of-nondisclosure/) for each path and waiting period.
 """),
 EX('expunctions-after-a-pretrial-diversion-program', 'Expunction After Pretrial Diversion', 'Expunging your record after completing pretrial intervention in Harris or Fort Bend County.', """
 Completing a pretrial diversion or intervention program usually makes the arrest eligible for expunction, often without waiting for the statute of limitations to run. Many people never take this final step, leaving the arrest visible on background checks.
 
 If you completed a program in Harris or Fort Bend County, we can confirm eligibility and handle the filing.
 """),
-EX('sealing-criminal-records', 'Sealing Criminal Records', 'Orders of nondisclosure in Texas: who qualifies and waiting periods.', """
-An order of nondisclosure under Chapter 411 of the Government Code seals criminal records from public view. Waiting periods range from none for many deferred misdemeanors to five years for felony deferred adjudications, and some offenses are excluded entirely.
-
-Once granted, the order prevents most employers, landlords, and the public from accessing the records through official channels.
-"""),
+ND,
 EX('expunging-unlawful-carry-of-a-firearm', 'Expunging Unlawful Carrying Convictions', 'Expunction for older unlawful carrying of a weapon convictions after Texas permitless carry.', """
 After Texas adopted permitless carry in 2021, the Legislature created a path for some people convicted of unlawfully carrying a handgun under the old law to seek expunction, when their conduct would no longer be an offense. Eligibility depends on the facts of the original case.
 

@@ -174,10 +174,10 @@
   "sig": "9bd971c6aae593cc24eec7c47047b079"
  },
  "domestic-family-violence": {
-  "csig": "2f3803fda7872f518c89f35fa2135d59",
-  "modified": "2026-12-07",
+  "csig": "babfb47b7a1c0c33cdac53f39d50f642",
+  "modified": "2026-12-08",
   "published": "2026-11-27",
-  "sig": "9cc0fd53ee69e4761f008ff677730f58"
+  "sig": "75278bd0ed0e606c1597a1314338fd8c"
  },
  "domestic-family-violence/abandoning-or-endangering-a-child": {
   "csig": "dd21d92bbfdfddcf62b197969f739351",
@@ -190,6 +190,12 @@
   "modified": "2026-11-30",
   "published": "2026-11-27",
   "sig": "77019525b80b78666d71ef2c8377e5a3"
+ },
+ "domestic-family-violence/assault-family-violence": {
+  "csig": "ed98d2661c39a2926028b8ec0108120d",
+  "modified": "2026-12-08",
+  "published": "2026-12-08",
+  "sig": "7eaad896f7f3061b79b66c8ea643e2c7"
  },
  "domestic-family-violence/child-abuse-and-injury-to-a-child": {
   "csig": "d597bda2268bd487322bd8e62fa9c7a6",
@@ -264,10 +270,10 @@
   "sig": "3cd0d1c7ee37f697634a3c4e71b36232"
  },
  "drug-charges": {
-  "csig": "8645a771c404e26e01302be45329e650",
-  "modified": "2026-11-28",
+  "csig": "6447fc7ed9b1aa1979894b60fec620fb",
+  "modified": "2026-12-08",
   "published": "2026-11-27",
-  "sig": "fd0e713fd9ba90e5a482cf7703b7ae1f"
+  "sig": "995aca68b677de7280184e9a7bbf57db"
  },
  "drug-charges/diversion-of-controlled-substance": {
   "csig": "96def7590d6b94f7888bcc02774f1050",
@@ -306,8 +312,8 @@
   "sig": "3683dec143f3cff6b25611e59569b3ab"
  },
  "drug-charges/possession-of-adderall": {
-  "csig": "2cd80cb47d63e36ee36dbc48595084c8",
-  "modified": "2026-11-28",
+  "csig": "37bc644e84773973db0eaf82bf69ccae",
+  "modified": "2026-12-08",
   "published": "2026-11-27",
   "sig": "541dfe342de17506395f6d3b15b36b18"
  },
@@ -324,8 +330,8 @@
   "sig": "241ebf93a9918a3a3b3eb664269a6868"
  },
  "drug-charges/possession-of-ecstasy": {
-  "csig": "6a19d1e79274d35f769490069e281b75",
-  "modified": "2026-11-28",
+  "csig": "04bfdb7ab3dea5884ebe423aad7a0461",
+  "modified": "2026-12-08",
   "published": "2026-11-27",
   "sig": "65b8b7173decdf985902ed6e6eb3ee0b"
  },
@@ -348,8 +354,8 @@
   "sig": "1a3749e7824c80cbbd241232deedd2bf"
  },
  "drug-charges/possession-of-mushrooms": {
-  "csig": "5c108b6d23c09ba17325a808d8433916",
-  "modified": "2026-11-28",
+  "csig": "b8f075524dc02109d4b9e255574b93cd",
+  "modified": "2026-12-08",
   "published": "2026-11-27",
   "sig": "8e8c3d79a2bdd7356de720e7a7155ba1"
  },
@@ -388,6 +394,12 @@
   "modified": "2026-11-28",
   "published": "2026-11-27",
   "sig": "78c75df1491ad43bcae4d067a193cca3"
+ },
+ "drug-charges/thc-vape-and-concentrate-charges": {
+  "csig": "ad95a5416274627fa1577936041eee8e",
+  "modified": "2026-12-08",
+  "published": "2026-12-08",
+  "sig": "586e2491b709f411bf500b6f3ed93645"
  },
  "dwi-dui": {
   "csig": "0d391311e663a474cdf3ef9fff5511f5",
@@ -660,10 +672,10 @@
   "sig": "cc4477825ca18a7b133be2b96f24ce80"
  },
  "dwi-dui/sealing-dwi-records": {
-  "csig": "71706c89b59840cd8929ddca9981ea22",
-  "modified": "2026-11-28",
+  "csig": "8e4633eebe4915727d1ed3e374d16bdd",
+  "modified": "2026-12-08",
   "published": "2026-11-27",
-  "sig": "c44932357d871f873c2b61c2b5be0225"
+  "sig": "eba247c1d07e5f69c4500009bee5b749"
  },
  "dwi-dui/second-dwi": {
   "csig": "f6c025be3fbfa5e0786967f9064d3f44",
@@ -696,10 +708,10 @@
   "sig": "22c0a972796b56f5bc74ed47ff37d8a5"
  },
  "expunctions-record-sealing": {
-  "csig": "47d4a3da67392ab3448e4c832833127d",
-  "modified": "2026-11-28",
+  "csig": "f1568f674eb13d1372d88002a861630c",
+  "modified": "2026-12-08",
   "published": "2026-11-27",
-  "sig": "e8d2e76c05803bccc2fcf57182a25bba"
+  "sig": "2264213ffacdceb0fa92a3e82faf237c"
  },
  "expunctions-record-sealing/expunction-and-record-sealing-faqs": {
   "csig": "29ae46fd4a5bd6279ddecc8656e6f0ed",
@@ -714,10 +726,10 @@
   "sig": "67f5ef6fbbe429b9e02b0a8947829154"
  },
  "expunctions-record-sealing/expunction-vs-nondisclosure": {
-  "csig": "47fd8b79668efac2793fe97d2977fe4b",
-  "modified": "2026-11-28",
+  "csig": "22076ba64f295f949eb8039d1ee1eb6f",
+  "modified": "2026-12-08",
   "published": "2026-11-27",
-  "sig": "5c0d826734a12cdd67db7f59a0735e3a"
+  "sig": "f2618ac4d9a1b5bb1b8c0253934fb790"
  },
  "expunctions-record-sealing/expunctions-after-a-pretrial-diversion-program": {
   "csig": "25baa9df0f0da78894c07ca2338793a6",
@@ -736,6 +748,12 @@
   "modified": "2026-11-28",
   "published": "2026-11-27",
   "sig": "8aa0a12f09103e8643d715444dc1060e"
+ },
+ "expunctions-record-sealing/order-of-nondisclosure": {
+  "csig": "da605de8a16e694c24d8872f28e72486",
+  "modified": "2026-12-08",
+  "published": "2026-12-08",
+  "sig": "bef42814df176b64ae57f2b7ccff09e5"
  },
  "expunctions-record-sealing/sealing-criminal-records": {
   "csig": "176d56048e74d4e3faa78689b2419a94",
@@ -930,10 +948,10 @@
   "sig": "c5ff6620afbc2455e06f878fc4fd5f0c"
  },
  "marijuana-defense": {
-  "csig": "2d5bfacb832236049ed627740634ff9d",
-  "modified": "2026-11-28",
+  "csig": "0680d53f28cbbab3f4c31999ce1a5ced",
+  "modified": "2026-12-08",
   "published": "2026-11-27",
-  "sig": "1d92c19d615d74f6ba32a4d25f445e59"
+  "sig": "7d8959372180fda3059b00e931c7ce44"
  },
  "marijuana-defense/cite-and-release": {
   "csig": "de035a3d7417899ae6486f17b4bd1090",

@@ -8,6 +8,21 @@
       "permanent": true
     },
     {
+      "source": "/domestic-family-violence/domestic-assault",
+      "destination": "/domestic-family-violence/assault-family-violence/",
+      "permanent": true
+    },
+    {
+      "source": "/marijuana-defense/possession-of-thc-oil",
+      "destination": "/drug-charges/thc-vape-and-concentrate-charges/",
+      "permanent": true
+    },
+    {
+      "source": "/expunctions-record-sealing/sealing-criminal-records",
+      "destination": "/expunctions-record-sealing/order-of-nondisclosure/",
+      "permanent": true
+    },
+    {
       "source": "/serious-traffic-offenses/duty-on-striking-unattended-vehicle",
       "destination": "/serious-traffic-offenses/accidents-involving-vehicles/",
       "permanent": true
@@ -129,7 +144,7 @@
     },
     {
       "source": "/expunctions-record-sealing/sealing-criminal-record-process-in-texas-austin-lawyer-for-sealing-records",
-      "destination": "/expunctions-record-sealing/sealing-criminal-records/",
+      "destination": "/expunctions-record-sealing/order-of-nondisclosure/",
       "permanent": true
     },
     {

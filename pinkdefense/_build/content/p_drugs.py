@@ -1,4 +1,5 @@
 from mk import P
+from new_thc import THC
 D = 'drug-charges'; M = 'marijuana-defense'
 def S(slug, title, desc, body, levels=None, faq=None, **kw):
     return P(f'{D}/{slug}', title, desc, body, levels, faq, cat=D, **kw)
@@ -6,7 +7,7 @@ def MJ(slug, title, desc, body, levels=None, faq=None, **kw):
     return P(f'{M}/{slug}', title, desc, body, levels, faq, cat=M, **kw)
 
 PG1 = [('Less than 1 gram', 'SJF'), ('1 to less than 4 grams', 'F3'), ('4 to less than 200 grams', 'F2'), ('200 to less than 400 grams', 'F1'), ('400 grams or more (10 to 99 years, fine up to $100,000)', 'F1')]
-PG2 = [('Less than 1 gram', 'SJF'), ('1 to less than 4 grams', 'F3'), ('4 to less than 400 grams', 'F2'), ('400 grams or more (5 to 99 years, fine up to $50,000)', 'F1')]
+PG2 = [('Less than 1 gram', 'SJF'), ('1 to less than 4 grams', 'F3'), ('4 to less than 400 grams', 'F2'), ('400 grams or more', 'F1_400')]
 PG3 = [('Less than 28 grams', 'A'), ('28 to less than 200 grams', 'F3'), ('200 to less than 400 grams', 'F2'), ('400 grams or more (5 to 99 years, fine up to $50,000)', 'F1')]
 MJL = [('2 ounces or less', 'B'), ('More than 2 oz, up to 4 oz', 'A'), ('More than 4 oz, up to 5 lbs', 'SJF'), ('More than 5 lbs, up to 50 lbs', 'F3'), ('More than 50 lbs, up to 2,000 lbs', 'F2'), ('More than 2,000 lbs (5 to 99 years)', 'F1')]
 
@@ -16,7 +17,7 @@ P(D, 'Drug Charges', 'Houston and Fort Bend County drug crime lawyer: possession
 Texas prosecutes drug offenses under the Health and Safety Code, which sorts substances into penalty groups. The penalty depends on the group, the weight (including adulterants and dilutants), and whether the State alleges simple possession or intent to deliver. A small difference in weight can move a case from a state jail felony to a first-degree felony.
 
 ## Common Drug Charges in Houston
-We defend possession of cocaine, methamphetamine, heroin, fentanyl, ecstasy, prescription pills and THC concentrates, as well as possession with intent to deliver, manufacture, trafficking and prescription fraud. Many cases arise from traffic stops on I-45, I-10, US-59/I-69 and Highway 6, from searches of apartments and vehicles, and from investigations by HPD's narcotics units, county task forces, and federal agencies.
+We defend possession of cocaine, methamphetamine, heroin, fentanyl, ecstasy, prescription pills and [THC vapes and concentrates](/drug-charges/thc-vape-and-concentrate-charges/), as well as possession with intent to deliver, manufacture, trafficking and prescription fraud. Many cases arise from traffic stops on I-45, I-10, US-59/I-69 and Highway 6, from searches of apartments and vehicles, and from investigations by HPD's narcotics units, county task forces, and federal agencies.
 
 ## Programs That Can Protect Your Record
 Harris and Fort Bend Counties offer pretrial intervention and specialty drug courts for eligible clients. Successful completion can lead to dismissal and, in many cases, expunction. Early representation improves the chance of being accepted.
@@ -74,6 +75,7 @@ Alprazolam, sold as Xanax, is a Penalty Group 3 substance. Possession of less th
 
 Counterfeit "Xanax" pills sometimes contain fentanyl or other substances, which can change the charge entirely. We review the lab results carefully and raise prescription and knowledge defenses where they apply.
 """, PG3),
+THC,
 S('possession-of-adderall', 'Possession of Adderall', 'Possession of Adderall without a prescription in Houston and Fort Bend County: penalties and defenses.', """
 Adderall contains amphetamine, which Texas classifies in Penalty Group 2. Possession of less than one gram, including the full pill weight, can be a state jail felony, and a handful of pills can exceed that threshold.
 
@@ -136,18 +138,13 @@ Marijuana remains illegal in Texas outside of the limited Compassionate Use Prog
 
 The 2019 legalization of hemp with low delta-9 THC has made marijuana prosecutions more complicated, because the State must prove the THC concentration through laboratory testing. Odor or appearance alone may not distinguish legal hemp from illegal marijuana.
 
-THC concentrates, including vape cartridges, wax, and edibles, are treated far more harshly than plant marijuana because they fall in Penalty Group 2. A single vape pen can be a felony.
+THC concentrates, including vape cartridges, wax, and edibles, are treated far more harshly than plant marijuana because they fall in Penalty Group 2. A single vape pen can be a felony, and since July 31, 2026, delta-8 products are controlled substances too. See [THC Vape & Concentrate Charges](/drug-charges/thc-vape-and-concentrate-charges/).
 """, levels=MJL),
 MJ('possession-of-marijuana', 'Possession of Marijuana', 'Marijuana possession charges in Harris and Fort Bend County: penalties, diversion and defenses.', """
 Possession of two ounces or less of marijuana is a Class B misdemeanor in Texas, but the penalties grow with weight. Usable marijuana is weighed, not stems or seeds where the lab properly separates them.
 
 In Harris County, eligible people may be offered a diversion program that avoids a conviction. Even where diversion is not offered, we often obtain dismissals by challenging the search, the lab's ability to distinguish hemp, and whether the State can link the marijuana to you.
 """, MJL),
-MJ('possession-of-thc-oil', 'Possession of THC Oil, Vapes & Edibles', 'THC vape, wax and edible charges in Texas: Penalty Group 2 felony exposure and defenses.', """
-Texas classifies THC concentrates, including vape oil, wax, shatter, and many edibles, as Penalty Group 2 substances. Possession of less than one gram is a state jail felony, and because the entire weight of an edible or cartridge contents may be counted, charges can quickly escalate.
-
-Laws governing hemp-derived THC products have been the subject of ongoing legislation and litigation. Many products sold in stores are labeled as hemp. The State must prove the product exceeded the legal delta-9 THC limit through valid testing, and must prove you knew what you possessed.
-""", PG2),
 MJ('cite-and-release', 'Cite and Release for Marijuana', 'Cite-and-release and marijuana diversion programs in Houston and Fort Bend County.', """
 Texas law allows officers to issue a citation instead of making an arrest for certain misdemeanors, including possession of up to four ounces of marijuana, if the county has adopted a policy. A citation still requires you to appear in court and still results in a criminal charge.
 

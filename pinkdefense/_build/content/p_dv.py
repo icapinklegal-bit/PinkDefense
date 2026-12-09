@@ -1,4 +1,5 @@
 from mk import P
+from new_afv import AFV
 D = 'domestic-family-violence'
 def S(slug, title, desc, body, levels=None, faq=None, **kw):
     return P(f'{D}/{slug}', title, desc, body, levels, faq, cat=D, **kw)
@@ -8,21 +9,11 @@ P(D, 'Domestic & Family Violence', 'Houston and Fort Bend County domestic violen
   h1='Houston & Fort Bend Domestic Violence Lawyer', hub_label='Family Violence Topics', body="""
 Family violence charges reach far beyond the courtroom. An arrest can come with an emergency protective order that removes you from your home, bond conditions that bar contact with your partner or children, and a lifetime federal firearm prohibition if you are convicted.
 
-Texas defines family violence broadly to include spouses, former spouses, people who share a child, relatives, people living in the same household, and dating partners. In Harris and Fort Bend Counties, prosecutors handle these cases through specialized units and often proceed even when the complaining witness does not want the case to continue.
+The most common charge we see is [assault family violence](/domestic-family-violence/assault-family-violence/). Texas defines family violence broadly to include spouses, former spouses, people who share a child, relatives, people living in the same household, and dating partners. In Harris and Fort Bend Counties, prosecutors handle these cases through specialized units and often proceed even when the complaining witness does not want the case to continue.
 
 Pink Law Enterprise affiliates and divisions have obtained dismissals in numerous family violence cases, including a felony charge for impeding breath and a combined burglary and family violence case.
 """),
-S('domestic-assault', 'Domestic Assault', 'Family violence assault charges in Harris and Fort Bend County: penalties, enhancements and long-term consequences.', """
-Assault causing bodily injury to a family or household member or dating partner is a Class A misdemeanor for a first offense. It becomes a third-degree felony if you have a prior family violence conviction or if the State alleges impeding breath or circulation.
-
-## Consequences Beyond the Sentence
-- An "affirmative finding" of family violence follows you and enhances future charges.
-- A conviction triggers a federal firearm prohibition.
-- Deferred adjudication for family violence cannot be sealed by nondisclosure.
-- The case can affect custody, immigration status, and professional licenses.
-
-That is why the goal in most cases is dismissal, acquittal, or a resolution that avoids a family violence finding.
-""", [('First offense', 'A'), ('Prior family violence conviction or impeding breath', 'F3'), ('Impeding breath with prior conviction', 'F2')]),
+AFV,
 S('assault-by-strangulation', 'Assault by Strangulation', 'Impeding breath or circulation (strangulation) charges in Texas: third-degree felony defense.', """
 Assault by impeding the normal breathing or circulation of the blood, by applying pressure to the throat or neck or blocking the nose or mouth, is a third-degree felony when committed against a family member, household member, or dating partner, even without any prior record.
 

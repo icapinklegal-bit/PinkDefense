@@ -329,7 +329,7 @@ A DWI that ended in conviction or deferred adjudication cannot be expunged, but 
 S('sealing-dwi-records', 'Sealing DWI Records', 'Orders of nondisclosure for first-time DWI convictions and deferred adjudication in Texas.', """
 Texas allows certain first-time DWI offenders to seal their records with an order of nondisclosure. Generally, the offense must have been a first DWI with a concentration below 0.15, without an accident involving another person, and the person must have completed their sentence and the required waiting period. The waiting period is shorter if an ignition interlock was used for at least six months.
 
-A nondisclosure order prevents most private employers and landlords from seeing the record through public databases, although law enforcement and certain licensing agencies can still access it.
+A nondisclosure order prevents most private employers and landlords from seeing the record through public databases, although law enforcement and certain licensing agencies can still access it. For every waiting period and requirement, see [Order of Nondisclosure](/expunctions-record-sealing/order-of-nondisclosure/).
 """),
 
 S('professional-licenses', 'DWI & Professional Licenses', 'How a DWI affects nurses, doctors, teachers, pilots and military members in Texas.', """
