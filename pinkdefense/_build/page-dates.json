@@ -6,10 +6,10 @@
   "sig": "64f06b7e46dd29a43597fc1442c90768"
  },
  "ai-and-your-case": {
-  "csig": "9c28683ce5d7d19282330782c03f6131",
+  "csig": "6c9b0313253ad35e1789d123ddfc02be",
   "modified": "2026-12-08",
   "published": "2026-12-01",
-  "sig": "4916033edb0214a9ee59e9de77b76eab"
+  "sig": "75b422b848f32c0d1924d2f73ec94b5f"
  },
  "alcohol-offenses": {
   "csig": "160c838316d193ea0351afcfa18cf2c9",
@@ -150,10 +150,10 @@
   "sig": "38690c797552797a6f2e4490c4d778e3"
  },
  "attorneys/walter-j-pink": {
-  "csig": "dc43dc9cdf2b357e0828ef0ab92b3f01",
+  "csig": "94ec995dcc07464644dbcbdd4e2a9c11",
   "modified": "2026-12-08",
   "published": "2026-11-29",
-  "sig": "425204ff50a30edeeb92ad786f8ca569"
+  "sig": "1fcd69ad382dbcde016731026241c1d1"
  },
  "case-results": {
   "csig": "7fa87820fca3a01d6d81091dd4a05d86",
@@ -1044,10 +1044,10 @@
   "sig": "53a69628ba102df831cdf8fb6027dc53"
  },
  "resources/ai-and-the-law": {
-  "csig": "f11f9bcbdead0d45b6424515d1693b71",
+  "csig": "fa1ba86b984f850bc7b34bc87ee0960c",
   "modified": "2026-12-08",
   "published": "2026-12-01",
-  "sig": "43f6fdbaced7b4b9596cef7d829d2005"
+  "sig": "2093ca6560da0d347bab4bece855c3ef"
  },
  "serious-traffic-offenses": {
   "csig": "34c1f6ffacc582c770f12dbc98e035b7",

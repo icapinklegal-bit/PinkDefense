@@ -23,6 +23,7 @@ CFG = {
 FIRM, WORD, STAKES, FEE = CFG['firm'], CFG['word'], CFG['stakes'], CFG['fee']
 
 # ---------- sources (all verified) ----------
+OP705 = 'https://www.legalethicstexas.com/resources/opinions/opinion-705/'
 R101 = 'https://www.txcourts.gov/media/1453540/texas-disciplinary-rules-of-professional-conduct.pdf'
 R105 = 'https://www.txcourts.gov/media/1453540/texas-disciplinary-rules-of-professional-conduct.pdf'
 R503 = 'https://www.txcourts.gov/media/1453540/texas-disciplinary-rules-of-professional-conduct.pdf'
@@ -30,13 +31,22 @@ TDRPC = 'https://www.txcourts.gov/media/1453540/texas-disciplinary-rules-of-prof
 SBOT_AI = 'https://www.texasbar.com/Content/NavigationMenu/ForLawyers/State_Bar_of_Texas_AI_Toolkit/default.htm'
 
 CASES = [
-    # (anchor id, name, [(label, url), ...]) -- official court records on GovInfo (U.S. Government Publishing Office) only
-    ('mccormick-v-texakoma-financial-inc', 'McCormick v. Texakoma Financial, Inc.', []),
+    # (anchor id, name, [(label, url), ...]) -- official government copies first, then reputable legal and news sources
+    ('mccormick-v-texakoma-financial-inc', 'McCormick v. Texakoma Financial, Inc.', [
+        ('Court opinion (FindLaw)', 'https://caselaw.findlaw.com/court/us-dis-crt-e-d-tex-she-div/131718.html'),
+        ('Docket (Justia)', 'https://dockets.justia.com/docket/texas/txedce/4:2025cv00773/239283'),
+        ('Docket (PacerMonitor)', 'https://www.pacermonitor.com/public/case/59093462/McCormick_v_Texakoma_Financial_Inc')]),
     ('fletcher-v-experian-information-solutions-inc', 'Fletcher v. Experian Information Solutions, Inc.', [
-        ('Opinion (GovInfo)', 'https://www.govinfo.gov/app/details/USCOURTS-ca5-25-20086/USCOURTS-ca5-25-20086-0')]),
+        ('Opinion (GovInfo)', 'https://www.govinfo.gov/app/details/USCOURTS-ca5-25-20086/USCOURTS-ca5-25-20086-0'),
+        ('Opinion (Justia)', 'https://law.justia.com/cases/federal/appellate-courts/ca5/25-20086/25-20086-2026-02-18.html'),
+        ('The Texas Lawbook', 'https://texaslawbook.net/fifth-circuit-sanctions-opinion-gives-practical-advice-for-ai-use/')]),
     ('gauthier-v-goodyear-tire-rubber-co', 'Gauthier v. Goodyear Tire & Rubber Co.', [
-        ('Court record (GovInfo)', 'https://www.govinfo.gov/app/details/USCOURTS-txed-1_23-cv-00281')]),
-    ('united-states-v-khalwinder-singh-bhengura', 'United States v. Khalwinder Singh Bhengura', []),
+        ('Court record (GovInfo)', 'https://www.govinfo.gov/app/details/USCOURTS-txed-1_23-cv-00281'),
+        ('Reuters', 'https://www.reuters.com/legal/government/texas-lawyer-fined-ai-use-latest-sanction-over-fake-citations-2024-11-26/')]),
+    ('united-states-v-khalwinder-singh-bhengura', 'United States v. Khalwinder Singh Bhengura', [
+        ('Bloomberg Law', 'https://news.bloomberglaw.com/litigation/judge-blasts-lawyers-for-ai-use-in-noncitizen-voting-case-motion'),
+        ('Business Insider', 'https://www.businessinsider.com/judge-rips-lawyers-using-chatgpt-ai-slop-voting-case-2026-11'),
+        ('AI Hallucination Cases database', 'https://www.damiencharlotin.com/hallucinations/2941-united-states-v-khalwinder-singh-bhengura/')]),
     ('garcia-perez-v-blanche', 'Garcia Perez v. Blanche', [
         ('Court order (GovInfo)', 'https://www.govinfo.gov/app/details/USCOURTS-txwd-1_26-cv-00786/USCOURTS-txwd-1_26-cv-00786-0')]),
 ]
@@ -44,9 +54,6 @@ CASES = [
 def case_link(i):
     a, n, _ = CASES[i]
     return f'[{n}]({ARTICLE}#{a})'
-
-def srcline(i):
-    return ('Official record: ' + src(i)) if CASES[i][2] else ''
 
 def src(i):
     return ' | '.join(f'[{l}]({u})' for l, u in CASES[i][2])
@@ -74,13 +81,13 @@ AI_FAQ = [
     ('Does AI make decisions about my ' + WORD + '?',
      'Never. Strategy, advice, negotiations, settlement or plea decisions, and what to tell a judge or jury are decided by your attorney, together with you. AI has no license, no judgment and no duty to you. Your attorney has all three.'),
     ('Will I be billed for AI?',
-     f'No. Every dollar you spend with us pays for attorney work on your {WORD}. We do not bill clients for AI, and we never charge for time a machine saved. {FEE} Texas ethics guidance agrees: Opinion 705 of the State Bar of Texas Professional Ethics Committee says a lawyer billing by the hour may not charge for time "saved" by using generative AI.'),
+     f'No. Every dollar you spend with us pays for attorney work on your {WORD}. We do not bill clients for AI, and we never charge for time a machine saved. {FEE} Texas ethics guidance agrees: [Opinion 705]({OP705}) of the State Bar of Texas Professional Ethics Committee says a lawyer billing by the hour may not charge for time "saved" by using generative AI.'),
     ('Is my confidential information safe?',
-     f'Protecting your information is a duty, not a feature. [Rule 1.05 of the Texas Disciplinary Rules of Professional Conduct]({R105}) forbids a lawyer from knowingly revealing a client\'s confidential information, and Opinion 705 applies that rule to AI: before a lawyer uses a tool with client information, the lawyer should be reasonably satisfied the tool will not reveal it to others. We hold ourselves to that standard with every tool our office uses.'),
+     f'Protecting your information is a duty, not a feature. [Rule 1.05 of the Texas Disciplinary Rules of Professional Conduct]({R105}) forbids a lawyer from knowingly revealing a client\'s confidential information, and [Opinion 705]({OP705}) applies that rule to AI: before a lawyer uses a tool with client information, the lawyer should be reasonably satisfied the tool will not reveal it to others. We hold ourselves to that standard with every tool our office uses.'),
     ('How do you make sure AI mistakes never reach the court?',
      f'By never letting AI have the last word. An attorney reviews and verifies all AI-assisted work, reads every authority cited, and personally approves anything that is filed or sent. The cases in our article [AI and the Law]({ARTICLE}) show what happens when lawyers skip that step: fake cases, made-up quotations, fines, public reprimands and a judge\'s trust lost on the client\'s watch.'),
     ('Is it ethical for Texas lawyers to use AI?',
-     f'Yes, when it is done responsibly. Opinion 705 says lawyers may use generative AI but must understand how it works, protect client confidences, verify everything it produces, supervise it the way they would supervise a nonlawyer assistant, and bill fairly. Those duties come from [Rule 1.01]({R101}) (competent and diligent representation), [Rule 1.05]({R105}) (confidentiality) and [Rule 5.03]({R503}) (responsibilities regarding nonlawyer assistants). The State Bar also keeps an [AI toolkit for Texas lawyers]({SBOT_AI}).'),
+     f'Yes, when it is done responsibly. [Opinion 705]({OP705}) says lawyers may use generative AI but must understand how it works, protect client confidences, verify everything it produces, supervise it the way they would supervise a nonlawyer assistant, and bill fairly. Those duties come from [Rule 1.01]({R101}) (competent and diligent representation), [Rule 1.05]({R105}) (confidentiality) and [Rule 5.03]({R503}) (responsibilities regarding nonlawyer assistants). The State Bar also keeps an [AI toolkit for Texas lawyers]({SBOT_AI}).'),
     ('Who is responsible if something goes wrong?',
      'Your attorney. A lawyer cannot blame software, a clerk or a paralegal for a filing the lawyer signed. Courts have rejected that excuse, and so do we. Responsibility for your ' + WORD + ' sits with a person who has your name on the file and our family name on the door.'),
     ('Can I ask how AI was used on my ' + WORD + '?',
@@ -99,7 +106,7 @@ At {FIRM}, part of Pink Law Enterprise and affiliated with Walter J. Pink & Asso
 - **An attorney performs or supervises all legal work.** No final legal document is created solely by AI, and AI never sends, files or uploads a legal document on your behalf.
 - **AI handles administration and case support.** Scheduling, organizing, sorting and searching, so attorney time goes to your {WORD}.
 - **Every dollar you spend pays for attorney work.** We do not bill you for AI or for time a machine saved.
-- **Your confidences stay protected.** We follow [Rule 1.05]({R105}) and Opinion 705 with every tool we use.
+- **Your confidences stay protected.** We follow [Rule 1.05]({R105}) and [Opinion 705]({OP705}) with every tool we use.
 - **Every citation is checked by a person.** An attorney reads every authority before anything is filed.
 """
 
@@ -108,40 +115,40 @@ ARTICLE_BODY = f"""
 Artificial intelligence has moved into law offices faster than any technology in memory. Used well, it can save time on paperwork. Used carelessly, it can put fake cases and invented quotations in front of a federal judge with your name on the caption. If you are hiring a lawyer in Texas today, two questions matter: **who is actually doing the legal work on your {WORD}, and what are you paying for?**
 
 ## Who Is Paying for the Machine?
-AI can finish in minutes a task that once took a lawyer hours. That raises a fair question for every client: if a machine did the work, what exactly is on your bill? The State Bar of Texas Professional Ethics Committee answered part of it in Opinion 705, published by the Texas Center for Legal Ethics in February 2025. The opinion says a lawyer billing by the hour may not charge for time that was "saved" by using a generative AI program. Not every client knows to ask how AI shows up on an invoice, and not every firm volunteers it.
+AI can finish in minutes a task that once took a lawyer hours. That raises a fair question for every client: if a machine did the work, what exactly is on your bill? The State Bar of Texas Professional Ethics Committee answered part of it in [Opinion 705]({OP705}), published by the Texas Center for Legal Ethics in February 2025. The opinion says a lawyer billing by the hour may not charge for time that was "saved" by using a generative AI program. Not every client knows to ask how AI shows up on an invoice, and not every firm volunteers it.
 
 Our answer is simple. **Every dollar you spend with us pays for attorney work.** We do not bill clients for AI, and we never charge for time a machine saved. Read the details in [AI and Your {WORD.title()}: Our Promise]({POLICY}).
 
 ## When AI Writes the Brief: Recent Cases From Texas Courts
-The cases below come from Texas federal courts. In each one, a court found citations, quotations or legal arguments in a lawyer's filing that did not hold up. These rulings are public court records. Where an official government copy is available, we link to it.
+The cases below come from Texas federal courts. In each one, a court found citations, quotations or legal arguments in a lawyer's filing that did not hold up. These rulings are public records, and the links let you read the sources yourself.
 
 ### McCormick v. Texakoma Financial, Inc.
 **U.S. District Court, Eastern District of Texas (Sherman), June 11, 2026.** A response to a summary judgment motion cited a case that does not exist, attributed invented quotations to a real case, and cited real cases for points they do not support. The attorney told the court it appeared a law clerk had used AI to help draft it, and blamed staff for filing the wrong version. Judge Amos L. Mazzant rejected that explanation, calling it "a contrived attempt to shift the blame to others." The sanctions included a public reprimand, a $5,000 penalty, a review of every filing the attorney had signed since January 1, 2026, two hours of continuing legal education on ethical AI use or candor to the court, and a signed verification on future filings in that court for one year. The filing itself was struck.
 
-{srcline(0)}
+Sources: {src(0)}
 
 ### Fletcher v. Experian Information Solutions, Inc.
 **U.S. Court of Appeals for the Fifth Circuit, opinion published February 18, 2026.** In an appeal from a consumer credit case, the court's show-cause order identified 16 fabricated quotations and 5 other serious misrepresentations of law or fact in a reply brief, 21 material errors in all. The attorney first blamed publicly available versions of the cases, then admitted using generative AI to help organize and structure the argument. Chief Judge Jennifer Walker Elrod, writing for the panel, acknowledged that AI can be helpful "if done properly and carefully," but found the attorney had not been candid with the court, and imposed a $2,500 sanction. The court noted that more candor would likely have meant a lighter penalty.
 
-{srcline(1)}
+Sources: {src(1)}
 
 ### Gauthier v. Goodyear Tire & Rubber Co.
 **U.S. District Court, Eastern District of Texas (Beaumont), November 25, 2024.** In a wrongful termination lawsuit, the plaintiff's response to a summary judgment motion cited two cases that do not exist and included quotations that could not be found in the cases cited. The attorney said he used a generative AI tool and did not verify the results. Judge Marcia A. Crone pointed out that the court's local rules already warn lawyers that AI tools can produce factual and legal inaccuracies, and found that even after Goodyear flagged the problem, the attorney took no action to verify his research. He was ordered to pay a $2,000 penalty, complete a continuing legal education course on generative AI, and give his own client a copy of the order.
 
-{srcline(2)}
+Sources: {src(2)}
 
 ### United States v. Khalwinder Singh Bhengura
-**U.S. District Court, Northern District of Texas, November 2026.** This one is a criminal case. After a jury convicted the defendant, his defense team asked the court to release him from custody while he awaited sentencing. Judge Mark T. Pittman denied the request and wrote that the arguments were "so clearly generated by artificial intelligence." The court found that the motions misused precedent, including cases about pretrial detention offered to support release after a conviction, and put counsel on notice that sanctions were on the table. For anyone facing criminal charges, the lesson is hard to miss: when your liberty is on the line, the arguments made for you have to be real.
+**U.S. District Court, Northern District of Texas, November 2026.** This one is a criminal case. After a jury convicted the defendant, his defense team asked the court to release him from custody while he awaited sentencing. Judge Mark T. Pittman denied the request and wrote that the arguments were "so clearly generated by artificial intelligence." According to Business Insider, he described the filings as "blatant AI slop." The court found that the motions misused precedent, including cases about pretrial detention offered to support release after a conviction, and put counsel on notice that sanctions were on the table. The defense lawyers disputed the judge's characterization, according to Business Insider. For anyone facing criminal charges, the lesson is hard to miss: when your liberty is on the line, the arguments made for you have to be real.
 
-{srcline(3)}
+Sources: {src(3)}
 
 ### Garcia Perez v. Blanche
 **U.S. District Court, Western District of Texas (Austin), August 18, 2026.** In a habeas petition challenging immigration detention, the petitioner's reply cited cases in support of its argument. Judge Robert Pitman found that most of them "do not exist," including one supposedly written by his own court, and that none could be found on Westlaw or on the dockets of the courts that supposedly issued them. The court did not decide whether AI was used, but it "strongly cautioned" counsel that future inaccurate citations "hallucinated" by generative AI tools could lead to sanctions. The court still considered the petitioner's argument, explaining that it would not punish the petitioner for his counsel's mistakes. Not every client gets that grace.
 
-{srcline(4)}
+Sources: {src(4)}
 
 ## What the Texas Rules Require
-Texas lawyers do not need new rules to know what is expected of them. Opinion 705 explains how the existing [Texas Disciplinary Rules of Professional Conduct]({TDRPC}) apply to generative AI. It warns that lawyers "cannot blindly rely upon or use answers given by generative AI tools," and compares relying on AI to relying on "inexperienced or overconfident nonlawyer assistants." The State Bar of Texas collects its current guidance for lawyers in its [Artificial Intelligence Toolkit]({SBOT_AI}).
+Texas lawyers do not need new rules to know what is expected of them. [Opinion 705]({OP705}) explains how the existing [Texas Disciplinary Rules of Professional Conduct]({TDRPC}) apply to generative AI. It warns that lawyers "cannot blindly rely upon or use answers given by generative AI tools," and compares relying on AI to relying on "inexperienced or overconfident nonlawyer assistants." The State Bar of Texas collects its current guidance for lawyers in its [Artificial Intelligence Toolkit]({SBOT_AI}).
 
 **[Rule 1.01, Competent and Diligent Representation]({R101}).** Rule 1.01(b) provides that a lawyer shall not "neglect a legal matter entrusted to the lawyer" or "frequently fail to carry out completely the obligations that the lawyer owes to a client or clients." Comment 8 asks lawyers to stay current on the law and its practice, "including the benefits and risks associated with relevant technology." Filing a brief nobody checked is not competent representation.
 
@@ -167,19 +174,19 @@ Whoever you hire, you have the right to ask:
 A good lawyer will answer every one of these without hesitation. We are glad to. Call or text an attorney at [{PHONE}](tel:+18329790882).
 
 ## Sources
-- Professional Ethics Committee for the State Bar of Texas, Opinion 705 (February 2025)
+- Texas Center for Legal Ethics, [Professional Ethics Committee Opinion 705]({OP705}) (February 2025)
 - [Texas Disciplinary Rules of Professional Conduct, Rule 1.01]({R101})
 - [Texas Disciplinary Rules of Professional Conduct, Rule 1.05]({R105})
 - [Texas Disciplinary Rules of Professional Conduct, Rule 5.03]({R503})
 - State Bar of Texas, [Artificial Intelligence Toolkit]({SBOT_AI})
 
-This article is general information about Texas law and recent court decisions, not legal advice. It summarizes public court records as of December 1, 2026. Cases can be appealed, modified or reconsidered.
+This article is general information about Texas law and recent court decisions, not legal advice. It summarizes public court records and news reports as of December 1, 2026. Cases can be appealed, modified or reconsidered.
 """
 
 def _cite(i):
     a, n, links = CASES[i]
     return {'@type': 'CreativeWork', '@id': CANON_ARTICLE + '#' + a, 'name': n, 'url': CANON_ARTICLE + '#' + a,
-            **({'sameAs': [u for _, u in links]} if links else {})}
+            'sameAs': [u for _, u in links]}
 
 ARTICLE_SCHEMA = {
     'headline': 'AI and the Law: What Texas Clients Need to Know',
@@ -188,11 +195,11 @@ ARTICLE_SCHEMA = {
               {'@type': 'Thing', 'name': 'Texas Disciplinary Rules of Professional Conduct'}],
     'mentions': [_cite(i) for i in range(len(CASES))],
     'citation': [
-        {'@type': 'CreativeWork', 'name': 'Professional Ethics Committee for the State Bar of Texas, Opinion 705 (Feb. 2025)'},
+        {'@type': 'CreativeWork', 'name': 'Texas Professional Ethics Committee Opinion 705 (Feb. 2025)', 'url': OP705},
         {'@type': 'Legislation', 'name': 'Texas Disciplinary Rules of Professional Conduct, Rule 1.01: Competent and Diligent Representation', 'url': R101},
         {'@type': 'Legislation', 'name': 'Texas Disciplinary Rules of Professional Conduct, Rule 1.05: Confidentiality of Information', 'url': R105},
         {'@type': 'Legislation', 'name': 'Texas Disciplinary Rules of Professional Conduct, Rule 5.03: Responsibilities Regarding Nonlawyer Assistants', 'url': R503},
-    ] + [{'@type': 'CreativeWork', 'name': n, 'url': links[0][1]} for _, n, links in CASES if links],
+    ] + [{'@type': 'CreativeWork', 'name': n, 'url': links[0][1]} for _, n, links in CASES],
 }
 
 PAGES = [
