@@ -24,7 +24,7 @@ When a crash causes serious bodily injury or death and a driver leaves, prosecut
 
 We reconstruct the timeline and investigate what the driver actually perceived. In some cases, the driver did stop or return, or the information given satisfied the statute.
 """),
-T('accidents-involving-vehicles', 'Leaving the Scene: Property Damage', 'Leaving the scene of a crash with property damage in Texas: attended vehicles, unattended vehicles, fixtures and landscaping, penalties and defenses.', """
+T('accidents-involving-vehicles', 'Leaving the Scene & Striking an Unattended Vehicle', 'Leaving the scene of a crash with property damage in Texas: attended vehicles, unattended vehicles, fixtures and landscaping, penalties and defenses.', """
 When a crash damages only an attended vehicle, the driver must stop and exchange information. Failing to do so is a Class C misdemeanor if the damage is under $200 and a Class B misdemeanor if it is $200 or more.
 
 ## Striking an Unattended Vehicle

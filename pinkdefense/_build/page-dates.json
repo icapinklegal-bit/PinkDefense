@@ -1038,10 +1038,10 @@
   "sig": "08b423748cbf9749f02c1943958d2285"
  },
  "serious-traffic-offenses/accidents-involving-vehicles": {
-  "csig": "5a51d1b17a15a607cf4fc70622f2a7ab",
+  "csig": "78c62126c7f432bf3705e6740c4af8d9",
   "modified": "2026-12-08",
   "published": "2026-11-27",
-  "sig": "7c7d7aa6da9d3c82d7a5156214b6542a"
+  "sig": "4efdd48ac1fcf82e3ff6315ca5367bf4"
  },
  "serious-traffic-offenses/driving-while-license-invalid-or-suspended": {
   "csig": "2dbcb1847a8c8dc014833d458928b2bf",
