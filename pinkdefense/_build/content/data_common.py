@@ -379,11 +379,12 @@ SAME_AS = {
             'https://walterjpink.com/llms-info/',
             'https://www.linkedin.com/company/walter-j-pink-associates/',
             'https://foursquare.com/v/5ccc6cf2db1d81002ce953f6'],
-    # Pink Law Group listings (Nextdoor, Bing Places, LinkedIn, Foursquare). Hidden structured data only.
+    # Pink Law Group / Pink Law Enterprise listings (Nextdoor, Bing Places, LinkedIn, Foursquare, BizRatings). Hidden structured data only.
     'pinklaw': ['https://nextdoor.com/page/pink-law-group-houston-tx/',
                 'https://www.bing.com/forbusiness/singleEntity?bizid=821e524a-1ba2-4b77-9eff-e5be37e9cd84',
                 'https://www.linkedin.com/company/pink-law-group/',
-                'https://foursquare.com/v/6b1601b8def7b67939576d5f'],
+                'https://foursquare.com/v/6b1601b8def7b67939576d5f',
+                'https://www.bizratings.com/pink-law-enterprise'],
 }
 
 NEW_SBOT = {'ishmael': 'https://www.texasbar.com/AM/Template.cfm?Section=Find_A_Lawyer&template=/Customsource/MemberDirectory/MemberDirectoryDetail.cfm&ContactID=359185', 'augustin': 'https://www.texasbar.com/am/template.cfm?section=Find_a_Lawyer&Template=/Customsource/MemberDirectory/MemberDirectoryDetail.cfm&contactid=226090', 'clement': 'https://www.texasbar.com/AM/Template.cfm?Section=Find_A_Lawyer&template=/Customsource/MemberDirectory/MemberDirectoryDetail.cfm&ContactID=200258'}
