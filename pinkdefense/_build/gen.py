@@ -248,6 +248,9 @@ def footer():
  </div>
 </footer>
 <nav class="mbar" aria-label="Quick actions"><ul><li><a class="call" href="tel:{TEL}">Call</a></li><li><a class="text" href="{SMS}">Text</a></li><li><a href="/attorneys/">Attorneys</a></li><li><a href="/contact/">Contact</a></li></ul></nav>
+<script>window.va=window.va||function(){{(window.vaq=window.vaq||[]).push(arguments)}};window.si=window.si||function(){{(window.siq=window.siq||[]).push(arguments)}};</script>
+<script src="/_vercel/insights/script.js" defer></script>
+<script src="/_vercel/speed-insights/script.js" defer></script>
 <script src="/assets/js/site.js" defer></script>'''
 
 # ---------- structured data ----------
