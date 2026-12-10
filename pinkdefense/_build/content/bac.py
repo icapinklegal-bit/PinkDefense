@@ -92,3 +92,37 @@ PROMO = (STYLE + f'<div class="bac-promo"><a class="fig-img" href="{CALC_URL}" a
 C.FIGS['bac-calc'] = CALC
 C.FIGS['bac-infographic'] = FIG
 C.FIGS['bac-infographic-link'] = PROMO
+
+# ---------- study citations for schema.org metadata (WebPage.citation) ----------
+def _art(name, authors, year, journal, url, doi=None, vol=None, pages=None):
+    d = {'@type': 'ScholarlyArticle', 'name': name, 'author': [{'@type': 'Person', 'name': a} for a in authors],
+         'datePublished': year, 'isPartOf': {'@type': 'Periodical', 'name': journal}, 'url': url}
+    if doi: d['sameAs'] = f'https://doi.org/{doi}'
+    if vol: d['volumeNumber'] = vol
+    if pages: d['pagination'] = pages
+    return d
+
+OSAC = {'@type': 'Report', 'name': 'OSAC 2020-S-0003: Guidelines for Performing Alcohol Calculations in Forensic Toxicology',
+        'datePublished': '2022-04', 'url': 'https://www.nist.gov/system/files/documents/2022/05/02/OSAC%202020-S-0003_Guidelines%20for%20Performing%20Alcohol%20Calculations%20in%20Forensic%20Tox_REGISTRY%20VERSION.pdf',
+        'publisher': {'@type': 'GovernmentOrganization', 'name': 'National Institute of Standards and Technology, Organization of Scientific Area Committees for Forensic Science',
+                      'url': 'https://www.nist.gov/organization-scientific-area-committees-forensic-science'}}
+MASKELL19 = _art('Evidence based survey of the distribution volume of ethanol: Comparison of empirically determined values with anthropometric measures',
+                 ['Peter D. Maskell', 'A. Wayne Jones', 'Anne Savage', 'Michael Scott-Ham'], '2019', 'Forensic Science International',
+                 'https://pubmed.ncbi.nlm.nih.gov/30553124/', '10.1016/j.forsciint.2018.10.033', '294', '124-131')
+MASKELL23 = _art('Population ranges for the volume of distribution (Vd) of alcohol for use in forensic alcohol calculations',
+                 ['Peter D. Maskell'], '2023', 'Journal of Forensic Sciences', 'https://doi.org/10.1111/1556-4029.15317', '10.1111/1556-4029.15317')
+SEARLE = _art('Alcohol calculations and their uncertainty', ['John Searle'], '2015', 'Medicine, Science and the Law',
+              'https://pmc.ncbi.nlm.nih.gov/articles/PMC4361698/', '10.1177/0025802414524385', '55', '58-64')
+MITCHELL = _art('Absorption and Peak Blood Alcohol Concentration After Drinking Beer, Wine, or Spirits',
+                ['Mack C. Mitchell Jr.', 'Erin L. Teigen', 'Vijay A. Ramchandani'], '2014', 'Alcoholism: Clinical and Experimental Research',
+                'https://pmc.ncbi.nlm.nih.gov/articles/PMC4112772/', '10.1111/acer.12355', '38', '1200-1204')
+HOSTIUC = _art('Driving under the influence of alcohol during the COVID-19 pandemic',
+               ['Sorin Hostiuc', 'Doina Radu', 'Lidia Seretean', 'Cosmin Tirdea', 'Răzvan Siminiuc', 'George Cristian Curcă'], '2021',
+               'Forensic Science International', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC8539202/', '10.1016/j.forsciint.2021.111076', '329', '111076')
+
+def _law(sec):
+    return {'@type': 'Legislation', 'name': f'Texas Penal Code § {sec}', 'legislationJurisdiction': 'US-TX',
+            'url': f'https://statutes.capitol.texas.gov/GetStatute.aspx?Code=PE&Value={sec}'}
+
+CITATIONS = [OSAC, MASKELL19, MASKELL23, SEARLE, MITCHELL, HOSTIUC, _law('49.01'), _law('49.04')]
+HUB_CITATIONS = [OSAC, _law('49.01'), _law('49.04')]

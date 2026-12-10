@@ -402,10 +402,10 @@
   "sig": "586e2491b709f411bf500b6f3ed93645"
  },
  "dwi-dui": {
-  "csig": "3ab8ab2bc72399f950a4ebfbfa0ab71e",
+  "csig": "33603e2662fc41b3f3427686761793c7",
   "modified": "2026-12-09",
   "published": "2026-11-27",
-  "sig": "1dd6b256cda1f7b2e2d2c192159bcf19"
+  "sig": "1f27161bd4daf709c3e02ea4e562d401"
  },
  "dwi-dui/administrative-license-revocation-hearing": {
   "csig": "cbe802683f2ecea69026d9dd924f1003",
@@ -420,10 +420,10 @@
   "sig": "b45bf615aef4d6227e33bb2a9f4ab05d"
  },
  "dwi-dui/bac-calculator": {
-  "csig": "88c98e4e854f6a629d3539f365b8590a",
+  "csig": "2ead16b606a7e20c5d6571b6125cf94a",
   "modified": "2026-12-09",
   "published": "2026-12-09",
-  "sig": "cd9c0c8e0a15907eb85f51fadec445ab"
+  "sig": "c17d25559555b41540f738d3bf18d5b9"
  },
  "dwi-dui/breathalyzers": {
   "csig": "9349ee9180bc9f912045639824c09ae0",
