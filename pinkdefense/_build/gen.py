@@ -39,7 +39,7 @@ FORM_ACTION = f'https://formsubmit.co/{EMAIL}'
 SMS = 'sms:' + TEL + '?&body=' + 'Hi%2C%20I%20would%20like%20to%20speak%20with%20an%20attorney%20about%20a%20case.'
 SMS_ICON = '<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" style="vertical-align:-3px;margin-right:6px"><path fill="currentColor" d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H8l-4 4V6a2 2 0 0 1 2-2z"/></svg>'
 MAP_EMBED = 'https://www.google.com/maps?q=1717+St.+James+Place+Suite+690+Houston+TX+77056&output=embed'
-GBP_URL = 'https://maps.app.goo.gl/2wBAhXsHYKtF9Q6r6'  # Google Business Profile: Pink Law Group PLLC
+GBP_URL = 'https://maps.app.goo.gl/2wBAhXsHYKtF9Q6r6'  # Google Business Profile: Pink Law Enterprise (DBA of Pink Law Group PLLC)
 MAP_LINK = 'https://www.google.com/maps/search/?api=1&query=1717+St.+James+Place+Suite+690+Houston+TX+77056'
 
 AREAS = ['Houston', 'Harris County', 'Fort Bend County', 'Sugar Land', 'Missouri City', 'Richmond', 'Rosenberg',
