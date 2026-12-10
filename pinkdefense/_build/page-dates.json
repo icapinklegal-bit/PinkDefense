@@ -420,10 +420,10 @@
   "sig": "b45bf615aef4d6227e33bb2a9f4ab05d"
  },
  "dwi-dui/bac-calculator": {
-  "csig": "2ead16b606a7e20c5d6571b6125cf94a",
-  "modified": "2026-12-09",
+  "csig": "b2ca9684d84f20d3aad424590b980913",
+  "modified": "2026-12-10",
   "published": "2026-12-09",
-  "sig": "c17d25559555b41540f738d3bf18d5b9"
+  "sig": "6e99b9403ee39795af22f00675a5cc62"
  },
  "dwi-dui/breathalyzers": {
   "csig": "9349ee9180bc9f912045639824c09ae0",

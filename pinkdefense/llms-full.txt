@@ -556,7 +556,7 @@ Elimination varies just as much. Over three hours, one person may clear 0.03 whi
 Two people who drink the same thing can end up with very different blood alcohol levels. BAC depends on how much alcohol reaches your bloodstream, how fast it gets there, how much body water it spreads into, and how fast your body removes it. The forensic toxicology guideline for alcohol calculations and the peer-reviewed studies listed below identify these factors.
 
 ### How Much Alcohol You Drank
-BAC starts with grams of alcohol, not the number of glasses. A standard drink holds about 14 grams: 12 ounces of 5% beer, 5 ounces of 12% wine, or 1.5 ounces of 80-proof liquor. A 16-ounce pint, a heavy pour of wine, a strong craft beer, or a mixed drink with two shots holds more. The forensic guideline says that when the type of drink is known, it can be appropriate to calculate from that drink, which is why the calculator lets you change the ounces and the alcohol percentage.
+BAC starts with grams of alcohol, not the number of glasses. A standard drink holds about 14 grams: 12 ounces of 5% beer, 5 ounces of 12% wine, or 1.5 ounces of 80-proof liquor. A 16-ounce pint, a heavy pour of wine, a strong craft beer, or a mixed drink with two shots holds more. The forensic guideline says that when the type of drink is known, it can be appropriate to calculate from that drink, which is why the calculator lets you change the ounces and the alcohol percentage. The calculator's drink menu uses the alcohol content listed by each brand, such as 4.2% for Michelob Ultra and Bud Light, 5% for Budweiser, Heineken and White Claw, and 40% (80 proof) for Tito's, Jack Daniel's and Patrón. For cocktails, it counts the liquor in the official recipes of the International Bartenders Association: a Margarita has 50 mL of tequila and 20 mL of triple sec, an Espresso Martini has 50 mL of vodka and 30 mL of Kahlúa, and an Old Fashioned has 45 mL of whiskey. A margarita made with those amounts carries about 1.6 standard drinks, and bars often pour more.
 
 ### Biological Sex
 Alcohol dissolves in body water, not in fat or bone. Women on average have less body water per kilogram of body weight than men, so the same dose produces a higher BAC. In Maskell's 2023 study in the Journal of Forensic Sciences, the median body water factor was 0.71 L/kg for men and 0.58 L/kg for women, with a large overlap between the two groups.
@@ -607,6 +607,7 @@ A breath or blood test measures alcohol at the moment of the test, not while you
 - Searle, Alcohol calculations and their uncertainty, Medicine, Science and the Law 55(1) (2015): 58-64.
 - Mitchell, Teigen and Ramchandani, Absorption and Peak Blood Alcohol Concentration After Drinking Beer, Wine, or Spirits, Alcoholism: Clinical and Experimental Research 38(5) (2014): 1200-1204.
 - Hostiuc et al., Driving under the influence of alcohol during the COVID-19 pandemic, Forensic Science International 329 (2021): 111076.
+- International Bartenders Association, IBA Official Cocktails (Margarita, Mimosa, Espresso Martini and Old Fashioned recipes used in the drink menu).
 - Texas Penal Code § 49.01 and Texas Penal Code § 49.04.
 
 Q: How accurate is a BAC calculator?

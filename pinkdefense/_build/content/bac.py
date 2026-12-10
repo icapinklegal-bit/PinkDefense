@@ -62,7 +62,8 @@ CALC = STYLE + '''<section class="bac" id="bac-calc" aria-label="BAC range estim
  </div>
  <p class="hint">Age changes the result for men only. The most accurate published equation for women uses height and weight (BMI) but not age.</p>
  <fieldset><legend>What did you drink?</legend><div class="bac-rows"></div>
- <button type="button" class="bac-add">+ Add another drink type</button></fieldset>
+ <button type="button" class="bac-add">+ Add another drink type</button>
+ <p class="hint">Brands share a line only when their standard serving has similar alcohol. Cocktail choices count only the liquor in a standard recipe, so if your drink was a double or a heavy pour, raise the ounces. You can edit the ounces and alcohol % on any line to match the label.</p></fieldset>
  <div class="bac-grid"><div style="grid-column:span 2"><label for="bac-hrs">Hours since your first drink</label><input id="bac-hrs" type="number" min="0" max="24" step="0.25" value="2" inputmode="decimal"></div></div>
  <div class="bac-disc" role="note"><strong>IMPORTANT DISCLAIMER: ESTIMATE ONLY.</strong> This BAC calculator provides rough mathematical estimates for general educational and entertainment purposes only. It is not legal, medical, or scientific advice and cannot determine whether it is safe or legal for you to drive. Never rely on this tool to decide whether to operate a motor vehicle or watercraft. Pink Law Enterprise does not condone operating any vehicle impaired.</div>
  <button type="submit" class="btn btn-grad bac-go">Estimate my BAC range</button>

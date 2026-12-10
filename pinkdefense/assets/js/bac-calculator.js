@@ -11,12 +11,26 @@
 
   var LB_KG = 0.454, OZ_ML = 29.6, IN_CM = 2.54, RHO = 0.789, FW_MALE = 0.825;
   var BAND = { m: 0.13, f: 0.15 }, BETA_LO = 0.010, BETA_HI = 0.025;
+  /* Drink menu. ABVs are brand-listed values; cocktails count only the alcohol-bearing ingredients of a standard recipe
+     (IBA official recipes; Ranch Water per Texas Monthly), so "oz" is liquor ounces for those rows.
+     Drinks share a row only when their standard serving carries similar alcohol. */
   var PRESETS = {
-    beer: { label: 'Beer (12 oz, 5%)', oz: 12, abv: 5 },
-    wine: { label: 'Wine (5 oz, 12%)', oz: 5, abv: 12 },
-    shot: { label: 'Liquor shot (1.5 oz, 40%)', oz: 1.5, abv: 40 },
-    pint: { label: 'Pint of beer (16 oz, 5%)', oz: 16, abv: 5 },
-    custom: { label: 'Custom drink', oz: 12, abv: 5 }
+    beer:     { g: 'Beer & seltzer', label: 'Beer: Budweiser, Heineken, Corona, Modelo (12 oz, 5%)', oz: 12, abv: 5 },
+    light:    { g: 'Beer & seltzer', label: 'Light beer: Michelob Ultra, Bud Light, Coors Light, Miller Lite (12 oz, 4.2%)', oz: 12, abv: 4.2 },
+    ipa:      { g: 'Beer & seltzer', label: 'IPA or craft beer (12 oz, 6.5%)', oz: 12, abv: 6.5 },
+    pint:     { g: 'Beer & seltzer', label: 'Pint of draft beer (16 oz, 5%)', oz: 16, abv: 5 },
+    lpint:    { g: 'Beer & seltzer', label: 'Pint of light beer: Michelob Ultra, Bud Light (16 oz, 4.2%)', oz: 16, abv: 4.2 },
+    seltzer:  { g: 'Beer & seltzer', label: 'Hard seltzer: White Claw, Truly, High Noon (12 oz, 5%)', oz: 12, abv: 5 },
+    red:      { g: 'Wine', label: 'Red wine: Josh Cellars, 19 Crimes, Chateau Ste. Michelle (5 oz, 13.5%)', oz: 5, abv: 13.5 },
+    wine:     { g: 'Wine', label: 'White or rosé wine (5 oz, 12%)', oz: 5, abv: 12 },
+    prosecco: { g: 'Wine', label: 'Prosecco or sparkling: La Marca, Josh Cellars (5 oz, 11%)', oz: 5, abv: 11 },
+    mimosa:   { g: 'Wine', label: 'Mimosa (5 oz, half prosecco and half orange juice)', oz: 5, abv: 5.5 },
+    shot:     { g: 'Liquor & cocktails', label: "Liquor shot: Tito's, Jack Daniel's, Patrón, Jameson (1.5 oz, 40%)", oz: 1.5, abv: 40 },
+    single:   { g: 'Liquor & cocktails', label: 'Vodka Soda, Jack & Coke, or Old Fashioned (1.5 oz liquor, 40%)', oz: 1.5, abv: 40 },
+    ranch:    { g: 'Liquor & cocktails', label: 'Ranch Water (2 oz tequila, 40%)', oz: 2, abv: 40 },
+    marg:     { g: 'Liquor & cocktails', label: 'Margarita (2.4 oz tequila and triple sec, 40%)', oz: 2.4, abv: 40 },
+    espresso: { g: 'Liquor & cocktails', label: 'Espresso Martini (2.7 oz vodka and Kahlúa, 32.5%)', oz: 2.7, abv: 32.5 },
+    custom:   { g: 'Other', label: 'Custom drink (enter ounces and alcohol %)', oz: 12, abv: 5 }
   };
 
   var form = root.querySelector('form');
@@ -31,9 +45,13 @@
   function addRow(type, count) {
     n += 1;
     var id = 'bac-d' + n, p = PRESETS[type];
-    var opts = Object.keys(PRESETS).map(function (k) {
-      return '<option value="' + k + '"' + (k === type ? ' selected' : '') + '>' + PRESETS[k].label + '</option>';
-    }).join('');
+    var opts = '', grp = '';
+    Object.keys(PRESETS).forEach(function (k) {
+      var q = PRESETS[k];
+      if (q.g !== grp) { opts += (grp ? '</optgroup>' : '') + '<optgroup label="' + q.g + '">'; grp = q.g; }
+      opts += '<option value="' + k + '"' + (k === type ? ' selected' : '') + '>' + q.label + '</option>';
+    });
+    opts += '</optgroup>';
     var row = document.createElement('div');
     row.className = 'bac-row';
     row.innerHTML =
