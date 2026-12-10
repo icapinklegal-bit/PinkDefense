@@ -384,7 +384,8 @@ SAME_AS = {
                 'https://www.bing.com/forbusiness/singleEntity?bizid=821e524a-1ba2-4b77-9eff-e5be37e9cd84',
                 'https://www.linkedin.com/company/pink-law-group/',
                 'https://foursquare.com/v/6b1601b8def7b67939576d5f',
-                'https://www.bizratings.com/pink-law-enterprise'],
+                'https://www.bizratings.com/pink-law-enterprise',
+                'https://foursquare.com/v/6b19f8b461ea9a5d39f862b6'],
 }
 
 NEW_SBOT = {'ishmael': 'https://www.texasbar.com/AM/Template.cfm?Section=Find_A_Lawyer&template=/Customsource/MemberDirectory/MemberDirectoryDetail.cfm&ContactID=359185', 'augustin': 'https://www.texasbar.com/am/template.cfm?section=Find_a_Lawyer&Template=/Customsource/MemberDirectory/MemberDirectoryDetail.cfm&contactid=226090', 'clement': 'https://www.texasbar.com/AM/Template.cfm?Section=Find_A_Lawyer&template=/Customsource/MemberDirectory/MemberDirectoryDetail.cfm&ContactID=200258'}
