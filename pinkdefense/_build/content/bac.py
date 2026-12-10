@@ -39,6 +39,8 @@ STYLE = '''<style>
 .bac-cta .btn{margin:6px 8px 0 0}
 .bac-err{color:var(--ruby);font-weight:700}
 .bac-note{font-size:.88rem;color:var(--muted);margin:12px 0 0}
+.bac-disc{background:#FFF6F6;border:2px solid var(--ruby);border-radius:6px;padding:12px 14px;margin:4px 0 16px;font-size:.92rem;line-height:1.45;color:var(--text)}
+.bac-disc strong{color:var(--ruby)}
 .bac-fig{margin:24px 0}
 .bac-fig a.fig-img{max-width:760px}
 .bac-promo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:22px;align-items:center;background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);padding:20px;margin:24px 0}
@@ -62,8 +64,8 @@ CALC = STYLE + '''<section class="bac" id="bac-calc" aria-label="BAC range estim
  <fieldset><legend>What did you drink?</legend><div class="bac-rows"></div>
  <button type="button" class="bac-add">+ Add another drink type</button></fieldset>
  <div class="bac-grid"><div style="grid-column:span 2"><label for="bac-hrs">Hours since your first drink</label><input id="bac-hrs" type="number" min="0" max="24" step="0.25" value="2" inputmode="decimal"></div></div>
+ <div class="bac-disc" role="note"><strong>IMPORTANT DISCLAIMER: ESTIMATE ONLY.</strong> This BAC calculator provides rough mathematical estimates for general educational and entertainment purposes only. It is not legal, medical, or scientific advice and cannot determine whether it is safe or legal for you to drive. Never rely on this tool to decide whether to operate a motor vehicle or watercraft. Pink Law Enterprise does not condone operating any vehicle impaired.</div>
  <button type="submit" class="btn btn-grad bac-go">Estimate my BAC range</button>
- <p class="bac-note">Educational estimate only. It is not legal or medical advice and is not a substitute for a breath or blood test. Never use it to decide whether you can drive.</p>
 </form>
 <div class="bac-out" aria-live="polite" hidden></div>
 </section>

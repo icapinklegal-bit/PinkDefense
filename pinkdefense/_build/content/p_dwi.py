@@ -71,13 +71,41 @@ The forensic toxicology guideline for alcohol calculations, published through th
 
 Elimination varies just as much. Over three hours, one person may clear 0.03 while another clears 0.075. A BAC chart that prints one number for each weight hides that uncertainty. In a DWI case, that uncertainty can be the difference between a result above or below 0.08.
 
-## What Changes Your BAC
-- **Sex:** Women on average have less body water per kilogram than men, so the same drinks produce a higher BAC.
-- **Height and weight:** Weight alone is misleading. In Maskell's 2023 data, the body water factor drops as body mass index rises. A heavier person does not automatically reach a lower BAC. In the calculator's estimates, a 5 ft 4 in woman weighing 140 pounds and one weighing 220 pounds have overlapping peak estimates after the same four beers.
-- **Age:** In the Watson equation, body water declines with age in men.
-- **Type of drink:** In a 2014 study of 15 healthy men who drank the same dose of alcohol on an empty stomach, the average peak was 0.077 after vodka and tonic, 0.062 after wine, and 0.050 after beer. The peak also came sooner after vodka and tonic (about 36 minutes) than after beer (about 62 minutes).
-- **Food:** Food in the stomach slows absorption, according to the forensic guideline and the 2014 study, so the peak comes later and can be lower.
-- **Time:** Alcohol keeps absorbing after you stop drinking, and full absorption can take up to 2 hours after the last drink.
+## What Factors Affect Your BAC?
+Two people who drink the same thing can end up with very different blood alcohol levels. BAC depends on how much alcohol reaches your bloodstream, how fast it gets there, how much body water it spreads into, and how fast your body removes it. The forensic toxicology guideline for alcohol calculations and the peer-reviewed studies listed below identify these factors.
+
+### How Much Alcohol You Drank
+BAC starts with grams of alcohol, not the number of glasses. A standard drink holds about 14 grams: 12 ounces of 5% beer, 5 ounces of 12% wine, or 1.5 ounces of 80-proof liquor. A 16-ounce pint, a heavy pour of wine, a strong craft beer, or a mixed drink with two shots holds more. The forensic guideline says that when the type of drink is known, it can be appropriate to calculate from that drink, which is why the calculator lets you change the ounces and the alcohol percentage.
+
+### Biological Sex
+Alcohol dissolves in body water, not in fat or bone. Women on average have less body water per kilogram of body weight than men, so the same dose produces a higher BAC. In Maskell's 2023 study in the Journal of Forensic Sciences, the median body water factor was 0.71 L/kg for men and 0.58 L/kg for women, with a large overlap between the two groups.
+
+### Height, Weight and Body Composition
+Weight alone does not predict BAC. What matters is how much of that weight is water. The forensic guideline notes that the body water factor is typically lower for obese individuals, and Maskell's 2023 data show it falling steadily as body mass index (BMI) rises. In the calculator's estimates, a 5 ft 4 in woman weighing 140 pounds and one weighing 220 pounds have overlapping peak estimates after the same four beers, even though one weighs 80 pounds more. This is why the calculator asks for height as well as weight.
+
+### Age
+The forensic guideline lists age as a factor because the body water factor is typically lower for older adults. In the Watson equation, which Maskell's 2019 study found most accurate for men, body water declines with age. The equation found most accurate for women (Forrest) uses BMI and does not include age, so age changes the calculator's result for men only.
+
+### Food in Your Stomach
+Drinking on an empty stomach lets alcohol reach the small intestine, where most of it is absorbed, sooner. The forensic guideline lists the presence of food as a key factor in absorption. The 2014 study by Mitchell and colleagues notes that earlier research found alcohol is absorbed more rapidly when fasting than after a meal, that solid meals slow absorption more than liquid ones, and that food may also increase how fast alcohol is eliminated. With food, the peak usually comes later and can be lower.
+
+### Type and Strength of the Drink
+The same dose of alcohol can peak differently depending on what it is mixed in. In Mitchell's 2014 study, 15 healthy men drank the same dose of alcohol on an empty stomach in three sessions. The average peak was 0.077 after vodka and tonic, 0.062 after wine, and 0.050 after beer. The peak came after about 36 minutes for vodka and tonic, compared with about 54 minutes for wine and 62 minutes for beer. The authors concluded that more concentrated drinks were absorbed faster, and they estimated that about 10% less alcohol reached the bloodstream from beer than from spirits.
+
+### How Fast You Drank
+Because the body absorbs alcohol faster than it can eliminate it, the speed of drinking is a primary driver of peak BAC, according to Mitchell's study. Several drinks taken quickly pile up in the bloodstream before the liver can catch up. The same drinks spread over several hours produce a lower peak, because elimination is working the whole time.
+
+### Time Since Your Last Drink
+BAC can keep rising after you stop drinking. The forensic guideline says studies support that complete absorption can take up to 2 hours after the last drink, and that reaching the peak is not the same as finishing absorption. This matters in a DWI case: a person stopped soon after leaving a bar may have had a lower BAC while driving than at the breath or blood test an hour later.
+
+### How Fast Your Body Removes Alcohol
+The liver removes most alcohol at a fairly steady rate. The forensic guideline states that 0.010 to 0.025 g/dL per hour covers most people regardless of age, sex, ethnicity and drinking experience. That spread is wide: over three hours, one person may clear 0.03 while another clears 0.075. In a 2021 study of Romanian drivers by Hostiuc and colleagues, men eliminated alcohol faster on average than women. Below about 0.020, the guideline notes, elimination may no longer be steady.
+
+### Medications and Health Conditions
+The forensic guideline lists other drugs consumed and the condition of the gastrointestinal tract among the factors that change how fast alcohol is absorbed. Anyone with a medical condition or taking medication should ask a doctor or pharmacist how it interacts with alcohol.
+
+### Factors That Change the Test, Not Your BAC
+Some things raise a breath test result without raising the alcohol in your blood. Mouth alcohol, mouthwash, some foods, and alcohol-based hand sanitizer can all affect a breath reading, as covered in the next section. That is why the reliability of the test itself is part of every DWI defense.
 
 {{fig:bac-infographic}}
 

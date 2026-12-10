@@ -128,6 +128,7 @@
         '<span class="bac-mark" style="left:' + pct(0.15) + '%"><i>0.15</i></span>' +
       '</div>' +
       '<p class="bac-verdict">' + verdict + '</p>' + high + minor +
+      '<p class="bac-note"><strong>Estimate only.</strong> This number cannot tell you whether it is safe or legal to drive. Never use it to decide whether to operate a motor vehicle or watercraft.</p>' +
       '<details class="bac-math"><summary>Show the math</summary><ul>' +
         '<li>Alcohol consumed: <strong>' + r.g.toFixed(1) + ' g</strong> (about ' + (r.g / 14).toFixed(1) + ' standard drinks of 14 g)</li>' +
         '<li>Body water factor (Vd): ' + r.vd.toFixed(2) + ' L/kg, range ' + r.vLo.toFixed(2) + ' to ' + r.vHi.toFixed(2) + ' (' + (r.sex === 'm' ? 'Watson equation, &plusmn;0.13' : 'Forrest BMI equation, BMI ' + r.bmi.toFixed(1) + ', &plusmn;0.15') + ')</li>' +
