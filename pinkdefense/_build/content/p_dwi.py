@@ -1,4 +1,5 @@
 from mk import P
+import bac  # registers {{fig:bac-calc}} and infographic figures
 D = 'dwi-dui'
 def S(slug, title, desc, body, levels=None, faq=None, **kw):
     return P(f'{D}/{slug}', title, desc, body, levels, faq, cat=D, **kw)
@@ -8,14 +9,106 @@ P(D, 'DWI / DUI Defense', 'Houston and Fort Bend County DWI defense lawyer. Firs
   h1='Houston & Fort Bend County DWI Lawyer', hub_label='DWI Topics', body="""
 A driving while intoxicated arrest starts two cases at once: a criminal case in Harris County or Fort Bend County court, and an administrative license suspension through the Texas Department of Public Safety. You generally have **15 days** from the arrest to request an Administrative License Revocation (ALR) hearing, so the clock starts immediately.
 
-Under Texas Penal Code § 49.04, a person is intoxicated if they have lost the normal use of their mental or physical faculties because of alcohol, drugs, or a combination, or if they have a blood or breath alcohol concentration of 0.08 or more. The State can try to prove either theory, which means a DWI can be charged even when a test result is below 0.08 or when no test was taken.
+Texas Penal Code § 49.04 makes it a crime to operate a motor vehicle in a public place while intoxicated. Texas Penal Code § 49.01(2) defines intoxicated two ways: not having the normal use of your mental or physical faculties because of alcohol, drugs, or a combination, or having an alcohol concentration of 0.08 or more. The State can try to prove either theory, which means a DWI can be charged even when a test result is below 0.08 or when no test was taken.
 
 ## How a Houston DWI Case Unfolds
-Arrests on I-610, I-10, I-69/US-59, Beltway 8, the Grand Parkway and SH-6 are made by HPD, the Harris County Sheriff's Office, county constables, Fort Bend County deputies, Sugar Land and Missouri City police, and DPS troopers. Most cases involve a breath test on an Intoxilyzer 9000 or a blood draw under a search warrant, especially during "no refusal" enforcement periods.
+Arrests on I-610, I-10, I-69/US-59, Beltway 8, the Grand Parkway and SH-6 are made by HPD, the Harris County Sheriff's Office, county constables, Fort Bend County deputies, Sugar Land and Missouri City police, and DPS troopers. Most cases involve a breath test on an Intoxilyzer 9000 or a blood draw under a search warrant, especially during "no refusal" enforcement periods. The [DWI process page](/dwi-dui/dwi-process/) walks through each stage, from arrest and bond to trial.
+
+## What Does 0.08 Mean in Texas?
+Texas Penal Code § 49.01(1) defines alcohol concentration as grams of alcohol per 210 liters of breath, per 100 milliliters of blood, or per 67 milliliters of urine. A result of 0.08 or more is enough on its own to prove intoxication. Several other numbers also matter in Texas DWI cases:
+- **0.15 or more:** Under Texas Penal Code § 49.04(d), a first DWI becomes a Class A misdemeanor when an analysis of breath, blood or urine showed 0.15 or more at the time the analysis was performed. See [DWI with a 0.15 BAC or higher](/dwi-dui/dwi-with-0-15-bac/).
+- **0.04 for commercial drivers:** The limit while operating a commercial motor vehicle is 0.04. See [commercial driver DWI](/dwi-dui/commercial-dwi/).
+- **Any detectable amount under 21:** Texas has zero tolerance for drivers under 21. See [underage DWI](/dwi-dui/underage-dwi/).
+- **Below 0.08:** You can still be charged on the loss-of-normal-use theory. See [under-the-limit DWI](/dwi-dui/under-the-limit-dwi/).
+
+## The Evidence We Challenge in a DWI Case
+A DWI conviction depends on evidence the State has to prove, and each piece has known weak points:
+- **The stop:** Police need reasonable suspicion to pull you over. If the stop was unlawful, the evidence that follows can be suppressed.
+- **Field sobriety tests:** The tests must be given and scored the standardized way. Road conditions, footwear, injuries and nerves all affect them. See [field sobriety tests](/dwi-dui/field-sobriety-test/).
+- **Breath tests:** The Intoxilyzer 9000 needs two samples that agree within 0.02 and a 15-minute observation period first. Mouth alcohol, acid reflux and maintenance problems can skew results. See [breath tests](/dwi-dui/breathalyzers/).
+- **Blood tests:** Warrants, collection, preservatives, storage, lab batch data and chain of custody each create room for error. See [DWI blood tests](/dwi-dui/dwi-blood-tests/).
+- **Timing:** A test taken an hour or more after driving does not show what your BAC was while driving. The national forensic toxicology guideline says a back-calculation can only produce a range, and that alcohol can take up to 2 hours after the last drink to fully absorb, so your level may have been rising, not falling.
+- **Video:** Dash camera and body camera footage often contradicts the written report.
+
+## Protecting Your Driver's License
+Your license can be suspended for 90 days for a failed test or 180 days for a refusal unless you request an [ALR hearing](/dwi-dui/administrative-license-revocation-hearing/) within 15 days of the arrest. That hearing is also an early chance to question the arresting officer under oath. If a suspension is upheld, an [occupational driver license](/dwi-dui/occupational-drivers-license/) may let you keep driving to work, school and essential errands.
+
+## What a DWI Can Cost Beyond the Courtroom
+A conviction can bring a state traffic fine of $3,000 under [Transportation Code § 709.001](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=TN&Value=709.001), or $6,000 if the alcohol concentration was 0.15 or more. Many cases also involve an [ignition interlock](/dwi-dui/ignition-interlock-devices/), higher insurance, and consequences for [professional licenses](/dwi-dui/professional-licenses/). Read more in [the cost of a DWI](/dwi-dui/cost-of-a-dwi/). A first DWI that ends in conviction or deferred adjudication may later qualify for [sealing through nondisclosure](/dwi-dui/sealing-dwi-records/).
 
 ## Our DWI Defense
-We review the legal basis for the stop, the officer's field sobriety testing, the breath-test operator's certification and the instrument's records, and the blood-draw warrant and lab analysis. Our goal is a dismissal, an acquittal, or a reduction that protects your license, job and record.
-""", levels=[('First DWI', 'B'), ('First DWI with BAC 0.15 or more', 'A'), ('Second DWI', 'A'), ('Third or more DWI', 'F3')], kind='criminal'),
+We review the legal basis for the stop, the officer's field sobriety testing, the breath-test operator's certification and the instrument's records, and the blood-draw warrant and lab analysis. Our goal is a dismissal, an acquittal, or a reduction that protects your license, job and record. See [DWI reduction and dismissal](/dwi-dui/dwi-reduction-and-dismissal/) and [DWI deferred adjudication](/dwi-dui/dwi-deferred-adjudication/) for the outcomes we fight for.
+
+## Estimate Your BAC Range
+Online BAC charts give one number for everyone. The science does not support that. Our free [BAC calculator](/dwi-dui/bac-calculator/) uses the method in the national forensic toxicology guideline and peer-reviewed body water research to estimate a range based on your sex, age, height, weight, drinks and time.
+{{fig:bac-infographic-link}}
+""", levels=[('First DWI', 'B'), ('First DWI with BAC 0.15 or more', 'A'), ('Second DWI', 'A'), ('Third or more DWI', 'F3')], kind='criminal',
+  faq=[
+  ('How long do I have to save my license after a DWI arrest in Texas?', 'You generally have 15 days from the arrest to request an ALR hearing. If you miss it, the suspension starts automatically: 90 days for a failed test or 180 days for a refusal.'),
+  ('Can I get a DWI in Texas if my BAC was under 0.08?', 'Yes. Texas Penal Code § 49.01(2) also defines intoxication as losing the normal use of your mental or physical faculties, so prosecutors can pursue a DWI with a result below 0.08 or with no test at all.'),
+  ('What happens if my BAC was 0.15 or higher?', 'Under Texas Penal Code § 49.04(d), a first DWI becomes a Class A misdemeanor when an analysis showed 0.15 or more at the time the analysis was performed. Because the enhancement depends on the number, the reliability of the breath or blood test is critical.'),
+  ('Can a BAC calculator tell me what my BAC was when I was driving?', 'No calculator can give an exact number. Forensic guidelines say alcohol calculations should be reported as a range. Our [BAC calculator](/dwi-dui/bac-calculator/) shows that range so you can see how much uncertainty is involved.'),
+  ('Is jail mandatory for a first DWI in Texas?', 'The law sets a 72-hour minimum if jail is imposed, but many first-time clients receive probation, deferred adjudication, or a reduction instead.'),
+  ]),
+
+S('bac-calculator', 'BAC Calculator', 'Free Texas BAC calculator. Estimate your blood alcohol range from sex, age, height, weight, drinks and time, using the national forensic toxicology method.', """
+This free BAC calculator estimates a **range** for your blood alcohol concentration (BAC) from your sex, age, height, weight, what you drank, and how long ago you started. It follows the method in the national forensic toxicology guideline for alcohol calculations, which says the science does not support reporting a single BAC value. In Texas, an alcohol concentration of 0.08 or more is legally intoxicated under Texas Penal Code § 49.01(2).
+
+## Estimate Your BAC Range
+{{fig:bac-calc}}
+
+## How This BAC Calculator Works
+The calculator follows four steps. Every number comes from a published forensic or peer-reviewed source, listed at the end of this page.
+1. **Grams of alcohol:** Each drink's ounces are multiplied by its alcohol percentage and by the density of alcohol (0.789 g/mL). A standard drink, such as 12 ounces of 5% beer, 5 ounces of 12% wine, or 1.5 ounces of 80-proof liquor, holds about 14 grams.
+2. **Body water factor (Vd):** Alcohol dissolves into the water in your body, so the same drinks produce a higher BAC in a person with less body water. For men, the calculator uses the Watson equation (age, height and weight). For women, it uses the Forrest equation (body mass index). A 2019 study by Maskell and colleagues in Forensic Science International compared these equations against measured values and found them the most accurate for men and women respectively.
+3. **Peak concentration:** Grams of alcohol are divided by the body water factor and body weight. This is the Widmark formula used by forensic toxicologists.
+4. **Elimination:** The liver removes alcohol at roughly 0.010 to 0.025 g/dL per hour for most people, regardless of age, sex, or drinking experience, according to the forensic guideline. The calculator subtracts that amount for the time since your first drink.
+
+The high end of your range pairs the smallest likely body water factor with the slowest elimination. The low end pairs the largest with the fastest.
+
+## Why a BAC Calculator Should Show a Range
+The forensic toxicology guideline for alcohol calculations, published through the Organization of Scientific Area Committees (OSAC) for Forensic Science at the National Institute of Standards and Technology (NIST), says that using one fixed body water factor is inappropriate because people vary so much. Maskell's 2023 study in the Journal of Forensic Sciences found that the middle 95% of men fall between 0.58 and 0.83 L/kg and the middle 95% of women fall between 0.43 and 0.73 L/kg.
+
+Elimination varies just as much. Over three hours, one person may clear 0.03 while another clears 0.075. A BAC chart that prints one number for each weight hides that uncertainty. In a DWI case, that uncertainty can be the difference between a result above or below 0.08.
+
+## What Changes Your BAC
+- **Sex:** Women on average have less body water per kilogram than men, so the same drinks produce a higher BAC.
+- **Height and weight:** Weight alone is misleading. In Maskell's 2023 data, the body water factor drops as body mass index rises. A heavier person does not automatically reach a lower BAC. In the calculator's estimates, a 5 ft 4 in woman weighing 140 pounds and one weighing 220 pounds have overlapping peak estimates after the same four beers.
+- **Age:** In the Watson equation, body water declines with age in men.
+- **Type of drink:** In a 2014 study of 15 healthy men who drank the same dose of alcohol on an empty stomach, the average peak was 0.077 after vodka and tonic, 0.062 after wine, and 0.050 after beer. The peak also came sooner after vodka and tonic (about 36 minutes) than after beer (about 62 minutes).
+- **Food:** Food in the stomach slows absorption, according to the forensic guideline and the 2014 study, so the peak comes later and can be lower.
+- **Time:** Alcohol keeps absorbing after you stop drinking, and full absorption can take up to 2 hours after the last drink.
+
+{{fig:bac-infographic}}
+
+## Why Your Breath or Blood Result May Not Match
+A breath or blood test measures alcohol at the moment of the test, not while you were driving. Texas Penal Code § 49.04(d) ties the 0.15 enhancement to the result "at the time the analysis was performed," which is often an hour or more after the stop.
+- **Back-calculation has limits:** The forensic guideline says retrograde extrapolation must be reported as a range, should not be done below 0.020, and must account for alcohol that may not have been absorbed yet. If you were still absorbing when you were stopped, your BAC while driving may have been lower than the later test. See [DWI with a 0.15 BAC or higher](/dwi-dui/dwi-with-0-15-bac/).
+- **Breath tests can be contaminated:** A 2021 study in Forensic Science International of more than 5,000 tested drivers found a significant rise during the COVID-19 pandemic in slightly elevated breath readings paired with negative blood tests. The authors concluded the most likely cause was alcohol-based hand sanitizer. The same study cites research on mouthwash and some foods raising breath readings. See [breath tests in DWI cases](/dwi-dui/breathalyzers/).
+- **Blood tests have their own weak points:** Collection, preservatives, storage, and lab batch data all matter. See [DWI blood tests](/dwi-dui/dwi-blood-tests/).
+
+## What This BAC Calculator Cannot Tell You
+- **Whether you are safe to drive.** An estimate is not a measure of impairment. Never use it to decide whether to drive.
+- **Whether you will be charged.** Texas can prosecute DWI based on loss of normal use even below 0.08. See [under-the-limit DWI](/dwi-dui/under-the-limit-dwi/).
+- **Special limits.** Drivers under 21 face zero tolerance, and commercial drivers face a 0.04 limit in a commercial vehicle. See [underage DWI](/dwi-dui/underage-dwi/) and [commercial driver DWI](/dwi-dui/commercial-dwi/).
+- **Your case.** A real case needs the real evidence: test records, timing, video and medical history. Our [DWI defense team](/dwi-dui/) reviews all of it.
+
+## Sources
+- [OSAC 2020-S-0003, Guidelines for Performing Alcohol Calculations in Forensic Toxicology](https://www.nist.gov/system/files/documents/2022/05/02/OSAC%202020-S-0003_Guidelines%20for%20Performing%20Alcohol%20Calculations%20in%20Forensic%20Tox_REGISTRY%20VERSION.pdf), Forensic Toxicology Subcommittee, Organization of Scientific Area Committees for Forensic Science (NIST), 2022.
+- [Maskell, Jones, Savage and Scott-Ham, Evidence based survey of the distribution volume of ethanol](https://doi.org/10.1016/j.forsciint.2018.10.033), Forensic Science International 294 (2019): 124-131.
+- [Maskell, Population ranges for the volume of distribution (Vd) of alcohol for use in forensic alcohol calculations](https://doi.org/10.1111/1556-4029.15317), Journal of Forensic Sciences (2023).
+- [Searle, Alcohol calculations and their uncertainty](https://pmc.ncbi.nlm.nih.gov/articles/PMC4361698/), Medicine, Science and the Law 55(1) (2015): 58-64.
+- [Mitchell, Teigen and Ramchandani, Absorption and Peak Blood Alcohol Concentration After Drinking Beer, Wine, or Spirits](https://pmc.ncbi.nlm.nih.gov/articles/PMC4112772/), Alcoholism: Clinical and Experimental Research 38(5) (2014): 1200-1204.
+- [Hostiuc et al., Driving under the influence of alcohol during the COVID-19 pandemic](https://pmc.ncbi.nlm.nih.gov/articles/PMC8539202/), Forensic Science International 329 (2021): 111076.
+- Texas Penal Code § 49.01 and Texas Penal Code § 49.04.
+""", faq=[
+  ('How accurate is a BAC calculator?', 'A BAC calculator can only estimate. Body water and alcohol elimination differ from person to person, so forensic guidelines say alcohol calculations should be reported as a range. This calculator shows the range the published research supports for someone with your sex, age, height and weight.'),
+  ('Can I be under 0.08 and still be charged with DWI in Texas?', 'Yes. Texas Penal Code § 49.01(2) also defines intoxication as not having the normal use of your mental or physical faculties, so a DWI can be charged below 0.08. See [under-the-limit DWI](/dwi-dui/under-the-limit-dwi/).'),
+  ('How fast does BAC go down?', 'Most people eliminate alcohol at about 0.010 to 0.025 g/dL per hour, according to the OSAC forensic toxicology guideline. Below about 0.020, the guideline notes the rate may no longer be steady.'),
+  ('Does the type of drink change my BAC?', 'It can change how high and how fast your BAC peaks. In a 2014 study, the same dose of alcohol on an empty stomach produced an average peak of 0.077 as vodka and tonic, 0.062 as wine, and 0.050 as beer.'),
+  ('Can a BAC calculator be used as evidence in my DWI case?', 'No. Courts rely on breath and blood test results and on calculations by qualified experts. A calculator can show you why a single number is uncertain, and a defense attorney can bring in a toxicologist to apply the same science to the facts of your case.'),
+  ], kind='info', title_tag='Texas BAC Calculator: Estimate Your BAC Range | PinkDefense',
+  h1='Texas BAC Calculator: Estimate Your Blood Alcohol Range'),
 
 S('first-dwi', 'First DWI', 'What a first DWI means in Houston and Fort Bend County: penalties, license suspension, deferred adjudication and how to fight the charge.', """
 A first DWI in Texas is usually a Class B misdemeanor. Even so, it carries a mandatory minimum of 72 hours in jail if jail is imposed (six days if an open container was in the vehicle), a fine of up to $2,000, a possible license suspension, and a state traffic fine of $3,000 after conviction ($6,000 if the alcohol concentration was 0.15 or more, under [Transportation Code § 709.001](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=TN&Value=709.001)).

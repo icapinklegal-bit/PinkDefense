@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<!-- Source for /assets/img/bac-infographic-*. Render with: python3 _build/infographic/render.py
+     Data: Maskell 2023 Table 1 (5th-95th percentile Vd by BMI class); calculator estimates from _build/bac_model.py;
+     Mitchell et al. 2014 Table 1; OSAC 2020-S-0003 section 4.1.3.1. -->
+<html><head><meta charset="utf-8"><style>
+@font-face{font-family:M;src:url(../static/assets/fonts/montserrat-var.woff2) format('woff2');font-weight:100 900}
+@font-face{font-family:S;src:url(../static/assets/fonts/source-sans-3-var.woff2) format('woff2');font-weight:200 900}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1200px;height:2000px;background:#FBF7F7;font-family:S,sans-serif;color:#22191A}
+.top{background:linear-gradient(135deg,#99151E 0%,#590B11 60%,#1C0406 100%);color:#fff;padding:56px 70px 46px}
+.kick{font:700 22px M;letter-spacing:.18em;text-transform:uppercase;color:#F6CDD0}
+h1{font:800 64px/1.05 M;margin:14px 0 16px}
+.sub{font-size:27px;line-height:1.35;max-width:1000px;color:#fff}
+.panel{background:#fff;margin:24px 50px 0;border:1px solid #EBDCDD;border-left:8px solid #99151E;border-radius:10px;padding:26px 34px}
+.num{display:inline-block;width:44px;height:44px;border-radius:50%;background:#99151E;color:#fff;font:800 24px/44px M;text-align:center;margin-right:14px;vertical-align:middle}
+h2{font:800 31px M;color:#590B11;display:inline-block;vertical-align:middle}
+.lead{font-size:23px;line-height:1.35;margin:12px 0 18px;color:#3B2A2B}
+.row{display:grid;grid-template-columns:230px 1fr;align-items:center;margin:9px 0}
+.rl{font:700 20px M;color:#22191A}
+.rl small{display:block;font:500 17px S;color:#675A5B}
+.track{position:relative;height:46px;background:#F7EFEF;border-radius:6px}
+.bar{position:absolute;height:18px;border-radius:9px}
+.bar.m{top:4px;background:#590B11}.bar.f{top:24px;background:#D42A35}
+.bar span{position:absolute;left:100%;margin-left:8px;top:-3px;font:700 16px M;white-space:nowrap;color:#3B2A2B}
+.axis{display:grid;grid-template-columns:230px 1fr;font:600 16px M;color:#675A5B;margin-top:6px}
+.ticks{position:relative;height:20px}.ticks b{position:absolute;transform:translateX(-50%);font-weight:600}
+.legend{font:700 18px M;margin-top:12px}.legend i{display:inline-block;width:26px;height:14px;border-radius:7px;margin:0 8px 0 18px;vertical-align:middle}
+.ptrack{position:relative;height:40px;background:#F7EFEF;border-radius:6px}
+.pbar{position:absolute;top:8px;height:24px;border-radius:12px;background:linear-gradient(90deg,#B3192A,#590B11)}
+.pbar span{position:absolute;left:100%;margin-left:10px;top:0;font:800 19px M;white-space:nowrap;color:#590B11}
+.line08{position:absolute;top:-8px;bottom:-8px;border-left:3px dashed #1C0406}
+.line08 em{position:absolute;top:-26px;left:-22px;font:800 17px M;font-style:normal}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.bev{display:grid;grid-template-columns:150px 1fr;align-items:center;margin:12px 0}
+.bev .v{height:34px;background:#99151E;border-radius:6px;color:#fff;font:800 20px/34px M;padding-left:12px}
+.bev small{font-size:17px;color:#675A5B;display:block}
+.elim{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:6px}
+.elim div{background:#F7EFEF;border-radius:8px;padding:14px;text-align:center}
+.elim b{display:block;font:800 26px M;color:#99151E}
+.elim span{font:600 17px M;color:#675A5B}
+.src{font-size:16.5px;line-height:1.38;color:#675A5B;margin-top:14px}
+.foot{position:absolute;left:0;right:0;bottom:0;background:#1C0406;color:#fff;padding:26px 70px;display:flex;justify-content:space-between;align-items:center}
+.foot .u{font:800 25px M;color:#F6CDD0}
+.foot .n{font:700 22px M;text-align:right}
+.foot .n small{display:block;font:500 17px S;color:#F6CDD0;margin-top:4px}
+</style></head><body>
+<div class="top">
+ <div class="kick">PinkDefense | Texas DWI Science</div>
+ <h1>Why No BAC Chart<br>Fits Everyone</h1>
+ <p class="sub">Your blood alcohol depends on how much body water the alcohol spreads into and how fast your liver clears it. Both vary widely from person to person.</p>
+</div>
+
+<div class="panel">
+ <span class="num">1</span><h2>Body water changes with body size</h2>
+ <p class="lead">Middle 90% of measured values (L/kg) by BMI class. A lower value means a higher BAC from the same drinks.</p>
+ <!-- scale 0.35 to 0.95 => (x-0.35)/0.60*100 -->
+ <div class="row"><div class="rl">Normal<small>BMI 18.5 to 24.9</small></div><div class="track">
+  <div class="bar m" style="left:50.00%;width:31.67%"><span>0.65&ndash;0.84</span></div>
+  <div class="bar f" style="left:35.00%;width:31.67%"><span>0.56&ndash;0.75</span></div></div></div>
+ <div class="row"><div class="rl">Overweight<small>BMI 25 to 29.9</small></div><div class="track">
+  <div class="bar m" style="left:41.67%;width:35.00%"><span>0.60&ndash;0.81</span></div>
+  <div class="bar f" style="left:23.33%;width:25.00%"><span>0.49&ndash;0.64</span></div></div></div>
+ <div class="row"><div class="rl">Obese I<small>BMI 30 to 34.9</small></div><div class="track">
+  <div class="bar m" style="left:36.67%;width:23.33%"><span>0.57&ndash;0.71</span></div>
+  <div class="bar f" style="left:18.33%;width:21.67%"><span>0.46&ndash;0.59</span></div></div></div>
+ <div class="row"><div class="rl">Obese II<small>BMI 35 to 39.9</small></div><div class="track">
+  <div class="bar m" style="left:28.33%;width:25.00%"><span>0.52&ndash;0.67</span></div>
+  <div class="bar f" style="left:10.00%;width:20.00%"><span>0.41&ndash;0.53</span></div></div></div>
+ <div class="row"><div class="rl">Obese III<small>BMI over 40</small></div><div class="track">
+  <div class="bar m" style="left:6.67%;width:33.33%"><span>0.39&ndash;0.59</span></div>
+  <div class="bar f" style="left:1.67%;width:25.00%"><span>0.36&ndash;0.51</span></div></div></div>
+ <div class="axis"><div></div><div class="ticks"><b style="left:0%">0.35</b><b style="left:25%">0.50</b><b style="left:41.67%">0.60</b><b style="left:58.33%">0.70</b><b style="left:75%">0.80</b><b style="left:91.67%">0.90</b></div></div>
+ <div class="legend"><i style="background:#590B11;margin-left:0"></i>Men<i style="background:#D42A35"></i>Women</div>
+ <p class="src">Source: Maskell, Journal of Forensic Sciences (2023), Table 1, 5th to 95th percentile.</p>
+</div>
+
+<div class="panel">
+ <span class="num">2</span><h2>Same 4 beers, three different people</h2>
+ <p class="lead">Estimated peak BAC range from four 12 oz, 5% beers (56 g of alcohol), if fully absorbed before any is eliminated.</p>
+ <!-- scale 0 to 0.24 => x/0.24*100 ; 0.08 at 33.33% -->
+ <div class="row"><div class="rl">Man, 35<small>5 ft 10 in, 180 lb</small></div><div class="ptrack">
+  <div class="pbar" style="left:35.42%;width:16.67%"><span>0.085&ndash;0.125</span></div><div class="line08" style="left:33.33%"><em>0.08</em></div></div></div>
+ <div class="row"><div class="rl">Woman, 35<small>5 ft 4 in, 140 lb</small></div><div class="ptrack">
+  <div class="pbar" style="left:46.67%;width:28.75%"><span>0.112&ndash;0.181</span></div><div class="line08" style="left:33.33%"></div></div></div>
+ <div class="row"><div class="rl">Woman, 35<small>5 ft 4 in, 220 lb</small></div><div class="ptrack">
+  <div class="pbar" style="left:37.92%;width:35.42%"><span>0.091&ndash;0.176</span></div><div class="line08" style="left:33.33%"></div></div></div>
+ <p class="src">PinkDefense estimates using the OSAC (NIST) Widmark method with the Watson (men) and Forrest (women) body water equations and the 95% ranges from Maskell et al., Forensic Science International (2019).</p>
+</div>
+
+<div class="cols" style="margin:24px 50px 0">
+ <div class="panel" style="margin:0">
+  <span class="num">3</span><h2>Drink type matters</h2>
+  <p class="lead">Average peak BAC after the same dose of alcohol on an empty stomach.</p>
+  <div class="bev"><div class="rl">Vodka &amp; tonic<small>peak at ~36 min</small></div><div><div class="v" style="width:97%">0.077</div></div></div>
+  <div class="bev"><div class="rl">Wine<small>peak at ~54 min</small></div><div><div class="v" style="width:78%">0.062</div></div></div>
+  <div class="bev"><div class="rl">Beer<small>peak at ~62 min</small></div><div><div class="v" style="width:63%">0.050</div></div></div>
+  <p class="src">Source: Mitchell et al., Alcoholism: Clinical and Experimental Research (2014), 15 healthy men.</p>
+ </div>
+ <div class="panel" style="margin:0">
+  <span class="num">4</span><h2>Clearance speed varies</h2>
+  <p class="lead">Most people eliminate 0.010 to 0.025 per hour. Alcohol cleared since the first drink:</p>
+  <div class="elim"><div><b>0.010&ndash;0.025</b><span>after 1 hour</span></div><div><b>0.020&ndash;0.050</b><span>after 2 hours</span></div><div><b>0.030&ndash;0.075</b><span>after 3 hours</span></div></div>
+  <p class="src">Source: OSAC 2020-S-0003, Guidelines for Performing Alcohol Calculations in Forensic Toxicology (NIST OSAC).</p>
+ </div>
+</div>
+
+<div class="foot">
+ <div><div class="u">pinkdefensegroup.com/dwi-dui/bac-calculator</div><div style="font-size:18px;margin-top:6px;color:#fff">Estimate your own BAC range. Educational estimate only, not legal advice.</div></div>
+ <div class="n">PinkDefense<small>Houston &amp; Fort Bend DWI Defense | (832) 979-0882</small></div>
+</div>
+</body></html>
