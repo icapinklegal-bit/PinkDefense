@@ -18,6 +18,7 @@ FB_JP_RULES = 'https://fortbendcountytx.gov/government/departments/justice-of-th
 FB_505_ZOOM = 'https://fortbendcountytx.gov/government/departments/district-courts/505th-district-court/zoom-hearing-procedures'
 SDTX = 'https://www.txs.uscourts.gov/node/49'
 CA4 = 'https://www.ca4.uscourts.gov/oral-argument/visiting-the-court/electronic-device-policy'
+USC_HISTORY = 'https://www.uscourts.gov/court-records/access-court-proceedings/remote-public-access-proceedings/history-cameras-broadcasting-and-remote-public-access-courts'
 
 def _law(code, abbr, sec):
     return {'@type': 'Legislation', 'name': f'Texas {code} Code § {sec}', 'legislationJurisdiction': 'US-TX',
@@ -34,6 +35,7 @@ FB_JP = _rule('Fort Bend County Justice of the Peace Courts: Courtroom Standards
 FB_ZOOM = _rule('Fort Bend County 505th District Court: Zoom Hearing Procedures', FB_505_ZOOM)
 SDTX_POLICY = _rule('U.S. District Court, Southern District of Texas: Security and Electronic Device Policy', SDTX)
 CA4_POLICY = _rule('U.S. Court of Appeals for the Fourth Circuit: Electronic Device Policy', CA4)
+FRCRP53 = _rule('United States Courts: History of Cameras, Broadcasting, and Remote Public Access in Courts (Federal Rule of Criminal Procedure 53)', USC_HISTORY)
 
 # ---------- photos ----------
 SIGN_ALT = ('Black sign on a wooden courtroom door in Harris County. It says all phones and electronic devices must be completely '
@@ -83,6 +85,11 @@ Many Harris County courtrooms have the same sign posted outside the door. Its la
 ## What Are Fort Bend County's Rules on Recording in Court?
 Fort Bend County states the rule just as plainly. The [courtroom etiquette page for County Court at Law No. 1]({FB_CCL1_FAQ}) says no cameras, video or audio recording devices are allowed in the courtroom, and that breaking the courtroom rules can get you removed. The court's [courtroom rules]({FB_CCL1_RULES}) also prohibit pictures, videos and recordings unless the court approves them.
 
+## Can I Record in the Courthouse Hallway or Lobby?
+Check the local rules for that courthouse first. Many courthouses generally allow ordinary phone use outside the courtroom, such as calls, texts, email and social media, as long as it does not disrupt a court proceeding. Rules on recording in hallways and lobbies are less consistent, and some courts limit devices beyond the courtroom door. Fort Bend County's [justice of the peace courts]({FB_JP_RULES}), for example, do not allow phone calls in the secure areas of the court.
+
+If a courthouse does allow recording in its hallways or lobby, never record into the courtroom from the hallway or lobby. A camera pointed through an open door or a window is still recording the courtroom, and the courtroom rules apply.
+
 ## Can I Record a Zoom or Video Court Hearing?
 No. A hearing on Zoom is still a court proceeding, and the no-recording rule follows you home. The [Zoom hearing procedures for Fort Bend County's 505th District Court]({FB_505_ZOOM}), for example, state that no one other than the court reporter may record a proceeding without the court's permission. Screen recording, screenshots and filming your screen with a second phone are all ways of recording or photographing the hearing, and all of them need the judge's permission.
 
@@ -123,6 +130,10 @@ RECORD_FAQ = [
      'A judge can hold you in contempt. Under Government Code § 21.002, the punishment in a county or district court is a fine of up to $500, up to six months in county jail, or both. Your device can also be confiscated, and you can be removed from the courtroom.'),
     ('Can I take a picture of the courtroom or my court papers?',
      'Not inside the courtroom without permission. Photos are covered by the same rule as audio and video. If you need a copy of a document from your case, ask your attorney or the court clerk.'),
+    ('Is it illegal to record a court hearing?',
+     f"It can be. Many local court rules prohibit recording without the judge's permission, and some of those rules are written into law. In federal criminal cases, [Federal Rule of Criminal Procedure 53]({USC_HISTORY}) bars taking photographs in the courtroom during proceedings and broadcasting proceedings from the courtroom. In Texas courts, recording without permission is usually punished as contempt under Government Code § 21.002, which can mean a fine, jail time, or both."),
+    ('Can you record in federal court?',
+     f"No. [Federal Rule of Criminal Procedure 53]({USC_HISTORY}) has barred photographs and broadcasting in federal criminal courtrooms since the federal criminal rules were adopted in 1946. The federal court in Houston, the U.S. District Court for the Southern District of Texas, also does not allow phones or other devices to be used in a courtroom without the judge's approval."),
     ('Can the news media record in court?',
      "Only with the judge's permission. In the Harris County felony courts, Local Rule 12 requires a request filed with the court clerk, and the judge can allow, deny, limit or end the coverage."),
 ]
@@ -136,6 +147,13 @@ Not without permission. Bringing a phone to the courthouse is normal, but inside
 Generally, yes. The posted courtroom rules in Harris County and Fort Bend County are written for people who have a phone with them. What they control is how you use it once you are inside the courtroom. The federal court in Houston, the [U.S. District Court for the Southern District of Texas]({SDTX}), allows phones, laptops and other wireless devices in the courthouse.
 
 Some courts are stricter. The [electronic device policy of the federal Fourth Circuit Court of Appeals]({CA4}) does not allow most visitors to bring electronic devices into the courthouse at all. If you are not sure about a particular courthouse, ask your attorney before your court date.
+
+## Why Aren't Phones Allowed in Court?
+Rules vary from court to court, but the reasons behind them are generally the same:
+- **To prevent unauthorized recording.** A phone can photograph, record or livestream a proceeding in seconds.
+- **To protect the safety and privacy of everyone in court.** That includes the parties, the witnesses and the jurors.
+- **To avoid distractions.** A ringing phone or a lit screen pulls attention away from the testimony and the judge.
+- **To keep people safe.** With social media, a photo taken in court and posted online can expose a witness, a juror or a party in the case to threats or harm. Courts want to stop that before it starts.
 
 ## Does My Phone Have to Be Off, or Is Silent Mode Enough?
 It depends on the courtroom, so the safe answer is off.
@@ -189,6 +207,16 @@ PHONE_FAQ = [
      'No. The courtroom device rules apply to everyone in the room, including family and friends in the gallery. A family member who breaks the rules can be removed, and it does not help your case.'),
     ('Will the bailiff take my phone if it rings in court?',
      "It can happen. The Harris County courtroom sign says devices used without permission are subject to confiscation by the court or the Harris County Sheriff's Office. What happens after that is up to the judge."),
+    ('Can I use my phone to show evidence in court?',
+     'It depends on the court, so check your local court rules. Talk with your attorney before the hearing about any texts, photos or videos on your phone, so they are presented the way the court requires.'),
+    ('Can I use my phone to take notes in court?',
+     'Check your local court rules. Where the Harris County courtroom sign is posted, devices may not be used at any time without permission from the court or the bailiff, so ask before you take notes on a phone.'),
+    ('Can I join a Zoom court hearing from my phone?',
+     f"Yes, with the court's permission. Treat the call like a courtroom: find a quiet place, follow the judge's instructions, and do not record, screenshot or screen record the hearing. Read [Can I Record in Court?]({RECORD}) for the rules on recording."),
+    ('Can I bring my phone to traffic court or jury duty?',
+     'Check the local rules for that court. Municipal courts, justice courts and jury rooms can set their own device rules, and they are not always the same as the rules in the criminal courtrooms.'),
+    ('What can I not bring into a courthouse?',
+     "Each courthouse sets its own list, so check the local rules or the court's website before you go. If you are not sure whether something is allowed, call your attorney before your court date."),
     ('Do the federal courts in Houston allow phones?',
      'The U.S. District Court for the Southern District of Texas allows phones and other wireless devices in the courthouse but does not allow them to be used in a courtroom without the judge\'s approval. Some federal courts are stricter and do not allow most visitors to bring devices into the building.'),
 ]
@@ -199,7 +227,7 @@ _ABOUT = [{'@type': 'Thing', 'name': 'Courtroom rules'}, {'@type': 'Place', 'nam
 RECORD_SCHEMA = {
     'headline': 'Can I Record in Court? Texas and Houston Rules', 'articleSection': 'The Texas Criminal Process',
     'about': [{'@type': 'Thing', 'name': 'Recording court proceedings'}] + _ABOUT,
-    'citation': [HC_RULE12, HC_CCL, FB_FAQ, FB_RULES, FB_ZOOM, CA4_POLICY,
+    'citation': [HC_RULE12, HC_CCL, FB_FAQ, FB_RULES, FB_JP, FB_ZOOM, CA4_POLICY, FRCRP53, SDTX_POLICY,
                  _law('Government', 'GV', '21.001'), _law('Government', 'GV', '21.002'), _law('Penal', 'PE', '16.02')],
 }
 PHONE_SCHEMA = {

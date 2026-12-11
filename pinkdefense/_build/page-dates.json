@@ -1260,16 +1260,16 @@
   "sig": "127eaab912e3a7149005bc5c84529a2b"
  },
  "texas-criminal-process/can-i-record-in-court": {
-  "csig": "249cf5a684860484540401663851a4a2",
+  "csig": "c3dba0ffb591ee5f70964bb30ab0ad24",
   "modified": "2026-12-11",
   "published": "2026-12-11",
-  "sig": "50621e17abdcdd67fdbccb292fa04ebd"
+  "sig": "f14898be7328d915d3928fe0defb135d"
  },
  "texas-criminal-process/can-i-use-my-phone-in-court": {
-  "csig": "e3efa1fc96f961c782811dd737fb0d5b",
+  "csig": "c348d3c34284d147ea5678e0e2894e2f",
   "modified": "2026-12-11",
   "published": "2026-12-11",
-  "sig": "82f19d4ba9fa044287e57ca83b6c6ea2"
+  "sig": "d904c8122b250b6620a749addbb82134"
  },
  "texas-criminal-process/deferred-adjudication": {
   "csig": "22055445aa465ac272d2d441e8fab82a",
