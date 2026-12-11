@@ -840,10 +840,10 @@
   "sig": "8c1a8139701b664c723cb70654ab7fa5"
  },
  "frequently-asked-question-faq": {
-  "csig": "7d58682416a25d0ad3cef2cff23cd3b1",
-  "modified": "2026-12-01",
+  "csig": "930475744e2ca14f2345da19ffd51890",
+  "modified": "2026-12-11",
   "published": "2026-11-27",
-  "sig": "1259dc8636fb8772180deb271a814f46"
+  "sig": "58cb48e3a0b31e2e9fd0f912e5498abf"
  },
  "healthcare-fraud": {
   "csig": "30b3a33238edc855e5bed9a401a66459",
@@ -1252,6 +1252,18 @@
   "modified": "2026-11-28",
   "published": "2026-11-27",
   "sig": "127eaab912e3a7149005bc5c84529a2b"
+ },
+ "texas-criminal-process/can-i-record-in-court": {
+  "csig": "249cf5a684860484540401663851a4a2",
+  "modified": "2026-12-11",
+  "published": "2026-12-11",
+  "sig": "50621e17abdcdd67fdbccb292fa04ebd"
+ },
+ "texas-criminal-process/can-i-use-my-phone-in-court": {
+  "csig": "e3efa1fc96f961c782811dd737fb0d5b",
+  "modified": "2026-12-11",
+  "published": "2026-12-11",
+  "sig": "82f19d4ba9fa044287e57ca83b6c6ea2"
  },
  "texas-criminal-process/deferred-adjudication": {
   "csig": "22055445aa465ac272d2d441e8fab82a",

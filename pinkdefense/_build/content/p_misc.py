@@ -1,5 +1,6 @@
 from mk import P
 from new_nd import ND
+from new_court import PAGES as COURT_PAGES  # Can I record / use my phone in court (2026-12-11)
 def mk(cat):
     def S(slug, title, desc, body, levels=None, faq=None, **kw):
         return P(f'{cat}/{slug}', title, desc, body, levels, faq, cat=cat, **kw)
@@ -264,6 +265,7 @@ P('texas-criminal-process', 'The Texas Criminal Process', 'How a criminal case w
 7. **Trial:** A jury or judge decides guilt, and in Texas you may choose whether the jury decides punishment.
 8. **After the case:** Appeals, probation, early termination, expunction or nondisclosure.
 """),
+*COURT_PAGES,
 TP('deferred-adjudication', 'Deferred Adjudication', 'Deferred adjudication in Texas: how it works, benefits and risks.', """
 Deferred adjudication is a form of community supervision in which the judge defers a finding of guilt. If you complete the conditions, the case is dismissed and there is no conviction. Many deferred cases qualify for nondisclosure.
 
