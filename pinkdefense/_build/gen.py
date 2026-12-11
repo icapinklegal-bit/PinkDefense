@@ -700,11 +700,12 @@ def main():
     s = render_interior(p404).replace('<meta name="robots" content="index, follow', '<meta name="robots" content="noindex, follow')
     write(os.path.join(OUT, '404.html'), s)
     # sitemap
-    sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">']
     for p in PAGES:
         if p['path'] == 'thank-you': continue
         pr = '1.0' if p['path'] == 'index' else ('0.8' if p.get('hub') or p['path'].startswith('attorneys') else '0.6')
-        sm.append(f'<url><loc>{absu(p["path"]) if p["path"]!="index" else SITE_URL+"/"}</loc><lastmod>{p.get('_mod', TODAY)}</lastmod><priority>{pr}</priority></url>')
+        imgs = ''.join(f'<image:image><image:loc>{SITE_URL}{i}</image:loc></image:image>' for i in (p.get('sitemap_images') or getattr(C, 'SITEMAP_IMAGES', {}).get(p['path'], [])))
+        sm.append(f'<url><loc>{absu(p["path"]) if p["path"]!="index" else SITE_URL+"/"}</loc><lastmod>{p.get('_mod', TODAY)}</lastmod><priority>{pr}</priority>{imgs}</url>')
     # Link-hub page is a static page copied from _build/static, so it is listed here by hand.
     sm.append(f'<url><loc>{SITE_URL}/PinkLawEnterprise/</loc><lastmod>{TODAY}</lastmod><priority>0.8</priority></url>')
     sm.append('</urlset>')

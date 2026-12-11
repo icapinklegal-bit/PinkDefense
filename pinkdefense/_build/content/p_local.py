@@ -1,4 +1,5 @@
 from mk import P
+import gallery  # local photo rows {{fig:loc-*}} and the photo gallery page (2026-12-11)
 
 # City pages. Writing rules for this file: plain, conversational sentences; no dashes or hyphens in
 # visible text (write "first time", "Interstate 10", "U.S. 59"); every local fact must be accurate.
@@ -14,6 +15,8 @@ Most of our clients don't live downtown. They live in Sugar Land, Katy, Pearland
 
 Our office is at 1717 St. James Place in the Galleria area, which puts us within easy reach of the Harris County courthouses downtown and the Fort Bend County Justice Center in Richmond. Pick your city below to see how cases there usually work and what you should do first.
 
+{{fig:loc-hub}}
+
 If your city isn't listed, call us anyway. We handle cases across Harris County, Fort Bend County, and the surrounding counties, and in federal court in the Southern District of Texas.
 """
 
@@ -25,6 +28,8 @@ L('sugar-land-criminal-defense-lawyer', 'Sugar Land',
   'Charged with a crime in Sugar Land? Our Houston defense lawyers handle DWI, theft and assault cases in Fort Bend County courts. Free consultation.',
 """
 Sugar Land is a safe, well policed city, and that cuts both ways. Officers here have time to pull people over for small things, and a stop for a rolling stop or an expired tag on U.S. 59 can turn into a DWI or drug arrest in a matter of minutes. Shoplifting cases out of the big retail centers are common too, and they get treated more seriously than most people expect.
+
+{{fig:loc-sugar-land}}
 
 ## Where Your Case Will Go
 Most Sugar Land arrests are filed in Fort Bend County. Misdemeanors go to the County Courts at Law and felonies go to the district courts, and both sit inside the Fort Bend County Justice Center in Richmond. Traffic tickets and some Class C offenses stay in the Sugar Land Municipal Court instead.
@@ -183,6 +188,8 @@ L('pearland-criminal-defense-lawyer', 'Pearland',
 """
 Pearland spreads across three counties. Most of the city is in Brazoria County, while parts reach into Harris and Fort Bend. That means a Pearland arrest can end up at the Brazoria County courthouse in Angleton, the criminal courts in downtown Houston, or the Justice Center in Richmond. The first thing we do is confirm which one.
 
+{{fig:loc-pearland}}
+
 ## Why the County Matters So Much
 Each county has its own district attorney with its own policies on plea offers, diversion programs and which cases go to trial. A charge that might get diverted in one county could be prosecuted hard in the next. We plan around the court you're actually in, not a general idea of how Texas cases go.
 
@@ -250,6 +257,8 @@ L('galleria-uptown-criminal-defense-lawyer', 'Galleria and Uptown',
 """
 This is our neighborhood. Our office is at 1717 St. James Place, Suite 690, a short walk from the Galleria, and many of our clients live or work within a few miles of us. If you were arrested nearby, you can usually sit down with us the same week.
 
+{{fig:loc-uptown}}
+
 ## Common Cases in the Area
 The Galleria area has some of the busiest nightlife and retail in Houston, and the cases follow that. We regularly defend people charged with:
 - [DWI](/dwi-dui/) after a night out on Westheimer, San Felipe or Post Oak
@@ -268,3 +277,4 @@ The Galleria and Uptown are in Houston and Harris County. Criminal cases are hea
  ('I was arrested for DWI after leaving a restaurant. What should I do first?', 'Write down what you ate and drank and when, keep any receipts, and call us. You have only 15 days from the arrest to request a hearing to protect your driver license.')],
  'Harris'),
 ]
+PAGES += gallery.PAGES

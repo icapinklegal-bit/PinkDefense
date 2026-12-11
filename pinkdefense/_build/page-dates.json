@@ -882,10 +882,10 @@
   "sig": "a1773cda2162abb7baf73dbc18d5c1e9"
  },
  "locations": {
-  "csig": "19597313c778ff76a2efe3717ce8bd90",
-  "modified": "2026-11-28",
+  "csig": "17d603fb1654e4a6dae8c27ea6646117",
+  "modified": "2026-12-11",
   "published": "2026-11-28",
-  "sig": "8e23a7bfd15aa6522907b9ee30f5f0b8"
+  "sig": "e2b94a4be3424767cb6cb4cab261c653"
  },
  "locations/bellaire-criminal-defense-lawyer": {
   "csig": "da8fe25c7cd3f759bef29fd119275422",
@@ -900,10 +900,10 @@
   "sig": "bc4ea40244832c84a4ccd7508313eb08"
  },
  "locations/galleria-uptown-criminal-defense-lawyer": {
-  "csig": "c1654c05fb19dd425996d6eaebeba619",
-  "modified": "2026-11-28",
+  "csig": "e4d6774d8386b9db4b1aebff503170f5",
+  "modified": "2026-12-11",
   "published": "2026-11-28",
-  "sig": "bd79354c9162dfe26265bb19ef0c548a"
+  "sig": "e5f882ea10f9d4a2dc5af9af501f9ef0"
  },
  "locations/katy-criminal-defense-lawyer": {
   "csig": "d57c1946e8b2be1f9935440b651b5500",
@@ -924,10 +924,10 @@
   "sig": "b2e5adbe690e6a1c13f6fd8a938228b4"
  },
  "locations/pearland-criminal-defense-lawyer": {
-  "csig": "525be60702419783a68abde2e80c1cfe",
-  "modified": "2026-11-28",
+  "csig": "6403b5d6adc02b0cfb0fabbe514cf785",
+  "modified": "2026-12-11",
   "published": "2026-11-28",
-  "sig": "69b6911cd2403e4dda9ddccab78fc436"
+  "sig": "0f33ddbe9a884c56b36d56cf2e6f64b5"
  },
  "locations/richmond-criminal-defense-lawyer": {
   "csig": "1f9ddd79edc060ddb0229bbb88d8823b",
@@ -948,10 +948,10 @@
   "sig": "f83be1cfa66afa175b4865a43069377a"
  },
  "locations/sugar-land-criminal-defense-lawyer": {
-  "csig": "50aca21dbb1700ce1a12f55b985a7764",
-  "modified": "2026-11-28",
+  "csig": "b18943c900f0b8fb4c001391e378905f",
+  "modified": "2026-12-11",
   "published": "2026-11-28",
-  "sig": "c5ff6620afbc2455e06f878fc4fd5f0c"
+  "sig": "89355ec1c61ba56a74cfb915245ed9ee"
  },
  "marijuana-defense": {
   "csig": "d0a906858f3b767300e0a31cd6d1c991",
@@ -1044,16 +1044,22 @@
   "sig": "8c265f50122626d922abfc84c25b96ab"
  },
  "resources": {
-  "csig": "4fa7ecb19d75a2b6495e061eb3c60936",
-  "modified": "2026-12-01",
+  "csig": "96f1e2008ec9b2c2bca7d86b01e18664",
+  "modified": "2026-12-11",
   "published": "2026-11-27",
-  "sig": "53a69628ba102df831cdf8fb6027dc53"
+  "sig": "0763ffd8cb208a925e7581e2453e03ff"
  },
  "resources/ai-and-the-law": {
   "csig": "e38b612bc15b9a2611d07904b918f8f2",
   "modified": "2026-12-08",
   "published": "2026-12-01",
   "sig": "91f4d4abc414a4f036d47f1c84df7879"
+ },
+ "resources/houston-fort-bend-photo-gallery": {
+  "csig": "ad93fedac8dc259c0e4a76bda84e6cee",
+  "modified": "2026-12-11",
+  "published": "2026-12-11",
+  "sig": "d8f36d9714626cfc25b2cf45a9693f8b"
  },
  "serious-traffic-offenses": {
   "csig": "34c1f6ffacc582c770f12dbc98e035b7",
