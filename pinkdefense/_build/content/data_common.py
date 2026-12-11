@@ -66,7 +66,7 @@ HOME_PRACTICE = [
 ]
 
 STATS = [('50+', 'Years of family legal practice'), ('3,000+', 'Dismissals across affiliates and divisions'),
-         ('600+', 'Trials across affiliates and divisions'), ('380+', 'Five-star client reviews across affiliates and divisions')]
+         ('600+', 'Trials across affiliates and divisions'), ('380+', 'Five-Star Client reviews across affiliates and divisions')]
 
 # Excerpts of Google reviews left for Walter J. Pink & Associates, PC (as published on walterjpink.com). Do not edit wording.
 REVIEWS = [
