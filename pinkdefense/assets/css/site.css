@@ -332,3 +332,9 @@ table.pen tr:nth-child(even) td{background:var(--paper)}
 .role-note{text-transform:none;letter-spacing:.02em}
 .content .back-top{clear:both}
 .updated{font-size:.88rem;color:#5b5b5b;margin:14px 0 0}
+/* Texas Criminal Penalty Chart (2026-12-12) */
+table.pen.chart{font-size:.94rem}
+table.chart td a{text-decoration:underline;text-underline-offset:2px}
+table.chart .cite a{white-space:nowrap}
+table.chart td .fine{display:inline-block;margin-top:4px}
+.chart-dl{margin:18px 0 22px}

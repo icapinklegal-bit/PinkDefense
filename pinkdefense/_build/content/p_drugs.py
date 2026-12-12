@@ -14,7 +14,7 @@ MJL = [('2 ounces or less', 'B'), ('More than 2 oz, up to 4 oz', 'A'), ('More th
 PAGES = [
 P(D, 'Drug Charges', 'Houston and Fort Bend County drug crime lawyer: possession, delivery, trafficking, fentanyl, cocaine, meth and prescription drug charges. Call (832) 979-0882.', hub=True, cat=D,
   h1='Houston & Fort Bend County Drug Crime Lawyer', hub_label='Drug Charge Topics', body="""
-Texas prosecutes drug offenses under [Chapter 481 of the Health and Safety Code](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=HS&Value=481), which sorts substances into penalty groups. The penalty depends on the group, the weight (including adulterants and dilutants), and whether the State alleges simple possession or intent to deliver. A small difference in weight can move a case from a state jail felony to a first-degree felony.
+Texas prosecutes drug offenses under [Chapter 481 of the Health and Safety Code](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=HS&Value=481), which sorts substances into penalty groups. The penalty depends on the group, the weight (including adulterants and dilutants), and whether the State alleges simple possession or intent to deliver. A small difference in weight can move a case from a state jail felony to a first-degree felony. Our [Texas Criminal Penalty Chart](/practice-areas/texas-criminal-penalty-chart/#what-are-the-texas-drug-penalties-by-penalty-group-and-weigh) shows every weight tier for possession and delivery.
 
 ## Common Drug Charges in Houston
 We defend possession of cocaine, methamphetamine, heroin, fentanyl, ecstasy, prescription pills and [THC vapes and concentrates](/drug-charges/thc-vape-and-concentrate-charges/), as well as possession with intent to deliver, manufacture, trafficking and prescription fraud. Many cases arise from traffic stops on I-45, I-10, US-59/I-69 and Highway 6, from searches of apartments and vehicles, and from investigations by HPD's narcotics units, county task forces, and federal agencies.
@@ -33,7 +33,7 @@ Texas classifies controlled substances into penalty groups in Chapter 481 of the
 - **Penalty Group 3:** benzodiazepines such as Xanax and Valium, and certain other prescription drugs.
 - **Penalty Group 4:** small amounts of certain opiates in compounds, such as some codeine cough syrups.
 
-Marijuana is treated separately by weight. Knowing exactly which group the State alleges, and whether the lab confirmed it, is the first step in any drug defense.
+Marijuana is treated separately by weight. Knowing exactly which group the State alleges, and whether the lab confirmed it, is the first step in any drug defense. For the possession and delivery weight tiers in every group, see the [drug penalty table](/practice-areas/texas-criminal-penalty-chart/#what-are-the-texas-drug-penalties-by-penalty-group-and-weigh) in our Texas Criminal Penalty Chart.
 """),
 S('possession-of-a-controlled-substance', 'Possession of a Controlled Substance', 'Possession of a controlled substance charges in Houston and Fort Bend County: penalty groups, weights and defenses.', """
 Possession of a controlled substance means knowingly exercising care, custody, control or management over a drug listed in [Chapter 481 of the Health and Safety Code](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=HS&Value=481). When drugs are found in a shared car or home, the State must show "affirmative links" connecting you to them, such as ownership, proximity, conduct, or statements. Presence alone is not enough.

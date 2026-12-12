@@ -18,10 +18,10 @@ Sexual assault under Penal Code § 22.011 involves sexual contact or penetration
 Consent, identity, and credibility are the most common issues. We review the timeline of reports, text and social-media communications, SANE examination findings, DNA results, and witness accounts. Conviction requires registration as a sex offender.
 """, [('Sexual assault', 'F2'), ('Aggravated sexual assault', 'F1')]),
 S('sexual-assault-of-a-child', 'Sexual Assault of a Child', 'Sexual assault of a child charges in Texas: penalties, registration and defenses.', """
-Sexual contact with a person under 17 is charged as sexual assault of a child, a second-degree felony, regardless of consent. If the child is under 14, the offense is aggravated sexual assault of a child, a first-degree felony with a 25-year minimum sentence.
+Sexual contact with a person under 17 is charged as sexual assault of a child, a second-degree felony, regardless of consent. If the child is under 14, the offense is aggravated sexual assault of a child, a first-degree felony. Under Penal Code § 22.021(f), as amended September 1, 2025, the minimum sentence is 25 years when the child is younger than 10, or younger than 14 when the offense involves an aggravating factor such as serious bodily injury, threats, a deadly weapon, or a drug.
 
 These cases often rest on a child's statements in a forensic interview at a children's advocacy center. Interview techniques, delayed outcry, outside influences, and inconsistent accounts are critical areas of investigation. We work with forensic psychologists and other experts when needed.
-""", [('Child under 17', 'F2'), ('Child under 14 (25-year minimum)', 'F1')]),
+""", [('Child under 17', 'F2'), ('Child under 14', 'F1'), ('Child under 10, or under 14 with an aggravating factor (25-year minimum)', 'F1')]),
 S('statutory-rape', 'Statutory Rape', 'Statutory rape in Texas: age of consent, the close-in-age defense and penalties.', """
 Texas does not use the term "statutory rape," but the age of consent is 17. Sexual activity with a person younger than 17 is prosecuted as sexual assault of a child even if the minor agreed.
 
@@ -32,21 +32,21 @@ Indecency with a child involves sexual contact with, or exposure to, a child you
 
 The State must prove specific intent to arouse or gratify sexual desire. Accidental or innocent contact, such as during caregiving or play, is not a crime. These cases are highly fact-specific and require thorough investigation.
 """, [('Indecency by exposure', 'F3'), ('Indecency by contact', 'F2')]),
-S('indecent-assault', 'Indecent Assault', 'Indecent assault charges in Texas: Class A misdemeanor offense created in 2019.', """
-Indecent assault, created in 2019, involves touching or exposure for a sexual purpose without consent, such as touching intimate areas or causing someone to contact bodily fluids. It is a Class A misdemeanor.
+S('indecent-assault', 'Indecent Assault', 'Indecent assault charges in Texas: a Class A misdemeanor, a felony in some cases, and a second-degree felony against elderly or disabled victims since 2025.', """
+Indecent assault, created in 2019, involves touching or exposure for a sexual purpose without consent, such as touching intimate areas or causing someone to contact bodily fluids. It is a Class A misdemeanor. Under Penal Code § 22.012, it is a state jail felony when the person has a prior indecent assault conviction or is a health care or mental health provider who commits it during treatment, and a third-degree felony for a provider with a prior conviction. Since September 1, 2025, it is a second-degree felony when the victim is elderly or disabled.
 
-Although it is a misdemeanor, a conviction can carry significant collateral consequences. Consent, intent, and identity are frequent defense issues.
-""", [('Indecent assault', 'A')]),
+Even when it is charged as a misdemeanor, a conviction can carry significant collateral consequences. Consent, intent, and identity are frequent defense issues.
+""", [('Indecent assault', 'A'), ('Prior conviction, or a health care provider during treatment', 'SJF'), ('Health care provider with a prior conviction', 'F3'), ('Elderly or disabled victim (since Sept. 1, 2025)', 'F2')]),
 S('indecent-exposure', 'Indecent Exposure', 'Indecent exposure charges in Houston and Fort Bend County: penalties and registration risks.', """
-Indecent exposure means exposing one's genitals with intent to arouse or gratify sexual desire, while recklessly disregarding whether another person who would be offended or alarmed is present. It is a Class B misdemeanor. A second conviction can trigger sex-offender registration.
+Indecent exposure means exposing one's genitals with intent to arouse or gratify sexual desire, while recklessly disregarding whether another person who would be offended or alarmed is present. Under Penal Code § 21.08, it is a Class B misdemeanor for a first offense, a Class A misdemeanor with one prior conviction, and a state jail felony with two or more. It is a third-degree felony for a person civilly committed as a sexually violent predator. A second conviction can also trigger sex-offender registration.
 
 Urinating in public, wardrobe malfunctions, and similar situations lack the required intent. We fight to keep these charges from becoming permanent records.
-""", [('Indecent exposure', 'B')]),
+""", [('First offense', 'B'), ('One prior conviction', 'A'), ('Two or more prior convictions', 'SJF'), ('Civilly committed sexually violent predator', 'F3')]),
 S('public-lewdness', 'Public Lewdness', 'Public lewdness charges in Texas: Class A misdemeanor defense.', """
-Public lewdness involves certain sexual acts in a public place, or in any place where the actor is reckless about whether another person is present who would be offended. It is a Class A misdemeanor.
+Public lewdness involves certain sexual acts in a public place, or in any place where the actor is reckless about whether another person is present who would be offended. It is a Class A misdemeanor, and a third-degree felony for a person civilly committed as a sexually violent predator. Under Penal Code § 12.502, public lewdness and indecent exposure on a college campus are raised one level.
 
 Many of these cases come from undercover operations in parks, spas, and similar locations. Entrapment, identity, and whether the location qualifies as public are common issues.
-""", [('Public lewdness', 'A')]),
+""", [('Public lewdness', 'A'), ('Civilly committed sexually violent predator', 'F3')]),
 S('online-solicitation-of-a-minor', 'Online Solicitation of a Minor', 'Online solicitation of a minor charges and sting operations in Houston and Fort Bend County.', """
 Online solicitation of a minor under Penal Code § 33.021 involves communicating online with a person believed to be a minor with the intent to commit a sexual offense, or soliciting a meeting for that purpose. Depending on the conduct and the age involved, it is a third- or second-degree felony.
 

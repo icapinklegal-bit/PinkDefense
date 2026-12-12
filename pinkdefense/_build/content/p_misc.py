@@ -264,6 +264,8 @@ P('texas-criminal-process', 'The Texas Criminal Process', 'How a criminal case w
 6. **Motions and negotiation:** Suppression motions, diversion requests and plea discussions.
 7. **Trial:** A jury or judge decides guilt, and in Texas you may choose whether the jury decides punishment.
 8. **After the case:** Appeals, probation, early termination, expunction or nondisclosure.
+
+To see where a charge falls and what it carries, use our [Texas Criminal Penalty Chart](/practice-areas/texas-criminal-penalty-chart/), which lists every offense level, drug weight tier and theft value.
 """),
 *COURT_PAGES,
 TP('deferred-adjudication', 'Deferred Adjudication', 'Deferred adjudication in Texas: how it works, benefits and risks.', """
@@ -306,33 +308,49 @@ Municipal warrants for traffic tickets can often be cleared by resolving the und
 P('misdemeanors', 'Misdemeanors', 'Misdemeanor defense in Harris and Fort Bend County: Class A, B and C offenses and how to protect your record.', hub=True,
   h1='Houston & Fort Bend Misdemeanor Lawyer', hub_label='Misdemeanor Classes', body="""
 Misdemeanors are less serious than felonies, but they can still bring jail time, fines, and a permanent record. In Harris County they are heard in the county criminal courts at law; in Fort Bend County, in the county courts at law in Richmond. Class C offenses are heard in justice and municipal courts.
+
+Our [Texas Criminal Penalty Chart](/practice-areas/texas-criminal-penalty-chart/) lists the common offenses in each misdemeanor class.
 """, levels=[('Class C', 'C'), ('Class B', 'B'), ('Class A', 'A')]),
 MI('class-a-misdemeanor', 'Class A Misdemeanors', 'Class A misdemeanor charges in Texas: up to one year in jail and a $4,000 fine.', """
 Class A misdemeanors, the most serious misdemeanor class, carry up to one year in county jail and a fine of up to $4,000. Common examples include assault causing bodily injury, family violence assault, second DWI, DWI with a 0.15 or higher BAC, unlawful carrying of a weapon, and theft between $750 and $2,500.
+
+See the full [list of Class A misdemeanors](/practice-areas/texas-criminal-penalty-chart/#which-offenses-are-class-a-misdemeanors-in-texas) in our Texas Criminal Penalty Chart.
 """, [('Class A', 'A')]),
 MI('class-b-misdemeanor', 'Class B Misdemeanors', 'Class B misdemeanor charges in Texas: up to 180 days in jail and a $2,000 fine.', """
 Class B misdemeanors carry up to 180 days in county jail and a fine of up to $2,000. Examples include first DWI, possession of two ounces or less of marijuana, theft between $100 and $750, criminal trespass, and harassment.
+
+See the full [list of Class B misdemeanors](/practice-areas/texas-criminal-penalty-chart/#which-offenses-are-class-b-misdemeanors-in-texas) in our Texas Criminal Penalty Chart.
 """, [('Class B', 'B')]),
 MI('class-c-misdemeanor', 'Class C Misdemeanors', 'Class C misdemeanor tickets in Texas: fine-only offenses and keeping them off your record.', """
 Class C misdemeanors are punishable by a fine of up to $500 and no jail. They include public intoxication, minor in possession, assault by contact, and possession of drug paraphernalia. They still create criminal records, but deferred disposition often allows dismissal and expunction.
+
+See the full [list of Class C misdemeanors](/practice-areas/texas-criminal-penalty-chart/#which-offenses-are-class-c-misdemeanors-in-texas) in our Texas Criminal Penalty Chart.
 """, [('Class C', 'C')]),
 P('felonies', 'Felonies', 'Felony defense in Houston and Fort Bend County: state jail, third-, second-, first-degree and capital felonies.', hub=True,
   h1='Houston & Fort Bend Felony Defense Lawyer', hub_label='Felony Levels', body="""
 Felonies are punishable by confinement in a state jail or the Texas Department of Criminal Justice. They require a grand jury indictment and are heard in district court. A felony conviction carries lasting consequences, including loss of firearm rights and barriers to employment and housing.
 
-Early representation, even before indictment, can influence how a case is charged.
+Early representation, even before indictment, can influence how a case is charged. Our [Texas Criminal Penalty Chart](/practice-areas/texas-criminal-penalty-chart/) lists the common offenses at each felony level.
 """, levels=[('State jail felony', 'SJF'), ('Third degree', 'F3'), ('Second degree', 'F2'), ('First degree', 'F1'), ('Capital', 'CAP')]),
 FE('state-jail-felony', 'State Jail Felonies', 'State jail felonies in Texas: 180 days to two years and possible reduction to a misdemeanor.', """
 State jail felonies carry 180 days to two years in a state jail facility. Judges and prosecutors can sometimes reduce them to Class A misdemeanors under Penal Code § 12.44. Examples include possession of less than a gram of a Penalty Group 1 drug, theft from $2,500 to $30,000, and burglary of a building.
+
+See the full [list of state jail felonies](/practice-areas/texas-criminal-penalty-chart/#which-offenses-are-state-jail-felonies-in-texas) in our Texas Criminal Penalty Chart.
 """, [('State jail felony', 'SJF')]),
 FE('third-degree-felony', 'Third-Degree Felonies', 'Third-degree felony charges in Texas: two to ten years in prison.', """
 Third-degree felonies carry two to ten years in prison. Examples include third DWI, assault by impeding breath against a family member, stalking, possession of a firearm by a felon, and intoxication assault.
+
+See the full [list of third degree felonies](/practice-areas/texas-criminal-penalty-chart/#which-offenses-are-third-degree-felonies-in-texas) in our Texas Criminal Penalty Chart.
 """, [('Third-degree felony', 'F3')]),
 FE('second-degree-felony', 'Second-Degree Felonies', 'Second-degree felony charges in Texas: two to twenty years in prison.', """
 Second-degree felonies carry two to twenty years in prison. Examples include aggravated assault, robbery, burglary of a habitation, sexual assault, and intoxication manslaughter.
+
+See the full [list of second degree felonies](/practice-areas/texas-criminal-penalty-chart/#which-offenses-are-second-degree-felonies-in-texas) in our Texas Criminal Penalty Chart.
 """, [('Second-degree felony', 'F2')]),
 FE('first-degree-felony', 'First-Degree Felonies', 'First-degree felony charges in Texas: five to ninety-nine years or life.', """
 First-degree felonies carry five to ninety-nine years or life in prison. Examples include murder, aggravated robbery, aggravated sexual assault, and possession of large quantities of controlled substances.
+
+See the full [list of first degree and capital felonies](/practice-areas/texas-criminal-penalty-chart/#which-offenses-are-first-degree-and-capital-felonies-in-texa) in our Texas Criminal Penalty Chart.
 """, [('First-degree felony', 'F1')]),
 
 # ---------------- Singles ----------------

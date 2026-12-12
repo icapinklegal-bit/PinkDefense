@@ -40,6 +40,7 @@ NAV = [
         ('/frequently-asked-question-faq/', 'FAQ'),
         ('/resources/', 'Articles & Resources'),
         ('/texas-criminal-process/', 'Guides: The Texas Criminal Process'),
+        ('/practice-areas/texas-criminal-penalty-chart/', 'Texas Criminal Penalty Chart'),
         ('/ai-and-your-case/', 'AI & Your Case: Our Promise'),
         ('/resources/ai-and-the-law/', 'AI and the Law: What Texas Clients Need to Know'),
         ('/#why', 'Why Choose PinkDefense'),

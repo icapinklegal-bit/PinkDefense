@@ -14,7 +14,7 @@ P(D, 'Theft & Property Crimes', 'Houston and Fort Bend County theft lawyer: shop
   h1='Houston & Fort Bend Theft & Property Crimes Lawyer', hub_label='Theft & Property Topics', body="""
 Theft is considered a crime of "moral turpitude," which means even a misdemeanor conviction can cost someone a job, a professional license, or an immigration benefit. Employers and landlords treat theft convictions as red flags for honesty.
 
-Texas consolidates most property offenses into a single theft statute, Penal Code § 31.03, and grades the offense mainly by the value of the property. Prior theft convictions and certain victims, such as elderly people, can raise the level.
+Texas consolidates most property offenses into a single theft statute, Penal Code § 31.03, and grades the offense mainly by the value of the property. Prior theft convictions and certain victims, such as elderly people, can raise the level. The [theft value tiers](/practice-areas/texas-criminal-penalty-chart/#how-is-theft-punished-in-texas-by-dollar-amount) in our Texas Criminal Penalty Chart list the special property rules, such as theft from a person or of a firearm.
 
 Many first-time theft cases in Harris and Fort Bend Counties qualify for pretrial intervention, which can lead to dismissal and expunction. We also evaluate value, ownership, and intent defenses and, where appropriate, restitution-based resolutions.
 """, levels=THEFT),

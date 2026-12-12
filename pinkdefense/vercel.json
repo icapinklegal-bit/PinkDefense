@@ -254,6 +254,15 @@
       ]
     },
     {
+      "source": "/assets/docs/texas-criminal-penalty-chart-2026-12.pdf",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://www.pinkdefensegroup.com/practice-areas/texas-criminal-penalty-chart/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
       "source": "/((?!assets/).*)",
       "headers": [
         {

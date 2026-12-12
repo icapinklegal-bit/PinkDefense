@@ -435,7 +435,7 @@ def penalty_table(levels):
     rows = ''.join(f'<tr><td>{link_statutes(esc(note))}</td><td>{esc(C.LEVELS[k][0])}</td><td>{esc(MIN_CONF.get(note, C.LEVELS[k][1]))}</td><td>{esc(C.LEVELS[k][2])}</td></tr>' for note, k in levels)
     return f'''<h2 id="penalties">What Are the Possible Penalties Under Texas Law?</h2>
 <div class="tbl-wrap"><table class="pen"><thead><tr><th>Situation</th><th>Offense level</th><th>Confinement range</th><th>Maximum fine</th></tr></thead><tbody>{rows}</tbody></table></div>
-<p class="fine">General ranges under <a href="https://statutes.capitol.texas.gov/GetStatute.aspx?Code=PE&amp;Value=12" target="_blank" rel="noopener">Texas Penal Code &sect;&sect; 12.21 through 12.35</a>. Enhancements for prior convictions, deadly weapons, or protected locations can raise these ranges. Probation, deferred adjudication, or diversion may be available depending on the facts.</p>'''
+<p class="fine">General ranges under <a href="https://statutes.capitol.texas.gov/GetStatute.aspx?Code=PE&amp;Value=12" target="_blank" rel="noopener">Texas Penal Code &sect;&sect; 12.21 through 12.35</a>. Enhancements for prior convictions, deadly weapons, or protected locations can raise these ranges. Probation, deferred adjudication, or diversion may be available depending on the facts. For every offense level, drug weight tier and theft value in one place, see our <a href="/practice-areas/texas-criminal-penalty-chart/">Texas Criminal Penalty Chart</a>.</p>'''
 
 def special_html(p):
     if p.get('html_fn'): return p['html_fn']()
@@ -749,6 +749,8 @@ def main():
     vj = {'cleanUrls': True, 'trailingSlash': True,
           'redirects': [{'source': s, 'destination': d, 'permanent': True} for s, d in C.REDIRECTS],
           'headers': [{'source': '/assets/(.*)', 'headers': [{'key': 'Cache-Control', 'value': 'public, max-age=31536000, immutable'}]},
+                      # The printable penalty chart PDF points search engines to its HTML page.
+                      {'source': '/assets/docs/texas-criminal-penalty-chart-2026-12.pdf', 'headers': [{'key': 'Link', 'value': f'<{SITE_URL}/practice-areas/texas-criminal-penalty-chart/>; rel="canonical"'}]},
                       {'source': '/((?!assets/).*)', 'headers': [{'key': 'Cache-Control', 'value': 'public, max-age=0, must-revalidate'}]},
                       {'source': '/(.*)', 'headers': [{'key': 'X-Content-Type-Options', 'value': 'nosniff'},
                                                       {'key': 'Referrer-Policy', 'value': 'strict-origin-when-cross-origin'},

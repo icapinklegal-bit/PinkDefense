@@ -79,6 +79,7 @@ PinkDefense defends people accused of crimes in Houston, Harris County, Sugar La
 - [Out-of-County Offenders](/out-of-county-offenders/)
 
 ## Understanding Your Case
+- [Texas Criminal Penalty Chart](/practice-areas/texas-criminal-penalty-chart/): every offense level, drug weight tier and theft value in one place
 - [Misdemeanors](/misdemeanors/) and [Felonies](/felonies/)
 - [The Texas Criminal Process](/texas-criminal-process/)
 - [Jail Release & Bond](/jail-release/)
@@ -243,6 +244,7 @@ These official resources can help you look up laws, court records and agency inf
 - [Texas Department of Public Safety](https://www.dps.texas.gov/): driver license status, ALR information and criminal history records
 
 ## Our Guides
+- [Texas Criminal Penalty Chart](/practice-areas/texas-criminal-penalty-chart/), with a free printable PDF
 - [The Texas Criminal Process](/texas-criminal-process/)
 - [Jail Release & Bond](/jail-release/)
 - [DWI Process](/dwi-dui/dwi-process/)
@@ -263,3 +265,9 @@ Each division is part of Pink Law Enterprise and affiliated with Walter J. Pink 
 """),
     P('site-map', 'Site Map', 'Complete list of pages on the PinkDefense website.', kind='page', no_side=True, sitemap_page=True),
 ]
+
+
+# ---------- Texas Criminal Penalty Chart (2026-12-12): child page of /practice-areas/ ----------
+from new_chart import PAGES as _CHART
+_i = next(i for i, _p in enumerate(PAGES) if _p['path'] == 'practice-areas')
+PAGES[_i + 1:_i + 1] = _CHART

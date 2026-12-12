@@ -264,16 +264,16 @@
   "sig": "a0d5219d7981de2bf8532d5d2df93511"
  },
  "domestic-family-violence/violation-of-protective-order": {
-  "csig": "b698b9ef6fc168f4b7de013fc5ec6082",
-  "modified": "2026-11-28",
+  "csig": "a7935a61b6039c759c0611a5b2fe9c23",
+  "modified": "2026-12-12",
   "published": "2026-11-27",
-  "sig": "3cd0d1c7ee37f697634a3c4e71b36232"
+  "sig": "76b32ddb17b57cfa6a8c8701f43fb9b4"
  },
  "drug-charges": {
-  "csig": "193d18a44af412e9f9aed9c851cc32bf",
-  "modified": "2026-12-08",
+  "csig": "d674a49b2676bc97252526f58bb5b1a0",
+  "modified": "2026-12-12",
   "published": "2026-11-27",
-  "sig": "967ac384b1ceb38b8df544023bce5d96"
+  "sig": "4a33767a673264ef0b2441107f1d6944"
  },
  "drug-charges/diversion-of-controlled-substance": {
   "csig": "96def7590d6b94f7888bcc02774f1050",
@@ -390,10 +390,10 @@
   "sig": "5365f7d17215ba79a37ecf5ce45349f6"
  },
  "drug-charges/texas-penalty-groups": {
-  "csig": "652bc0fdfb265123b6ae00e20c67abff",
-  "modified": "2026-11-28",
+  "csig": "17aa67535c65b49a4be34912be9cd6cd",
+  "modified": "2026-12-12",
   "published": "2026-11-27",
-  "sig": "78c75df1491ad43bcae4d067a193cca3"
+  "sig": "5b2ca9981e4ef85db612b8b07e7cd9d2"
  },
  "drug-charges/thc-vape-and-concentrate-charges": {
   "csig": "ad95a5416274627fa1577936041eee8e",
@@ -402,8 +402,8 @@
   "sig": "586e2491b709f411bf500b6f3ed93645"
  },
  "dwi-dui": {
-  "csig": "33603e2662fc41b3f3427686761793c7",
-  "modified": "2026-12-09",
+  "csig": "4640a9d00e435c2cb69674cbbc4fcdb9",
+  "modified": "2026-12-12",
   "published": "2026-11-27",
   "sig": "1f27161bd4daf709c3e02ea4e562d401"
  },
@@ -462,10 +462,10 @@
   "sig": "c57066a0fae12dbf218dd12ff5849ea0"
  },
  "dwi-dui/dui-manslaughter": {
-  "csig": "16009b03832d8dea2b9d4f7990dae182",
-  "modified": "2026-11-30",
+  "csig": "32bcd137fc14c925bdfb9260377740b7",
+  "modified": "2026-12-12",
   "published": "2026-11-27",
-  "sig": "223d315306b5ca92ba0c083b21acbb5e"
+  "sig": "6e2259f1335c87c6a903eb3a44475de6"
  },
  "dwi-dui/dwi-and-unlawful-possession-of-a-weapon": {
   "csig": "e5bc5caf3a6be6517229fb92d7ded0cd",
@@ -498,8 +498,8 @@
   "sig": "4ca3719d0f84eda05077f1d5d813f1eb"
  },
  "dwi-dui/dwi-penalties": {
-  "csig": "320baddac8e7429a4596ec7dc8b78339",
-  "modified": "2026-12-08",
+  "csig": "e07f494831e89b1b19fac4c83200af19",
+  "modified": "2026-12-12",
   "published": "2026-11-27",
   "sig": "02b0c2e60ab172ee0335835acbc6a593"
  },
@@ -600,10 +600,10 @@
   "sig": "8cab143d3fc6c955ae642ab07682f158"
  },
  "dwi-dui/intoxication-assault": {
-  "csig": "f02fe994ce0b2ad5742edd3db325b166",
-  "modified": "2026-11-28",
+  "csig": "1f73f9485f593b1107b48c3caa2be128",
+  "modified": "2026-12-12",
   "published": "2026-11-27",
-  "sig": "40edb9716d06c520364e53849ef243e7"
+  "sig": "65c467e18dbbf6e344428b9b1c2b23b9"
  },
  "dwi-dui/marijuana-dwi": {
   "csig": "f389b0e38dc2f98ab65584ea10b0e247",
@@ -804,34 +804,34 @@
   "sig": "8fe9d3c2c4f55e778f1e621feaecd628"
  },
  "felonies": {
-  "csig": "298ba3384b66a292b717e6bc0b3157df",
-  "modified": "2026-11-28",
+  "csig": "6f7d4f4005943a6a069ae9d797a1dec4",
+  "modified": "2026-12-12",
   "published": "2026-11-27",
-  "sig": "df788e87c8aac6bda1833b0f011540bc"
+  "sig": "3d4b3b0727a04aeb025498429beaa533"
  },
  "felonies/first-degree-felony": {
-  "csig": "f64c691c7450e6502a70c9f2738a042d",
-  "modified": "2026-11-28",
+  "csig": "87fb602c8354f484a4b5f0e2d0e11d0a",
+  "modified": "2026-12-12",
   "published": "2026-11-27",
-  "sig": "d627ee5764a9b574ed0daf78ab780cef"
+  "sig": "5f7234c05b003a7f559ce489954c89d2"
  },
  "felonies/second-degree-felony": {
-  "csig": "ad16745e45ab768890ec1effdbc59411",
-  "modified": "2026-11-28",
+  "csig": "33cb047ef5bf95b119e4c694f06933ee",
+  "modified": "2026-12-12",
   "published": "2026-11-27",
-  "sig": "8faeb415659217114355907ef1579e49"
+  "sig": "ebd4b0d0290ba690a3326c812d00633c"
  },
  "felonies/state-jail-felony": {
-  "csig": "33d7e60a803fd02672e06718908bb7c0",
-  "modified": "2026-11-28",
+  "csig": "ad3c1a7a9b639225977d11a2b8704265",
+  "modified": "2026-12-12",
   "published": "2026-11-27",
-  "sig": "aaa4ecae4994419d36f6e1efe86afb3c"
+  "sig": "271ad63c7e601cefb4c44cc0c9777f48"
  },
  "felonies/third-degree-felony": {
-  "csig": "a79c0d05eb325cb81d3a95075905bc52",
-  "modified": "2026-11-28",
+  "csig": "e273dd24a7f695b1485ada7249dff3bc",
+  "modified": "2026-12-12",
   "published": "2026-11-27",
-  "sig": "a6176501a403c02cec20b8081634baf9"
+  "sig": "6399aecd966b16a21b92caaecd527a60"
  },
  "first-time-offenders": {
   "csig": "c8c9e4e2071568839012c3ef945cd060",
@@ -990,28 +990,28 @@
   "sig": "e1484d2ae8471cf9de9daabcb992ef7e"
  },
  "misdemeanors": {
-  "csig": "e95697b348657eedfe7c4701a939900d",
-  "modified": "2026-11-28",
+  "csig": "f74baf6b5f6d4db0d38fd2b40162bd53",
+  "modified": "2026-12-12",
   "published": "2026-11-27",
-  "sig": "7717b49de223439c90ac0ff963766dff"
+  "sig": "d4cb0189d02b5731aa7c95947d3ee000"
  },
  "misdemeanors/class-a-misdemeanor": {
-  "csig": "33d317e4ae2496bf81f43915ceed70ee",
-  "modified": "2026-11-28",
+  "csig": "278a078e4541cd4beb5c8150e0c6ee6b",
+  "modified": "2026-12-12",
   "published": "2026-11-27",
-  "sig": "443f04d37fc08b7f298d6d1a6603144d"
+  "sig": "205b5c727b82cca72504a64a7d54423c"
  },
  "misdemeanors/class-b-misdemeanor": {
-  "csig": "2f6418a8c1a7709e0c10a8c64ebcb978",
-  "modified": "2026-11-28",
+  "csig": "dd1bf025e47344b8ea8ced607f1b5214",
+  "modified": "2026-12-12",
   "published": "2026-11-27",
-  "sig": "ebd6ea6c2c8c0fe79a57edb2f6c79850"
+  "sig": "16ea62861d20f693a471dff11e95eaba"
  },
  "misdemeanors/class-c-misdemeanor": {
-  "csig": "5643fdc3d1309e3db2d49a1c90829165",
-  "modified": "2026-11-28",
+  "csig": "0a90b04df1eb6ea643d98a6114e7366a",
+  "modified": "2026-12-12",
   "published": "2026-11-27",
-  "sig": "496e57e005564f546284a4d886a94884"
+  "sig": "7179174cf553f2332eb3e1190c0bce45"
  },
  "other-practices": {
   "csig": "bedacfa8bf710ea42789e747ba21e32f",
@@ -1026,10 +1026,16 @@
   "sig": "6cbc097f8e4bab34bce6651fb8c0f98b"
  },
  "practice-areas": {
-  "csig": "a614bc0094b801916d6f8d21ea272f7e",
-  "modified": "2026-12-04",
+  "csig": "e248d023e139fc5b94ef621774b1e258",
+  "modified": "2026-12-12",
   "published": "2026-11-27",
-  "sig": "0dd5d379f91a37d9d72a0d50acf178d3"
+  "sig": "d745a490d30cf41c01b94215d777ef29"
+ },
+ "practice-areas/texas-criminal-penalty-chart": {
+  "csig": "ed82b03c1af90e4a30ccaaa705f66656",
+  "modified": "2026-12-12",
+  "published": "2026-12-12",
+  "sig": "0c626ffb80a3bf7fbe6acd337832d21d"
  },
  "privacy-policy": {
   "csig": "ef359fb4d0b177a13379a1d0670fa9fd",
@@ -1044,10 +1050,10 @@
   "sig": "8c265f50122626d922abfc84c25b96ab"
  },
  "resources": {
-  "csig": "96f1e2008ec9b2c2bca7d86b01e18664",
-  "modified": "2026-12-11",
+  "csig": "a9192428309f635335677687afe94e27",
+  "modified": "2026-12-12",
   "published": "2026-11-27",
-  "sig": "0763ffd8cb208a925e7581e2453e03ff"
+  "sig": "03482f16a9fd57500862fb9d30029998"
  },
  "resources/ai-and-the-law": {
   "csig": "e38b612bc15b9a2611d07904b918f8f2",
@@ -1134,16 +1140,16 @@
   "sig": "4aa97783923b09abbaa88dfbeacfc9fe"
  },
  "sex-crimes/indecent-assault": {
-  "csig": "b6afc6e47695e25cce3b51b01e52e4d4",
-  "modified": "2026-11-28",
+  "csig": "5eac759398a9794485b702e5edd11374",
+  "modified": "2026-12-12",
   "published": "2026-11-27",
-  "sig": "5f8ccbd7a84f224d6f61fbd5ebcd8618"
+  "sig": "47e12bfcf9771de92e79eb29799eb3aa"
  },
  "sex-crimes/indecent-exposure": {
-  "csig": "19e3a3c2ed8798bc953c939c8e12c8d3",
-  "modified": "2026-11-28",
+  "csig": "ce936ec5802aac7be1b1624685674a17",
+  "modified": "2026-12-12",
   "published": "2026-11-27",
-  "sig": "a279351062780d968caa85e4d964875b"
+  "sig": "4dc0a61c7d311d800b9596c74cd9ddae"
  },
  "sex-crimes/invasive-visual-recording": {
   "csig": "76ddbd89371277b6f915a1b82b1c37a7",
@@ -1170,10 +1176,10 @@
   "sig": "8d2bae8d60690817603c5c162133dc63"
  },
  "sex-crimes/public-lewdness": {
-  "csig": "a02509e15ed4c965af9cad179e4952d3",
-  "modified": "2026-11-28",
+  "csig": "cd1f1b5d2f0d95e7e19cc29f9893fd10",
+  "modified": "2026-12-12",
   "published": "2026-11-27",
-  "sig": "0586460c50b3a228835292228ed8436c"
+  "sig": "ad0c1ac6546af595b64aba153bc24e37"
  },
  "sex-crimes/sexual-assault": {
   "csig": "43c5705468b75087f466d8d925dd696b",
@@ -1182,10 +1188,10 @@
   "sig": "9e83df5759a53b788bb3565afed944d0"
  },
  "sex-crimes/sexual-assault-of-a-child": {
-  "csig": "67f2f8effb150ab0c95a82bbbd08bb3c",
-  "modified": "2026-11-28",
+  "csig": "d4f64001c43b534482ef092a87216f23",
+  "modified": "2026-12-12",
   "published": "2026-11-27",
-  "sig": "8ca900b816b5916193dff0e57107e30f"
+  "sig": "c476d918c97039ffbcb52e5bbc40adb3"
  },
  "sex-crimes/sexually-oriented-businesses": {
   "csig": "aa8ca0a8d022f71dc5d527f96289775a",
@@ -1254,10 +1260,10 @@
   "sig": "cc11eb0f7cda0f1c68af5e93299df9dd"
  },
  "texas-criminal-process": {
-  "csig": "49c83505572f39038214bab0826c719a",
-  "modified": "2026-11-28",
+  "csig": "ddac790f79f00d0026e3cbccf80373fb",
+  "modified": "2026-12-12",
   "published": "2026-11-27",
-  "sig": "127eaab912e3a7149005bc5c84529a2b"
+  "sig": "f6b9054a9705d968346488a89e137ffe"
  },
  "texas-criminal-process/can-i-record-in-court": {
   "csig": "c3dba0ffb591ee5f70964bb30ab0ad24",
@@ -1332,10 +1338,10 @@
   "sig": "ba28aea206f9fbdd4ecb0020ab431bc3"
  },
  "theft-property-crimes": {
-  "csig": "fc4c861d322e442de6d67a9cce4e0d2e",
-  "modified": "2026-11-28",
+  "csig": "489cec4be3bf1d49432cb2d2173e6d52",
+  "modified": "2026-12-12",
   "published": "2026-11-27",
-  "sig": "4d646cfadecb48c5bc6aa642a71b30fb"
+  "sig": "0fde48d610d59bfeebb561731ce8471f"
  },
  "theft-property-crimes/auto-theft": {
   "csig": "244206e72879c7172315c0e856862c14",
@@ -1560,16 +1566,16 @@
   "sig": "a363c51e391608d487f242bb0446f4d7"
  },
  "violent-crimes/terroristic-threats": {
-  "csig": "1bfbe1b3abdac18320bc02e839953221",
-  "modified": "2026-11-30",
+  "csig": "d4f4d37caf193e6aef204b2498b7b8e4",
+  "modified": "2026-12-12",
   "published": "2026-11-27",
-  "sig": "c9cb89d5724486f62f35252b4ca7e6e2"
+  "sig": "ed16fcaeffa710f38f8e1a915f125397"
  },
  "violent-crimes/unlawful-restraint": {
-  "csig": "9542136d2c638e33c22f17301e402a71",
-  "modified": "2026-11-28",
+  "csig": "b2789c7fe3695d24edd0473a0dc608f0",
+  "modified": "2026-12-12",
   "published": "2026-11-27",
-  "sig": "3155d2fd8db9da5f7451d04cc2642266"
+  "sig": "5be9fdea6c9c2c1cba59b8f2433bc7c3"
  },
  "weapon-firearm-charges": {
   "csig": "fff9b220568cbc8d923673d3ad35364e",
@@ -1626,10 +1632,10 @@
   "sig": "686b373f00781e35c8ef2579db66118c"
  },
  "weapon-firearm-charges/unlawfully-carrying-a-weapon": {
-  "csig": "acaaaa919596d356170cb5b380fd7efc",
-  "modified": "2026-11-28",
+  "csig": "576dc025f775887f42e5a68df748820a",
+  "modified": "2026-12-12",
   "published": "2026-11-27",
-  "sig": "38f5f60499de29113efff3c4f1af054a"
+  "sig": "082dbcc011d76095a9e0cf5cd1d395e5"
  },
  "white-collar-crimes": {
   "csig": "c6f38350897fdb4e6b116e893ddd95d8",

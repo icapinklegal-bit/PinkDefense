@@ -35,10 +35,10 @@ There are two main types of protective orders. A magistrate's order of emergency
 A protective order can remove you from your home, restrict contact with your children, and prohibit you from possessing firearms. Anything you say at the hearing can be used in the criminal case. We represent clients at these hearings to protect both their rights and their criminal defense.
 """),
 S('violation-of-protective-order', 'Violation of a Protective Order', 'Violation of protective order and bond conditions charges in Houston and Fort Bend County.', """
-Violating a protective order or family violence bond condition, such as communicating with the protected person, going near their home or workplace, or possessing a firearm, is a Class A misdemeanor. It becomes a third-degree felony with two prior violations or if the violation involves an assault or stalking.
+Violating a protective order or family violence bond condition, such as communicating with the protected person, going near their home or workplace, or possessing a firearm, is a Class A misdemeanor. Under Penal Code § 25.07, it is a state jail felony when the person violates a post-conviction protective order issued for the victim of the offense, or, since September 1, 2025, violates a covered order while possessing a deadly weapon. It becomes a third-degree felony with two prior violations or if the violation involves an assault or stalking.
 
 Contact initiated by the protected person is still a violation for the restrained person, which surprises many clients. If you have questions about what your order allows, ask us before acting.
-""", [('Violation', 'A'), ('Two prior convictions, or involving assault or stalking', 'F3')]),
+""", [('Violation', 'A'), ('Post-conviction order, or while possessing a deadly weapon (since Sept. 1, 2025)', 'SJF'), ('Two prior convictions, or involving assault or stalking', 'F3')]),
 S('dismissing-a-family-violence-charge', 'Dismissing a Family Violence Charge', 'How family violence charges get dismissed in Houston, even when the complaining witness wants to drop charges.', """
 Only the prosecutor can dismiss a criminal case. A complaining witness cannot "drop the charges," although their wishes and an affidavit of non-prosecution are often considered. In Harris and Fort Bend Counties, prosecutors may try to proceed using 911 recordings, body-camera video, photographs, and officer testimony.
 

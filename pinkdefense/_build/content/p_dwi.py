@@ -42,7 +42,7 @@ We review the legal basis for the stop, the officer's field sobriety testing, th
 ## Estimate Your BAC Range
 Online BAC charts give one number for everyone. The science does not support that. Our free [BAC calculator](/dwi-dui/bac-calculator/) uses the method in the [national forensic toxicology guideline](https://www.nist.gov/system/files/documents/2022/05/02/OSAC%202020-S-0003_Guidelines%20for%20Performing%20Alcohol%20Calculations%20in%20Forensic%20Tox_REGISTRY%20VERSION.pdf) and peer-reviewed body water research to estimate a range based on your sex, age, height, weight, drinks and time.
 {{fig:bac-infographic-link}}
-""", levels=[('First DWI', 'B'), ('First DWI with BAC 0.15 or more', 'A'), ('Second DWI', 'A'), ('Third or more DWI', 'F3')], kind='criminal', schema_extra={'citation': bac.HUB_CITATIONS},
+""", levels=[('First DWI', 'B'), ('First DWI with BAC 0.15 or more', 'A'), ('Second DWI', 'A'), ('DWI in a school crossing zone (since Sept. 1, 2025)', 'SJF'), ('Third or more DWI', 'F3')], kind='criminal', schema_extra={'citation': bac.HUB_CITATIONS},
   faq=[
   ('How long do I have to save my license after a DWI arrest in Texas?', 'You generally have 15 days from the arrest to request an ALR hearing. If you miss it, the suspension starts automatically: 90 days for a failed test or 180 days for a refusal.'),
   ('Can I get a DWI in Texas if my BAC was under 0.08?', 'Yes. Texas Penal Code § 49.01(2) also defines intoxication as losing the normal use of your mental or physical faculties, so prosecutors can pursue a DWI with a result below 0.08 or with no test at all.'),
@@ -189,16 +189,16 @@ These arrests often bring a report to the Department of Family and Protective Se
 """, levels=[('DWI with child under 15', 'SJF')]),
 
 S('intoxication-assault', 'Intoxication Assault', 'Intoxication assault charges in Houston and Fort Bend County: third-degree felony penalties, causation defenses and accident reconstruction.', """
-Intoxication assault under Penal Code § 49.07 is causing serious bodily injury to another person by accident or mistake while intoxicated in a vehicle, boat, or aircraft, or while operating an amusement ride. It is a third-degree felony, and the penalty increases when the injured person is a peace officer, firefighter, or emergency medical worker on duty or when the injury causes a traumatic brain injury leading to a persistent vegetative state.
+Intoxication assault under Penal Code § 49.07 is causing serious bodily injury to another person by accident or mistake while intoxicated in a vehicle, boat, or aircraft, or while operating an amusement ride. It is a third-degree felony. Under Penal Code § 49.09, it becomes a second-degree felony when the injured person is an on-duty firefighter or emergency medical worker, or when the injury is a traumatic brain injury that leaves the person in a persistent vegetative state. It is a first-degree felony when the injured person is an on-duty peace officer or judge.
 
 "Serious bodily injury" is a legal term meaning a substantial risk of death, serious permanent disfigurement, or protracted loss or impairment of a bodily function. Many injuries do not meet that definition. The State must also prove the intoxication caused the injury. We hire accident reconstruction experts, obtain vehicle data, and review medical records closely.
-""", levels=[('Intoxication assault', 'F3'), ('Victim is first responder, or TBI resulting in vegetative state', 'F2')]),
+""", levels=[('Intoxication assault', 'F3'), ('On-duty firefighter or EMS victim, or brain injury causing a persistent vegetative state', 'F2'), ('On-duty peace officer or judge victim', 'F1')]),
 
 S('dui-manslaughter', 'Intoxication Manslaughter', 'Intoxication manslaughter defense in Houston and Fort Bend County: second-degree felony penalties, causation and blood evidence.', """
-When a death results from a crash involving an intoxicated driver, the charge is intoxication manslaughter under Penal Code § 49.08, a second-degree felony punishable by two to twenty years in prison. It becomes a first-degree felony if the person who died was an on-duty peace officer, firefighter, or emergency medical worker.
+When a death results from a crash involving an intoxicated driver, the charge is intoxication manslaughter under Penal Code § 49.08, a second-degree felony punishable by two to twenty years in prison. It becomes a first-degree felony under Penal Code § 49.09 if the person who died was an on-duty peace officer, judge, firefighter, or emergency medical worker. Two 2025 amendments, effective September 1, 2025, also make it a first-degree felony when the crash kills two or more people or when the driver has a prior DWI-type conviction. The two amendments were passed as separate versions of the same subsection, so the exact wording that applies should be checked for each case.
 
 These cases are emotional and heavily investigated. The strongest defenses often involve causation: whether another driver's conduct, road conditions, or the deceased person's actions actually caused the collision. We retain reconstruction and toxicology experts early. Pink Law Enterprise attorneys have obtained a four-year sentence in an intoxication manslaughter case where the State sought fifteen.
-""", levels=[('Intoxication manslaughter', 'F2'), ('Victim was an on-duty first responder', 'F1')]),
+""", levels=[('Intoxication manslaughter', 'F2'), ('On-duty peace officer, judge, firefighter or EMS victim', 'F1'), ('Two or more deaths, or a prior DWI-type conviction (2025 amendments)', 'F1')]),
 
 S('administrative-license-revocation-hearing', 'ALR Hearings', 'How to save your driver license after a Houston DWI arrest: the 15-day ALR deadline, suspension lengths and hearing strategy.', """
 After a DWI arrest where you refused or failed a breath or blood test, DPS will suspend your license unless you request an Administrative License Revocation hearing within **15 days** of receiving notice. The hearing is held before an administrative law judge with the State Office of Administrative Hearings.
@@ -261,7 +261,7 @@ DWI penalties in Texas depend on prior convictions, the alcohol concentration, a
 - **Ignition interlock:** required in many repeat and high-BAC cases.
 - **Classes and community service:** DWI education, a victim impact panel, and community service hours.
 - **Insurance:** SR-22 filing and higher premiums.
-""", levels=[('First DWI', 'B'), ('Open container, first DWI', 'B'), ('BAC 0.15 or more', 'A'), ('Second DWI', 'A'), ('Child passenger under 15', 'SJF'), ('Third DWI / Intoxication assault', 'F3'), ('Intoxication manslaughter', 'F2')]),
+""", levels=[('First DWI', 'B'), ('Open container, first DWI', 'B'), ('BAC 0.15 or more', 'A'), ('Second DWI', 'A'), ('Child passenger under 15', 'SJF'), ('In a school crossing zone (since Sept. 1, 2025)', 'SJF'), ('Third DWI / Intoxication assault', 'F3'), ('Intoxication manslaughter', 'F2')]),
 
 S('cost-of-a-dwi', 'The Cost of a DWI', 'What a DWI really costs in Houston: bond, fines, state traffic fines, interlock, insurance and legal fees.', """
 The financial impact of a DWI reaches far beyond the court fine. Typical costs include bond, towing and impound fees, fines and court costs, the state traffic fine of $3,000 to $6,000 after conviction, ignition interlock installation and monthly monitoring, DWI education classes, higher insurance premiums with an SR-22 filing, and time away from work for court settings.
