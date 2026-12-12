@@ -3,6 +3,291 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/dwi-dui/dwi-deferred-adjudication",
+      "destination": "/dwi-dui/dwi-probation/",
+      "permanent": true
+    },
+    {
+      "source": "/dwi-dui/dwi-pre-trial-diversion-program",
+      "destination": "/dwi-dui/dwi-probation/",
+      "permanent": true
+    },
+    {
+      "source": "/dwi-dui/dwi-court-program",
+      "destination": "/dwi-dui/dwi-probation/",
+      "permanent": true
+    },
+    {
+      "source": "/dwi-dui/obstruction-of-a-highway",
+      "destination": "/dwi-dui/dwi-reduction-and-dismissal/",
+      "permanent": true
+    },
+    {
+      "source": "/dwi-dui/misdemeanor-dwi-process",
+      "destination": "/dwi-dui/dwi-process/",
+      "permanent": true
+    },
+    {
+      "source": "/dwi-dui/houston-police-department",
+      "destination": "/dwi-dui/dwi-process/",
+      "permanent": true
+    },
+    {
+      "source": "/dwi-dui/third-or-subsequent-dwi",
+      "destination": "/dwi-dui/felony-dwi/",
+      "permanent": true
+    },
+    {
+      "source": "/dwi-dui/marijuana-dwi",
+      "destination": "/dwi-dui/drug-related-dwi/",
+      "permanent": true
+    },
+    {
+      "source": "/dwi-dui/prescription-dwi",
+      "destination": "/dwi-dui/drug-related-dwi/",
+      "permanent": true
+    },
+    {
+      "source": "/dwi-dui/scram-and-alcohol-monitoring",
+      "destination": "/dwi-dui/ignition-interlock-devices/",
+      "permanent": true
+    },
+    {
+      "source": "/dwi-dui/sealing-dwi-records",
+      "destination": "/dwi-dui/expunging-dwi-records/",
+      "permanent": true
+    },
+    {
+      "source": "/dwi-dui/professional-licenses/nursing-license-revocation",
+      "destination": "/dwi-dui/professional-licenses/",
+      "permanent": true
+    },
+    {
+      "source": "/dwi-dui/professional-licenses/medical-license-revocation",
+      "destination": "/dwi-dui/professional-licenses/",
+      "permanent": true
+    },
+    {
+      "source": "/dwi-dui/professional-licenses/teaching-certification-revocation",
+      "destination": "/dwi-dui/professional-licenses/",
+      "permanent": true
+    },
+    {
+      "source": "/dwi-dui/professional-licenses/pilot-license-revocation",
+      "destination": "/dwi-dui/professional-licenses/",
+      "permanent": true
+    },
+    {
+      "source": "/dwi-dui/professional-licenses/active-military-members-charged-with-dwi",
+      "destination": "/dwi-dui/professional-licenses/",
+      "permanent": true
+    },
+    {
+      "source": "/dwi-dui/dwi-terms",
+      "destination": "/dwi-dui/dwi-faq/",
+      "permanent": true
+    },
+    {
+      "source": "/drug-charges/texas-penalty-groups",
+      "destination": "/drug-charges/possession-of-a-controlled-substance/",
+      "permanent": true
+    },
+    {
+      "source": "/drug-charges/state-jail-felony-drug-charges",
+      "destination": "/drug-charges/possession-of-a-controlled-substance/",
+      "permanent": true
+    },
+    {
+      "source": "/drug-charges/drug-trafficking",
+      "destination": "/drug-charges/possession-with-intent-to-distribute/",
+      "permanent": true
+    },
+    {
+      "source": "/drug-charges/diversion-of-controlled-substance",
+      "destination": "/drug-charges/prescription-drug-fraud/",
+      "permanent": true
+    },
+    {
+      "source": "/marijuana-defense/cite-and-release",
+      "destination": "/marijuana-defense/possession-of-marijuana/",
+      "permanent": true
+    },
+    {
+      "source": "/violent-crimes/assault-by-contact",
+      "destination": "/violent-crimes/assault-causing-bodily-injury/",
+      "permanent": true
+    },
+    {
+      "source": "/violent-crimes/cyberstalking",
+      "destination": "/violent-crimes/stalking/",
+      "permanent": true
+    },
+    {
+      "source": "/violent-crimes/unlawful-restraint",
+      "destination": "/violent-crimes/kidnapping/",
+      "permanent": true
+    },
+    {
+      "source": "/weapon-firearm-charges/firearm-possession-at-a-bar-or-alcohol-establishment",
+      "destination": "/weapon-firearm-charges/places-weapons-are-prohibited/",
+      "permanent": true
+    },
+    {
+      "source": "/domestic-family-violence/dismissing-a-family-violence-charge",
+      "destination": "/domestic-family-violence/assault-family-violence/",
+      "permanent": true
+    },
+    {
+      "source": "/domestic-family-violence/domestic-violence-faqs",
+      "destination": "/domestic-family-violence/assault-family-violence/",
+      "permanent": true
+    },
+    {
+      "source": "/domestic-family-violence/expunging-domestic-violence",
+      "destination": "/domestic-family-violence/assault-family-violence/",
+      "permanent": true
+    },
+    {
+      "source": "/domestic-family-violence/elder-neglect",
+      "destination": "/domestic-family-violence/injury-to-elderly-or-disabled-individual/",
+      "permanent": true
+    },
+    {
+      "source": "/sex-crimes/statutory-rape",
+      "destination": "/sex-crimes/sexual-assault-of-a-child/",
+      "permanent": true
+    },
+    {
+      "source": "/sex-crimes/promotion-of-child-pornography",
+      "destination": "/sex-crimes/child-pornography/",
+      "permanent": true
+    },
+    {
+      "source": "/theft-property-crimes/self-checkout-theft",
+      "destination": "/theft-property-crimes/shoplifting/",
+      "permanent": true
+    },
+    {
+      "source": "/theft-property-crimes/cite-and-release-theft-tickets",
+      "destination": "/theft-property-crimes/shoplifting/",
+      "permanent": true
+    },
+    {
+      "source": "/theft-property-crimes/fraud-forgery/embezzlement",
+      "destination": "/theft-property-crimes/employee-theft/",
+      "permanent": true
+    },
+    {
+      "source": "/federal-crimes/federal-fraud",
+      "destination": "/white-collar-crimes/",
+      "permanent": true
+    },
+    {
+      "source": "/serious-traffic-offenses/failing-to-stop/injury-or-death",
+      "destination": "/serious-traffic-offenses/failing-to-stop/",
+      "permanent": true
+    },
+    {
+      "source": "/serious-traffic-offenses/motor-vehicle-accidents-involving-injury",
+      "destination": "/serious-traffic-offenses/failing-to-stop/",
+      "permanent": true
+    },
+    {
+      "source": "/arrests/fleeing-or-eluding",
+      "destination": "/arrests/evading-arrest-or-detention/",
+      "permanent": true
+    },
+    {
+      "source": "/student-defense/note-to-parents",
+      "destination": "/student-defense/",
+      "permanent": true
+    },
+    {
+      "source": "/expunctions-record-sealing/expunction-process",
+      "destination": "/expunctions-record-sealing/",
+      "permanent": true
+    },
+    {
+      "source": "/expunctions-record-sealing/expunction-and-record-sealing-faqs",
+      "destination": "/expunctions-record-sealing/",
+      "permanent": true
+    },
+    {
+      "source": "/expunctions-record-sealing/expunctions-after-a-pretrial-diversion-program",
+      "destination": "/expunctions-record-sealing/",
+      "permanent": true
+    },
+    {
+      "source": "/expunctions-record-sealing/expunction-vs-nondisclosure",
+      "destination": "/expunctions-record-sealing/",
+      "permanent": true
+    },
+    {
+      "source": "/jail-release/loved-one-in-jail",
+      "destination": "/jail-release/",
+      "permanent": true
+    },
+    {
+      "source": "/jail-release/personal-recognizance-bond",
+      "destination": "/jail-release/",
+      "permanent": true
+    },
+    {
+      "source": "/jail-release/conditions-of-bond",
+      "destination": "/jail-release/",
+      "permanent": true
+    },
+    {
+      "source": "/texas-criminal-process/warrants/clearing-warrants",
+      "destination": "/texas-criminal-process/warrants/",
+      "permanent": true
+    },
+    {
+      "source": "/texas-criminal-process/walk-through-arrests",
+      "destination": "/texas-criminal-process/warrants/",
+      "permanent": true
+    },
+    {
+      "source": "/texas-criminal-process/early-termination-of-deferred-adjudication",
+      "destination": "/texas-criminal-process/early-termination-of-probation/",
+      "permanent": true
+    },
+    {
+      "source": "/misdemeanors/class-a-misdemeanor",
+      "destination": "/misdemeanors/",
+      "permanent": true
+    },
+    {
+      "source": "/misdemeanors/class-b-misdemeanor",
+      "destination": "/misdemeanors/",
+      "permanent": true
+    },
+    {
+      "source": "/misdemeanors/class-c-misdemeanor",
+      "destination": "/misdemeanors/",
+      "permanent": true
+    },
+    {
+      "source": "/felonies/state-jail-felony",
+      "destination": "/felonies/",
+      "permanent": true
+    },
+    {
+      "source": "/felonies/third-degree-felony",
+      "destination": "/felonies/",
+      "permanent": true
+    },
+    {
+      "source": "/felonies/second-degree-felony",
+      "destination": "/felonies/",
+      "permanent": true
+    },
+    {
+      "source": "/felonies/first-degree-felony",
+      "destination": "/felonies/",
+      "permanent": true
+    },
+    {
       "source": "/why-us",
       "destination": "/",
       "permanent": true
@@ -134,7 +419,7 @@
     },
     {
       "source": "/dwi-dui/austin-police-department",
-      "destination": "/dwi-dui/houston-police-department/",
+      "destination": "/dwi-dui/dwi-process/",
       "permanent": true
     },
     {
@@ -149,7 +434,7 @@
     },
     {
       "source": "/dwi-dui/ignitioninterlock-scramdevice-portablealcoholmonitor",
-      "destination": "/dwi-dui/scram-and-alcohol-monitoring/",
+      "destination": "/dwi-dui/ignition-interlock-devices/",
       "permanent": true
     },
     {

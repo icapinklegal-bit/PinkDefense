@@ -16,16 +16,22 @@ Some traffic cases are far more than tickets. Leaving the scene of a crash, evad
 
 Houston's roads, from the Southwest Freeway to the Grand Parkway, see heavy enforcement by HPD, the Harris County Sheriff's Office, constables, Fort Bend County deputies, and DPS. We obtain dash-camera and body-camera footage, crash reports, and vehicle data to build a defense.
 """),
-T('failing-to-stop', 'Failure to Stop and Render Aid', 'Failure to stop and render aid (hit and run) charges in Houston and Fort Bend County.', """
-A driver involved in a crash that results in injury or death must stop, return to the scene, give their information, and render reasonable assistance. Failing to do so is a felony under Transportation Code § 550.021, with the most serious penalties when a death results.
+T('failing-to-stop', 'Failure to Stop and Render Aid', 'Failure to stop and render aid (hit and run with injury or death) charges in Houston and Fort Bend County: felony penalties, what the State must prove, and defenses.', """
+A driver involved in a crash that results in injury or death must stop, return to the scene, give their information, and render reasonable assistance. Failing to do so is a felony under Transportation Code § 550.021, with the most serious penalties when a death results. Crashes that damage only property are covered separately; see [leaving the scene and striking an unattended vehicle](/serious-traffic-offenses/accidents-involving-vehicles/).
 
+## What the State Must Prove
 The State must prove the driver knew a crash occurred and knew or should have known someone was injured. Darkness, weather, panic, and fear for one's own safety are relevant to that question.
-""", hub=True, hub_label='Related Topics'),
-T('failing-to-stop/injury-or-death', 'Leaving the Scene: Injury or Death', 'Felony leaving the scene of an accident involving injury or death in Texas.', """
+
+## Leaving the Scene of a Crash With Injury or Death
 When a crash causes serious bodily injury or death and a driver leaves, prosecutors pursue felony charges and often seek prison time. These cases also bring civil liability, and the person may face separate intoxication or manslaughter charges.
 
 We reconstruct the timeline and investigate what the driver actually perceived. In some cases, the driver did stop or return, or the information given satisfied the statute.
-"""),
+
+## After a Serious Crash, Talk to a Lawyer First
+A crash that injures someone can lead to criminal charges ranging from failure to stop and render aid, to [intoxication assault](/dwi-dui/intoxication-assault/), to [manslaughter](/violent-crimes/manslaughter/), depending on the facts. It also creates civil liability.
+
+If you were involved in a serious crash, speak with a lawyer before giving a recorded statement to police or an insurance company. We coordinate the criminal defense with the insurance and civil issues.
+""", h1='Houston Failure to Stop and Render Aid Lawyer'),
 T('accidents-involving-vehicles', 'Leaving the Scene & Striking an Unattended Vehicle', 'Leaving the scene of a crash with property damage in Texas: attended vehicles, unattended vehicles, fixtures and landscaping, penalties and defenses.', """
 When a crash damages only an attended vehicle, the driver must stop and exchange information. Failing to do so is a Class C misdemeanor if the damage is under $200 and a Class B misdemeanor if it is $200 or more.
 
@@ -38,11 +44,6 @@ Drivers who damage fixtures, signs, fences, or landscaping on or near a highway 
 ## Common Defense Issues
 Disputes over the amount of damage, whether the driver knew contact occurred, and whether information was exchanged are common defense issues.
 """, [('Damage under $200', 'C'), ('Damage $200 or more', 'B')]),
-T('motor-vehicle-accidents-involving-injury', 'Crashes Involving Injury', 'Criminal exposure after a car crash involving injury in Houston.', """
-A crash that injures someone can lead to criminal charges ranging from failure to stop and render aid, to intoxication assault, to manslaughter, depending on the facts. It also creates civil liability.
-
-If you were involved in a serious crash, speak with a lawyer before giving a recorded statement to police or an insurance company. We coordinate the criminal defense with the insurance and civil issues.
-"""),
 T('racing', 'Street Racing', 'Street racing and takeover charges in Houston and Fort Bend County: misdemeanor and felony penalties, vehicle seizure, and the defenses that matter.', """
 Racing on a highway, including drag races, speed competitions, and "takeovers," is a Class B misdemeanor. It becomes a Class A misdemeanor with a prior conviction or open container, a state jail or third-degree felony if someone is injured, and a second-degree felony if someone dies. Vehicles can be seized in some cases.
 
@@ -112,19 +113,19 @@ When police violate these rules, Article 38.23 of the Code of Criminal Procedure
 AR('resisting-arrest', 'Resisting Arrest', 'Resisting arrest, search or transport charges in Houston and Fort Bend County.', """
 Intentionally preventing or obstructing a peace officer from making an arrest, search, or transport by using force against the officer is a Class A misdemeanor, and a third-degree felony if a deadly weapon is used. It is not a defense that the arrest itself was unlawful, but pulling away or going limp may not amount to force against the officer.
 """, [('Resisting arrest', 'A'), ('Using a deadly weapon', 'F3')]),
-AR('evading-arrest-or-detention', 'Evading Arrest or Detention', 'Evading arrest in Texas, on foot or in a vehicle: misdemeanor and felony penalties, what the State must prove, and the defenses that work.', """
-Intentionally fleeing from a person you know is a peace officer attempting a lawful arrest or detention is a Class A misdemeanor when on foot. Fleeing in a vehicle is a felony.
+AR('evading-arrest-or-detention', 'Evading Arrest or Detention', 'Evading arrest in Texas, on foot or in a vehicle, and fleeing a police officer under the Transportation Code: penalties, what the State must prove, and defenses.', """
+Intentionally fleeing from a person you know is a peace officer attempting a lawful arrest or detention is a Class A misdemeanor when on foot. Fleeing in a vehicle is a felony. A driver who wilfully fails to stop for a police signal can instead be charged with fleeing or attempting to elude a police officer, a Class B misdemeanor under the Transportation Code.
 
-If the officer had no lawful basis to detain you, the State cannot prove this offense. Knowledge that the person was an officer is also required.
+If the officer had no lawful basis to detain you, the State cannot prove evading. Knowledge that the person was an officer is also required.
 
 ## Evading Arrest in a Vehicle
 Intentionally fleeing in a vehicle from a person you know is a peace officer attempting a lawful arrest or detention is a felony in Texas, and the penalty increases with prior convictions or if someone is seriously injured or killed.
 
 The State must prove you knew an officer was trying to stop you and that the attempted detention was lawful. Delayed pull-overs to find a safe location are not evading.
-""", [('Evading on foot', 'A')]),
-AR('fleeing-or-eluding', 'Fleeing a Police Officer', 'Fleeing or attempting to elude a police officer under the Texas Transportation Code.', """
+
+## Fleeing or Eluding a Police Officer
 Fleeing or attempting to elude a police officer under Transportation Code § 545.421 involves wilfully failing to stop a vehicle when given a visual or audible signal by a uniformed officer in a marked vehicle. It is generally a Class B misdemeanor, separate from felony evading arrest in a vehicle.
-""", [('Fleeing or eluding', 'B')]),
+""", [('Fleeing or eluding (Transportation Code)', 'B'), ('Evading on foot', 'A')], h1='Houston Evading Arrest Lawyer'),
 AR('failure-to-identify', 'Failure to Identify', 'Failure to identify and giving false information to police in Texas.', """
 In Texas, a pedestrian who is only detained, and not arrested, generally does not have to give an officer their name. [Penal Code § 38.02](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=PE&Value=38.02) makes failure to identify a crime in these situations:
 
@@ -143,21 +144,21 @@ We can often handle out-of-town cases with minimal travel for the client. See [O
 """),
 
 # ---------------- Student ----------------
-P('student-defense', 'Student Defense', 'Criminal defense for college students in Houston: UH, TSU, Rice, HCC and campus disciplinary proceedings.', hub=True,
+P('student-defense', 'Student Defense', 'Criminal defense for college students in Houston: UH, TSU, Rice, HCC, campus disciplinary proceedings, and guidance for parents.', hub=True,
   h1='Houston Student Defense Lawyer', hub_label='Student Defense Topics', body="""
 Houston is home to the University of Houston, Texas Southern University, Rice University, Houston Community College, the University of St. Thomas, Houston Christian University, and many other schools, and Fort Bend County families send students across the state. A criminal case can threaten a student's enrollment, scholarships, financial aid, campus housing, and future licensing.
 
 Many students are eligible for diversion and expunction, which allows them to move forward with a clean record. We also guide students and families through campus conduct processes.
+
+## A Note to Parents
+A call that your child has been arrested is frightening. The most important first steps are to help them stay silent about the facts, avoid social media, and get a lawyer involved quickly.
+
+Our attorney-client relationship is with the student, even when parents pay the fee, but with the student's permission we keep families informed and involved.
 """),
 ST('university-disciplinary-hearings', 'University Disciplinary Hearings', 'Student conduct hearings at Houston-area universities: protecting your enrollment and your criminal case.', """
 Universities run their own conduct processes for alleged violations of student codes, often at the same time as a criminal case. Statements made in a campus hearing can be used by prosecutors.
 
 We help students prepare, review the evidence, and coordinate the school process with the criminal defense so that one does not damage the other.
-"""),
-ST('note-to-parents', 'A Note to Parents', 'Guidance for parents of a student arrested in Houston or Fort Bend County.', """
-A call that your child has been arrested is frightening. The most important first steps are to help them stay silent about the facts, avoid social media, and get a lawyer involved quickly.
-
-Our attorney-client relationship is with the student, even when parents pay the fee, but with the student's permission we keep families informed and involved.
 """),
 ST('hazing', 'Hazing', 'Hazing charges under the Texas Education Code: penalties for students and organizations.', """
 Texas criminalizes hazing under [Education Code § 37.152](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=ED&Value=37.152), including participating in, encouraging, or failing to report hazing. Penalties range from a Class B misdemeanor to a state jail felony when hazing causes death. Organizations can also be prosecuted.
@@ -171,9 +172,14 @@ Context and intent matter. Jokes and misunderstandings are frequently treated as
 """, [('False alarm or report', 'A'), ('Involving a school or public facility', 'SJF')]),
 
 # ---------------- Expunctions ----------------
-P('expunctions-record-sealing', 'Expunctions & Record Sealing', 'Houston and Fort Bend County expunction and nondisclosure lawyer: clear or seal Texas arrest records.', hub=True,
+P('expunctions-record-sealing', 'Expunctions & Record Sealing', 'Houston and Fort Bend County expunction and nondisclosure lawyer: who qualifies, the expunction process, expunction after pretrial diversion, and FAQs.', hub=True,
   h1='Houston Expunction & Record Sealing Lawyer', hub_label='Record Clearing Topics', body="""
 An old arrest can show up on background checks for jobs, apartments, and professional licenses long after the case ended. Texas offers two remedies: expunction, which destroys records and allows you to deny the arrest in most situations, and an order of nondisclosure, which seals records from most of the public.
+
+## Expunction vs. Nondisclosure
+An expunction treats the arrest as though it never happened. Records are destroyed, and you may generally deny the arrest and charge. A nondisclosure order seals records from the public, but law enforcement, courts, and certain licensing agencies can still see them, and you may need to disclose the matter in some applications.
+
+Eligibility differs. Expunction generally requires that the case not result in a conviction or deferred adjudication (other than Class C). Nondisclosure is available after many deferred adjudications and some convictions. See [Order of Nondisclosure](/expunctions-record-sealing/order-of-nondisclosure/) for each path and waiting period.
 
 ## Who May Qualify for Expunction
 - Cases that were dismissed, subject to certain conditions.
@@ -184,11 +190,16 @@ An old arrest can show up on background checks for jobs, apartments, and profess
 
 ## Who May Qualify for Nondisclosure
 - Many people who completed deferred adjudication. See [Order of Nondisclosure](/expunctions-record-sealing/order-of-nondisclosure/).
-- Certain first-time misdemeanor convictions, including some first DWIs.
+- Certain first-time misdemeanor convictions, including some first DWIs. See [expunging or sealing a DWI](/dwi-dui/expunging-dwi-records/).
 
 Some offenses, including family violence and many sex offenses, are excluded. We review your complete history and handle filings in Harris County, Fort Bend County, and other Texas counties.
-"""),
-EX('expunction-process', 'The Expunction Process', 'How the Texas expunction process works in Harris and Fort Bend County.', """
+
+## Expunction After Pretrial Diversion
+Completing a pretrial diversion or intervention program usually makes the arrest eligible for expunction, often without waiting for the statute of limitations to run. Many people never take this final step, leaving the arrest visible on background checks.
+
+If you completed a program in Harris or Fort Bend County, we can confirm eligibility and handle the filing.
+
+## The Expunction Process
 1. We obtain your criminal history and court records to confirm eligibility and waiting periods.
 2. We prepare a verified petition listing every agency that holds records of the arrest.
 3. The petition is filed in district court and served on the agencies.
@@ -196,17 +207,12 @@ EX('expunction-process', 'The Expunction Process', 'How the Texas expunction pro
 5. The judge signs the order, and agencies must return or destroy the records.
 
 The process usually takes several months. We follow up to confirm compliance by private background-check companies as well.
-"""),
-EX('expunction-vs-nondisclosure', 'Expunction vs. Nondisclosure', 'The difference between expunction and nondisclosure in Texas.', """
-An expunction treats the arrest as though it never happened. Records are destroyed, and you may generally deny the arrest and charge. A nondisclosure order seals records from the public, but law enforcement, courts, and certain licensing agencies can still see them, and you may need to disclose the matter in some applications.
-
-Eligibility differs. Expunction generally requires that the case not result in a conviction or deferred adjudication (other than Class C). Nondisclosure is available after many deferred adjudications and some convictions. See [Order of Nondisclosure](/expunctions-record-sealing/order-of-nondisclosure/) for each path and waiting period.
-"""),
-EX('expunctions-after-a-pretrial-diversion-program', 'Expunction After Pretrial Diversion', 'Expunging your record after completing pretrial intervention in Harris or Fort Bend County.', """
-Completing a pretrial diversion or intervention program usually makes the arrest eligible for expunction, often without waiting for the statute of limitations to run. Many people never take this final step, leaving the arrest visible on background checks.
-
-If you completed a program in Harris or Fort Bend County, we can confirm eligibility and handle the filing.
-"""),
+""", faq=[
+  ('How long does an expunction take?', 'Typically several months from filing to signed order, plus time for agencies to comply.'),
+  ('Can I expunge a conviction?', 'Generally no, except in limited situations such as a pardon, actual innocence, or certain older unlawful carrying convictions.'),
+  ('Do I have to wait to expunge a dismissed case?', 'Often yes. Waiting periods depend on the offense level and whether the case was dismissed for certain reasons. Some dismissals allow immediate filing.'),
+  ('Will an expunction remove my mugshot from websites?', 'An expunction order binds government agencies and certain parties served. Private websites can be more difficult, but an order is a strong tool for removal requests.'),
+]),
 ND,
 EX('expunging-unlawful-carry-of-a-firearm', 'Expunging Unlawful Carrying Convictions', 'Expunction for older unlawful carrying of a weapon convictions after Texas permitless carry.', """
 After Texas adopted permitless carry in 2021, the Legislature created a path for some people convicted of unlawfully carrying a handgun under the old law to seek expunction, when their conduct would no longer be an offense. Eligibility depends on the facts of the original case.
@@ -218,41 +224,32 @@ Law, medical, nursing, and many graduate programs ask about arrests and charges,
 
 An expunction can allow you to answer differently in many settings. We advise clients on what their record shows and how to approach disclosure questions accurately.
 """),
-EX('expunction-and-record-sealing-faqs', 'Expunction FAQ', 'Frequently asked questions about expunctions and nondisclosure in Texas.', """
-Answers to common questions about clearing a Texas record.
-""", faq=[
-  ('How long does an expunction take?', 'Typically several months from filing to signed order, plus time for agencies to comply.'),
-  ('Can I expunge a conviction?', 'Generally no, except in limited situations such as a pardon, actual innocence, or certain older unlawful carrying convictions.'),
-  ('Do I have to wait to expunge a dismissed case?', 'Often yes. Waiting periods depend on the offense level and whether the case was dismissed for certain reasons. Some dismissals allow immediate filing.'),
-  ('Will an expunction remove my mugshot from websites?', 'An expunction order binds government agencies and certain parties served. Private websites can be more difficult, but an order is a strong tool for removal requests.'),
-]),
-
 # ---------------- Jail release ----------------
-P('jail-release', 'Jail Release & Bond', 'Getting out of jail in Houston and Fort Bend County: bond hearings, PR bonds and bond conditions.', hub=True,
+P('jail-release', 'Jail Release & Bond', 'Getting someone out of jail in Houston and Fort Bend County: what to do first, bond hearings, PR bonds, bond conditions, and bond reductions.', hub=True,
   h1='Jail Release & Bond in Houston & Fort Bend County', hub_label='Jail Release Topics', body="""
-After an arrest in Harris County, people are generally taken to the Joint Processing Center downtown and appear before a magistrate, often by video, who sets bail and conditions. In Fort Bend County, people are booked into the county jail in Richmond and see a magistrate there.
+After an arrest in Harris County, people are generally taken to the Joint Processing Center downtown and appear before a magistrate, often by video, who sets bail and conditions. In Fort Bend County, people are booked into the county jail in Richmond and see a magistrate there. A lawyer can present employment, family, and residence information to support a lower bond or better conditions.
 
-Texas law requires bail to be sufficient to ensure appearance but not to be used as an instrument of oppression. Recent bail-reform legislation restricts personal bonds for some violent offenses and requires certain information to be considered. A lawyer can present employment, family, and residence information to support a lower bond or better conditions.
-"""),
-JR('loved-one-in-jail', 'A Loved One in Jail', 'What to do when a family member is arrested in Houston or Fort Bend County.', """
+## What to Do When a Loved One Is in Jail
 1. Find out where they are held and their booking or SPN number.
 2. Learn the charges and bond amount.
 3. Remind them not to discuss the case on jail phones, which are recorded.
 4. Call a lawyer who can contact the jail, check the bond, and seek a reduction if needed.
 
 We can explain the options between cash bond, surety bond through a bondsman, and attorney bonds, and help get your loved one home as soon as possible.
-"""),
-JR('personal-recognizance-bond', 'Personal Recognizance Bonds', 'Personal recognizance (PR) bonds in Harris and Fort Bend County.', """
+
+## How Bail Is Set in Texas
+Texas law requires bail to be sufficient to ensure appearance but not to be used as an instrument of oppression. Recent bail-reform legislation restricts personal bonds for some violent offenses and requires certain information to be considered.
+
+## Personal Recognizance (PR) Bonds
 A personal bond, often called a PR bond, releases a person on their promise to appear, without paying the full bail amount up front. Eligibility depends on the offense, criminal history, and local practice. Texas law now bars personal bonds for some violent offenses.
 
 When a PR bond is denied, we can request a bond reduction hearing and present information that supports release.
-"""),
-JR('conditions-of-bond', 'Bond Conditions', 'Common bond conditions in Texas: no contact, interlock, GPS and drug testing.', """
+
+## Common Bond Conditions
 Courts commonly impose conditions such as no contact with the complaining witness, staying away from certain places, ignition interlocks, alcohol monitoring, GPS, drug testing, and curfews. Violating a condition can lead to arrest and revocation of the bond.
 
 If a condition is unreasonable or no longer necessary, we can ask the court to modify it.
 """),
-
 # ---------------- Texas criminal process ----------------
 P('texas-criminal-process', 'The Texas Criminal Process', 'How a criminal case works in Harris and Fort Bend County, from arrest to trial and beyond.', hub=True,
   h1='The Texas Criminal Process', hub_label='Process Topics', body="""
@@ -273,14 +270,18 @@ Deferred adjudication is a form of community supervision in which the judge defe
 
 The risk is that if you violate conditions, the judge can find you guilty and sentence you anywhere within the full range of punishment. We weigh those trade-offs carefully with every client.
 """),
-TP('early-termination-of-probation', 'Early Termination of Probation', 'How to get off probation early in Harris and Fort Bend County.', """
-Judges can discharge a person from community supervision early, often after one-third or two years of the term, whichever is less, if the person has complied with conditions and paid what is owed. Some offenses are excluded. Early termination of regular probation can lead to a "judicial clemency" order releasing many penalties.
+TP('early-termination-of-probation', 'Early Termination of Probation', 'How to get off probation or deferred adjudication early in Harris and Fort Bend County: eligibility, judicial clemency, and the motion process.', """
+Judges can discharge a person from community supervision early, often after one-third or two years of the term, whichever is less, if the person has complied with conditions and paid what is owed. Judges may also dismiss a deferred adjudication case early when the person has complied with conditions. Some offenses are excluded.
 
-We prepare motions that show the court your progress and the reasons early discharge is appropriate.
-"""),
-TP('early-termination-of-deferred-adjudication', 'Early Termination of Deferred Adjudication', 'Early termination of deferred adjudication in Texas.', """
-Judges may dismiss a deferred adjudication case early when the person has complied with conditions. Early dismissal can speed eligibility for nondisclosure and remove restrictions sooner. We present compliance records, employment, and other accomplishments in support.
-"""),
+## Early Termination of Regular Probation
+Early termination of regular probation can lead to a "judicial clemency" order releasing many penalties.
+
+## Early Termination of Deferred Adjudication
+Early dismissal of a deferred adjudication case can speed eligibility for [nondisclosure](/expunctions-record-sealing/order-of-nondisclosure/) and remove restrictions sooner.
+
+## How We Ask for Early Release
+We prepare motions that show the court your progress and the reasons early discharge is appropriate, and we present compliance records, employment, and other accomplishments in support.
+""", h1='Early Termination of Probation or Deferred Adjudication'),
 TP('failure-to-appear', 'Failure to Appear & Bail Jumping', 'Bail jumping and failure to appear charges in Houston and Fort Bend County.', """
 Missing court while released on bond can lead to a warrant, bond forfeiture, and a new charge of bail jumping and failure to appear. The new charge is a Class A misdemeanor if the original case was a misdemeanor and a third-degree felony if it was a felony.
 
@@ -292,67 +293,51 @@ Perjury is making a false statement under oath with intent to deceive and knowle
 TP('statute-of-limitations', 'Statute of Limitations', 'Statute of limitations for criminal offenses in Texas.', """
 Most Texas misdemeanors must be charged within two years. Many felonies have a three-year limitation, while others have longer periods, and some, including murder and many sexual offenses against children, have none. The limitation period can be tolled in some circumstances, such as when the accused is absent from the state.
 """),
-TP('walk-through-arrests', 'Walk-Through Arrests', 'Arranging a walk-through or voluntary surrender in Houston and Fort Bend County.', """
+TP('warrants', 'Warrants', 'Arrest warrants in Harris and Fort Bend County: how to find out, clearing municipal, county and felony warrants, and arranging a walk-through surrender.', """
+Warrants can be issued after an investigation, a grand jury indictment, a missed court date, or a probation violation. Officers can make an arrest at any time, including during a traffic stop. If you think you have a warrant, call us before taking any other step. We can confirm the warrant and plan a surrender with bond in place.
+
+## Walk-Through Arrests (Voluntary Surrender)
 If a warrant has been issued, a lawyer can often arrange a voluntary surrender, sometimes called a walk-through, with bond arranged in advance. This reduces time in custody and avoids the embarrassment of an arrest at home or work.
-"""),
-TP('warrants', 'Warrants', 'Arrest warrants in Harris and Fort Bend County: how to find out and what to do.', """
-Warrants can be issued after an investigation, a grand jury indictment, a missed court date, or a probation violation. Officers can make an arrest at any time, including during a traffic stop.
 
-If you think you have a warrant, call us before taking any other step. We can confirm the warrant and plan a surrender with bond in place.
-""", hub=True, hub_label='Related Topics'),
-TP('warrants/clearing-warrants', 'Clearing Warrants', 'How to clear municipal, county and felony warrants in Houston and Fort Bend County.', """
-Municipal warrants for traffic tickets can often be cleared by resolving the underlying ticket. County and district court warrants usually require posting a bond or appearing before the court, which we can often arrange through a walk-through or a motion to reinstate bond.
-"""),
-
+## Clearing Municipal, County and Felony Warrants
+Municipal warrants for traffic tickets can often be cleared by resolving the underlying ticket. County and district court warrants usually require posting a bond or appearing before the court, which we can often arrange through a walk-through or a motion to reinstate bond. A missed court date can also bring a new charge; see [failure to appear and bail jumping](/texas-criminal-process/failure-to-appear/).
+""", h1='Arrest Warrants in Houston & Fort Bend County'),
 # ---------------- Misdemeanors / Felonies ----------------
-P('misdemeanors', 'Misdemeanors', 'Misdemeanor defense in Harris and Fort Bend County: Class A, B and C offenses and how to protect your record.', hub=True,
+P('misdemeanors', 'Misdemeanors', 'Misdemeanor defense in Harris and Fort Bend County: Class A, B and C offenses, jail and fine ranges, common examples, and how to protect your record.', hub=True,
   h1='Houston & Fort Bend Misdemeanor Lawyer', hub_label='Misdemeanor Classes', body="""
-Misdemeanors are less serious than felonies, but they can still bring jail time, fines, and a permanent record. In Harris County they are heard in the county criminal courts at law; in Fort Bend County, in the county courts at law in Richmond. Class C offenses are heard in justice and municipal courts.
+Misdemeanors are less serious than felonies, but they can still bring jail time, fines, and a permanent record. Texas has three classes: Class A (up to one year in county jail and a $4,000 fine), Class B (up to 180 days and a $2,000 fine), and Class C (a fine of up to $500 and no jail). In Harris County they are heard in the county criminal courts at law; in Fort Bend County, in the county courts at law in Richmond. Class C offenses are heard in justice and municipal courts.
+
+## Class A Misdemeanors
+Class A misdemeanors, the most serious misdemeanor class, carry up to one year in county jail and a fine of up to $4,000. Common examples include assault causing bodily injury, family violence assault, second DWI, DWI with a 0.15 or higher BAC, unlawful carrying of a weapon, and theft between $750 and $2,500. See the full [list of Class A misdemeanors](/practice-areas/texas-criminal-penalty-chart/#which-offenses-are-class-a-misdemeanors-in-texas).
+
+## Class B Misdemeanors
+Class B misdemeanors carry up to 180 days in county jail and a fine of up to $2,000. Examples include first DWI, possession of two ounces or less of marijuana, theft between $100 and $750, criminal trespass, and harassment. See the full [list of Class B misdemeanors](/practice-areas/texas-criminal-penalty-chart/#which-offenses-are-class-b-misdemeanors-in-texas).
+
+## Class C Misdemeanors
+Class C misdemeanors are punishable by a fine of up to $500 and no jail. They include public intoxication, minor in possession, assault by contact, and possession of drug paraphernalia. They still create criminal records, but deferred disposition often allows dismissal and expunction. See the full [list of Class C misdemeanors](/practice-areas/texas-criminal-penalty-chart/#which-offenses-are-class-c-misdemeanors-in-texas).
 
 Our [Texas Criminal Penalty Chart](/practice-areas/texas-criminal-penalty-chart/) lists the common offenses in each misdemeanor class.
 """, levels=[('Class C', 'C'), ('Class B', 'B'), ('Class A', 'A')]),
-MI('class-a-misdemeanor', 'Class A Misdemeanors', 'Class A misdemeanor charges in Texas: up to one year in jail and a $4,000 fine.', """
-Class A misdemeanors, the most serious misdemeanor class, carry up to one year in county jail and a fine of up to $4,000. Common examples include assault causing bodily injury, family violence assault, second DWI, DWI with a 0.15 or higher BAC, unlawful carrying of a weapon, and theft between $750 and $2,500.
-
-See the full [list of Class A misdemeanors](/practice-areas/texas-criminal-penalty-chart/#which-offenses-are-class-a-misdemeanors-in-texas) in our Texas Criminal Penalty Chart.
-""", [('Class A', 'A')]),
-MI('class-b-misdemeanor', 'Class B Misdemeanors', 'Class B misdemeanor charges in Texas: up to 180 days in jail and a $2,000 fine.', """
-Class B misdemeanors carry up to 180 days in county jail and a fine of up to $2,000. Examples include first DWI, possession of two ounces or less of marijuana, theft between $100 and $750, criminal trespass, and harassment.
-
-See the full [list of Class B misdemeanors](/practice-areas/texas-criminal-penalty-chart/#which-offenses-are-class-b-misdemeanors-in-texas) in our Texas Criminal Penalty Chart.
-""", [('Class B', 'B')]),
-MI('class-c-misdemeanor', 'Class C Misdemeanors', 'Class C misdemeanor tickets in Texas: fine-only offenses and keeping them off your record.', """
-Class C misdemeanors are punishable by a fine of up to $500 and no jail. They include public intoxication, minor in possession, assault by contact, and possession of drug paraphernalia. They still create criminal records, but deferred disposition often allows dismissal and expunction.
-
-See the full [list of Class C misdemeanors](/practice-areas/texas-criminal-penalty-chart/#which-offenses-are-class-c-misdemeanors-in-texas) in our Texas Criminal Penalty Chart.
-""", [('Class C', 'C')]),
-P('felonies', 'Felonies', 'Felony defense in Houston and Fort Bend County: state jail, third-, second-, first-degree and capital felonies.', hub=True,
+P('felonies', 'Felonies', 'Felony defense in Houston and Fort Bend County: state jail, third-, second-, first-degree and capital felonies, prison ranges and common examples.', hub=True,
   h1='Houston & Fort Bend Felony Defense Lawyer', hub_label='Felony Levels', body="""
-Felonies are punishable by confinement in a state jail or the Texas Department of Criminal Justice. They require a grand jury indictment and are heard in district court. A felony conviction carries lasting consequences, including loss of firearm rights and barriers to employment and housing.
+Felonies are punishable by confinement in a state jail or the Texas Department of Criminal Justice. Texas has five levels: state jail felonies (180 days to two years), third-degree (two to ten years), second-degree (two to twenty years), first-degree (five to ninety-nine years or life), and capital felonies. They require a grand jury indictment and are heard in district court. A felony conviction carries lasting consequences, including loss of firearm rights and barriers to employment and housing.
 
-Early representation, even before indictment, can influence how a case is charged. Our [Texas Criminal Penalty Chart](/practice-areas/texas-criminal-penalty-chart/) lists the common offenses at each felony level.
+Early representation, even before indictment, can influence how a case is charged.
+
+## State Jail Felonies
+State jail felonies carry 180 days to two years in a state jail facility. Judges and prosecutors can sometimes reduce them to Class A misdemeanors under Penal Code § 12.44. Examples include possession of less than a gram of a Penalty Group 1 drug, theft from $2,500 to $30,000, and burglary of a building. See the full [list of state jail felonies](/practice-areas/texas-criminal-penalty-chart/#which-offenses-are-state-jail-felonies-in-texas).
+
+## Third-Degree Felonies
+Third-degree felonies carry two to ten years in prison. Examples include third DWI, assault by impeding breath against a family member, stalking, possession of a firearm by a felon, and intoxication assault. See the full [list of third degree felonies](/practice-areas/texas-criminal-penalty-chart/#which-offenses-are-third-degree-felonies-in-texas).
+
+## Second-Degree Felonies
+Second-degree felonies carry two to twenty years in prison. Examples include aggravated assault, robbery, burglary of a habitation, sexual assault, and intoxication manslaughter. See the full [list of second degree felonies](/practice-areas/texas-criminal-penalty-chart/#which-offenses-are-second-degree-felonies-in-texas).
+
+## First-Degree Felonies
+First-degree felonies carry five to ninety-nine years or life in prison. Examples include murder, aggravated robbery, aggravated sexual assault, and possession of large quantities of controlled substances. See the full [list of first degree and capital felonies](/practice-areas/texas-criminal-penalty-chart/#which-offenses-are-first-degree-and-capital-felonies-in-texa).
+
+Our [Texas Criminal Penalty Chart](/practice-areas/texas-criminal-penalty-chart/) lists the common offenses at each felony level.
 """, levels=[('State jail felony', 'SJF'), ('Third degree', 'F3'), ('Second degree', 'F2'), ('First degree', 'F1'), ('Capital', 'CAP')]),
-FE('state-jail-felony', 'State Jail Felonies', 'State jail felonies in Texas: 180 days to two years and possible reduction to a misdemeanor.', """
-State jail felonies carry 180 days to two years in a state jail facility. Judges and prosecutors can sometimes reduce them to Class A misdemeanors under Penal Code § 12.44. Examples include possession of less than a gram of a Penalty Group 1 drug, theft from $2,500 to $30,000, and burglary of a building.
-
-See the full [list of state jail felonies](/practice-areas/texas-criminal-penalty-chart/#which-offenses-are-state-jail-felonies-in-texas) in our Texas Criminal Penalty Chart.
-""", [('State jail felony', 'SJF')]),
-FE('third-degree-felony', 'Third-Degree Felonies', 'Third-degree felony charges in Texas: two to ten years in prison.', """
-Third-degree felonies carry two to ten years in prison. Examples include third DWI, assault by impeding breath against a family member, stalking, possession of a firearm by a felon, and intoxication assault.
-
-See the full [list of third degree felonies](/practice-areas/texas-criminal-penalty-chart/#which-offenses-are-third-degree-felonies-in-texas) in our Texas Criminal Penalty Chart.
-""", [('Third-degree felony', 'F3')]),
-FE('second-degree-felony', 'Second-Degree Felonies', 'Second-degree felony charges in Texas: two to twenty years in prison.', """
-Second-degree felonies carry two to twenty years in prison. Examples include aggravated assault, robbery, burglary of a habitation, sexual assault, and intoxication manslaughter.
-
-See the full [list of second degree felonies](/practice-areas/texas-criminal-penalty-chart/#which-offenses-are-second-degree-felonies-in-texas) in our Texas Criminal Penalty Chart.
-""", [('Second-degree felony', 'F2')]),
-FE('first-degree-felony', 'First-Degree Felonies', 'First-degree felony charges in Texas: five to ninety-nine years or life.', """
-First-degree felonies carry five to ninety-nine years or life in prison. Examples include murder, aggravated robbery, aggravated sexual assault, and possession of large quantities of controlled substances.
-
-See the full [list of first degree and capital felonies](/practice-areas/texas-criminal-penalty-chart/#which-offenses-are-first-degree-and-capital-felonies-in-texa) in our Texas Criminal Penalty Chart.
-""", [('First-degree felony', 'F1')]),
-
 # ---------------- Singles ----------------
 P('probation-violations', 'Probation Violations', 'Probation violation and motion to revoke defense in Harris and Fort Bend County.', """
 When the State files a motion to revoke probation or adjudicate guilt, the judge decides the case without a jury, and the standard of proof is lower than at trial: a preponderance of the evidence. A warrant often issues, and bond may be limited.

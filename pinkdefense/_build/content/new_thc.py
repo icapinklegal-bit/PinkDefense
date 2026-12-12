@@ -51,7 +51,7 @@ Most first-time THC concentrate cases do not have to end in a felony conviction.
 3. **A reduction** to a misdemeanor, or a state jail felony punished as a Class A misdemeanor under Penal Code § 12.44.
 4. **Deferred adjudication**, which can later qualify for an [order of nondisclosure](/expunctions-record-sealing/order-of-nondisclosure/).
 
-Early representation matters because diversion slots and charging decisions are often made in the first weeks. See also [Possession of Marijuana](/marijuana-defense/possession-of-marijuana/), [Possession of Adderall](/drug-charges/possession-of-adderall/), and [State Jail Felony Drug Charges](/drug-charges/state-jail-felony-drug-charges/).
+Early representation matters because diversion slots and charging decisions are often made in the first weeks. See also [Possession of Marijuana](/marijuana-defense/possession-of-marijuana/), [Possession of Adderall](/drug-charges/possession-of-adderall/), and [State Jail Felony Drug Charges](/drug-charges/possession-of-a-controlled-substance/#under-a-gram-state-jail-felony-drug-charges).
 """, levels=PG2_FIXED,
   faq=[
   ('Is a THC vape a felony in Texas?', 'Usually, yes. A vape cartridge containing THC oil that is not legal hemp is a Penalty Group 2 concentrate. Less than one gram is a state jail felony, and the State counts the weight of the entire liquid.'),

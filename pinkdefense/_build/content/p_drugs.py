@@ -22,7 +22,13 @@ We defend possession of cocaine, methamphetamine, heroin, fentanyl, ecstasy, pre
 ## Programs That Can Protect Your Record
 Harris and Fort Bend Counties offer pretrial intervention and specialty drug courts for eligible clients. Successful completion can lead to dismissal and, in many cases, expunction. Early representation improves the chance of being accepted.
 """),
-S('texas-penalty-groups', 'Texas Drug Penalty Groups', 'How Texas drug penalty groups work: which drugs fall in Penalty Groups 1, 1-A, 1-B, 2, 2-A, 3 and 4.', """
+S('possession-of-a-controlled-substance', 'Possession of a Controlled Substance', 'Possession of a controlled substance in Houston and Fort Bend County: Texas penalty groups, weight tiers, under-a-gram state jail felonies and defenses.', """
+Possession of a controlled substance means knowingly exercising care, custody, control or management over a drug listed in [Chapter 481 of the Health and Safety Code](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=HS&Value=481). The punishment depends on the drug's penalty group and the aggregate weight, which includes any cutting agents. Possessing less than one gram of a Penalty Group 1 drug, such as cocaine or methamphetamine, is a state jail felony.
+
+## What Does the State Have to Prove?
+When drugs are found in a shared car or home, the State must show "affirmative links" connecting you to them, such as ownership, proximity, conduct, or statements. Presence alone is not enough. Knowing exactly which group the State alleges, and whether the lab confirmed it, is the first step in any drug defense.
+
+## What Are the Texas Drug Penalty Groups?
 Texas classifies controlled substances into penalty groups in Chapter 481 of the Health and Safety Code.
 
 - **Penalty Group 1:** cocaine, methamphetamine, heroin, oxycodone, hydrocodone and other opioids.
@@ -33,18 +39,13 @@ Texas classifies controlled substances into penalty groups in Chapter 481 of the
 - **Penalty Group 3:** benzodiazepines such as Xanax and Valium, and certain other prescription drugs.
 - **Penalty Group 4:** small amounts of certain opiates in compounds, such as some codeine cough syrups.
 
-Marijuana is treated separately by weight. Knowing exactly which group the State alleges, and whether the lab confirmed it, is the first step in any drug defense. For the possession and delivery weight tiers in every group, see the [drug penalty table](/practice-areas/texas-criminal-penalty-chart/#what-are-the-texas-drug-penalties-by-penalty-group-and-weigh) in our Texas Criminal Penalty Chart.
-"""),
-S('possession-of-a-controlled-substance', 'Possession of a Controlled Substance', 'Possession of a controlled substance charges in Houston and Fort Bend County: penalty groups, weights and defenses.', """
-Possession of a controlled substance means knowingly exercising care, custody, control or management over a drug listed in [Chapter 481 of the Health and Safety Code](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=HS&Value=481). When drugs are found in a shared car or home, the State must show "affirmative links" connecting you to them, such as ownership, proximity, conduct, or statements. Presence alone is not enough.
+Marijuana is treated separately by weight. The table below shows the ranges for Penalty Group 1, the most common group in Houston felony drug cases. For the possession and delivery weight tiers in every group, see the [drug penalty table](/practice-areas/texas-criminal-penalty-chart/#what-are-the-texas-drug-penalties-by-penalty-group-and-weigh) in our Texas Criminal Penalty Chart.
 
-The punishment depends on the penalty group and the aggregate weight, which includes any cutting agents. The table below shows the ranges for Penalty Group 1, the most common group in Houston felony drug cases.
-""", PG1),
-S('state-jail-felony-drug-charges', 'State Jail Felony Drug Charges', 'State jail felony drug possession in Texas: less than one gram, mandatory probation and diversion options.', """
-Possessing less than one gram of a Penalty Group 1 drug, such as cocaine or methamphetamine, is a state jail felony. These "under a gram" cases make up a large share of felony dockets in Harris County.
+## Under a Gram: State Jail Felony Drug Charges
+Possessing less than one gram of a Penalty Group 1 drug is a state jail felony. These "under a gram" cases make up a large share of felony dockets in Harris County.
 
 For many first-time defendants, Texas law requires that the sentence be probated rather than served in a state jail. Some cases can be reduced to a Class A misdemeanor under Penal Code § 12.44. Pretrial intervention and drug court may lead to dismissal. Lab weight and trace-amount issues are also important: very small residue may not support prosecution at all.
-""", [('Under 1 gram, Penalty Group 1', 'SJF'), ('If reduced under Penal Code § 12.44(a)', 'A')]),
+""", PG1 + [('Under 1 gram, if reduced under Penal Code § 12.44(a)', 'A')], h1='Houston Possession of a Controlled Substance Lawyer'),
 S('possession-of-cocaine', 'Possession of Cocaine', 'Cocaine possession charges in Houston and Fort Bend County: Penalty Group 1 weights, penalties and defenses.', """
 Cocaine, including crack cocaine, is a Penalty Group 1 controlled substance. Possession of less than a gram is a state jail felony; larger amounts quickly become second- or first-degree felonies.
 
@@ -111,27 +112,26 @@ Texas increases punishment for certain drug offenses committed within 1,000 feet
 
 The State must prove the location and distance with competent evidence, and the enhancement must be properly pleaded. We frequently find measurement and mapping errors.
 """),
-S('possession-with-intent-to-distribute', 'Possession With Intent to Deliver', 'Possession with intent to deliver charges in Harris and Fort Bend County: what the State must prove.', """
-Texas charges possession with intent to deliver under the same statute as manufacture and delivery, with higher penalties than simple possession. Prosecutors usually try to prove intent through quantity, packaging, scales, cash, or text messages rather than any observed sale.
+S('possession-with-intent-to-distribute', 'Intent to Deliver & Drug Trafficking', 'Possession with intent to deliver and drug trafficking charges in Houston: what the State must prove, state and federal exposure, and defenses.', """
+Texas charges possession with intent to deliver under the same statute as manufacture and delivery, with higher penalties than simple possession. Large-quantity trafficking cases may be charged in state court as manufacture or delivery, or federally under 21 U.S.C. § 841 with mandatory minimum sentences.
 
-Each of those factors has innocent explanations. We challenge the inference of intent and push to reduce the charge to simple possession, which can make a significant difference in exposure.
-""", [('Penalty Group 1, less than 1 gram', 'SJF'), ('Penalty Group 1, 1 to less than 4 grams', 'F2'), ('Penalty Group 1, 4 to less than 200 grams', 'F1'), ('Penalty Group 1, 200 to less than 400 grams', 'F1_10_100K'), ('Penalty Group 1, 400 grams or more', 'F1_15_250K')]),
-S('drug-trafficking', 'Drug Trafficking', 'Drug trafficking and delivery defense in Houston: state and federal charges along the I-10 and US-59 corridors.', """
-Houston's highways and port make it a focus of state and federal trafficking investigations. Large-quantity cases may be charged in state court as manufacture or delivery, or federally under 21 U.S.C. § 841 with mandatory minimum sentences.
+## How Prosecutors Try to Prove Intent to Deliver
+Prosecutors usually try to prove intent through quantity, packaging, scales, cash, or text messages rather than any observed sale. Each of those factors has innocent explanations. We challenge the inference of intent and push to reduce the charge to simple possession, which can make a significant difference in exposure.
 
-These investigations often rely on wiretaps, confidential informants, controlled buys and vehicle searches. We challenge the legality of each technique, the credibility of informants, and the government's proof of knowledge, and we evaluate federal safety-valve and cooperation issues where relevant. See [Federal Crimes](/federal-crimes/).
-"""),
-S('prescription-drug-fraud', 'Prescription Drug Fraud', 'Prescription fraud charges in Texas: forged prescriptions, doctor shopping and pharmacy cases.', """
-Obtaining a controlled substance by fraud, such as through a forged or altered prescription or misrepresentation to a doctor or pharmacy, is a felony in Texas. The level depends on the penalty group of the drug involved.
+## Drug Trafficking Investigations in Houston
+Houston's highways and port make it a focus of state and federal trafficking investigations. These investigations often rely on wiretaps, confidential informants, controlled buys and vehicle searches. We challenge the legality of each technique, the credibility of informants, and the government's proof of knowledge, and we evaluate federal safety-valve and cooperation issues where relevant. See [Federal Drug Conspiracy](/federal-crimes/federal-drug-conspiracy/) and [Federal Crimes](/federal-crimes/).
+""", [('Penalty Group 1, less than 1 gram', 'SJF'), ('Penalty Group 1, 1 to less than 4 grams', 'F2'), ('Penalty Group 1, 4 to less than 200 grams', 'F1'), ('Penalty Group 1, 200 to less than 400 grams', 'F1_10_100K'), ('Penalty Group 1, 400 grams or more', 'F1_15_250K')], h1='Possession With Intent to Deliver & Drug Trafficking Lawyer'),
+S('prescription-drug-fraud', 'Prescription Fraud & Drug Diversion', 'Prescription drug fraud and diversion of controlled substances in Texas: forged prescriptions, doctor shopping, and healthcare professional cases.', """
+Obtaining a controlled substance by fraud, such as through a forged or altered prescription or misrepresentation to a doctor or pharmacy, is a felony in Texas. The level depends on the penalty group of the drug involved. Healthcare professionals can also be charged when controlled substances are diverted from lawful medical use.
 
+## Forged Prescriptions and Doctor Shopping
 These cases are document-heavy and often involve pharmacy records and surveillance video. We examine whether the State can prove you knew the prescription was invalid and whether identification is reliable.
-"""),
-S('diversion-of-controlled-substance', 'Diversion of Controlled Substances', 'Diversion of controlled substances by healthcare professionals in Texas: criminal and licensing exposure.', """
+
+## Diversion Cases Against Healthcare Professionals
 Physicians, nurses, pharmacists, and other registrants can be charged when controlled substances are diverted from lawful medical use. These cases often arise from audits, DEA or state board investigations, or pharmacy inventory discrepancies.
 
-Because licensing and criminal exposure overlap, we coordinate the defense with your professional obligations and engage with investigators early, before charges are filed when possible.
-"""),
-
+Because licensing and criminal exposure overlap, we coordinate the defense with your professional obligations and engage with investigators early, before charges are filed when possible. Providers facing billing or kickback investigations should also see [Healthcare Fraud](/healthcare-fraud/).
+""", h1='Prescription Drug Fraud & Diversion Lawyer'),
 P(M, 'Marijuana Defense', 'Houston and Fort Bend County marijuana defense lawyer: possession, THC vape and wax, distribution and cultivation charges.', hub=True, cat=M,
   h1='Houston & Fort Bend Marijuana Defense Lawyer', hub_label='Marijuana Topics', body="""
 Marijuana remains illegal in Texas outside of the limited Compassionate Use Program, but enforcement varies widely between counties. Harris County has offered a misdemeanor marijuana diversion program for years, while practices in Fort Bend County and surrounding areas have changed over time.
@@ -140,16 +140,17 @@ The 2019 legalization of hemp with low delta-9 THC has made marijuana prosecutio
 
 THC concentrates, including vape cartridges, wax, and edibles, are treated far more harshly than plant marijuana because they fall in Penalty Group 2. A single vape pen can be a felony, and since July 31, 2026, delta-8 products are controlled substances too. See [THC Vape & Concentrate Charges](/drug-charges/thc-vape-and-concentrate-charges/).
 """, levels=MJL),
-MJ('possession-of-marijuana', 'Possession of Marijuana', 'Marijuana possession charges in Harris and Fort Bend County: penalties, diversion and defenses.', """
+MJ('possession-of-marijuana', 'Possession of Marijuana', 'Marijuana possession charges in Harris and Fort Bend County: penalties by weight, cite and release, diversion, hemp lab issues and defenses.', """
 Possession of two ounces or less of marijuana is a Class B misdemeanor in Texas, but the penalties grow with weight. Usable marijuana is weighed, not stems or seeds where the lab properly separates them.
 
+## Marijuana Defenses That Work
 In Harris County, eligible people may be offered a diversion program that avoids a conviction. Even where diversion is not offered, we often obtain dismissals by challenging the search, the lab's ability to distinguish hemp, and whether the State can link the marijuana to you.
-""", MJL),
-MJ('cite-and-release', 'Cite and Release for Marijuana', 'Cite-and-release and marijuana diversion programs in Houston and Fort Bend County.', """
+
+## Cite and Release for Marijuana
 Texas law allows officers to issue a citation instead of making an arrest for certain misdemeanors, including possession of up to four ounces of marijuana, if the county has adopted a policy. A citation still requires you to appear in court and still results in a criminal charge.
 
 Harris County has used a pre-charge diversion approach for small marijuana cases, under which eligible people complete a class instead of being charged. Policies change, so we confirm current options in the county where your case is pending.
-"""),
+""", MJL),
 MJ('marijuana-distribution', 'Marijuana Distribution', 'Delivery and distribution of marijuana charges in Texas: penalties and defenses.', """
 Delivery of marijuana ranges from a Class B misdemeanor for giving away a quarter ounce or less to a first-degree felony for large quantities. Offering to sell also counts as delivery under Texas law.
 

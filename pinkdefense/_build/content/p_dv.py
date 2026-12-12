@@ -39,45 +39,27 @@ Violating a protective order or family violence bond condition, such as communic
 
 Contact initiated by the protected person is still a violation for the restrained person, which surprises many clients. If you have questions about what your order allows, ask us before acting.
 """, [('Violation', 'A'), ('Post-conviction order, or while possessing a deadly weapon (since Sept. 1, 2025)', 'SJF'), ('Two prior convictions, or involving assault or stalking', 'F3')]),
-S('dismissing-a-family-violence-charge', 'Dismissing a Family Violence Charge', 'How family violence charges get dismissed in Houston, even when the complaining witness wants to drop charges.', """
-Only the prosecutor can dismiss a criminal case. A complaining witness cannot "drop the charges," although their wishes and an affidavit of non-prosecution are often considered. In Harris and Fort Bend Counties, prosecutors may try to proceed using 911 recordings, body-camera video, photographs, and officer testimony.
-
-Many of those pieces of evidence are hearsay that can be excluded unless an exception applies, and the Confrontation Clause limits the use of testimonial statements when the witness does not testify. We build the case for dismissal through investigation, motions practice, and trial preparation.
-"""),
 S('defending-women-charged-with-domestic-violence', 'Women Charged With Domestic Violence', 'Defending women accused of family violence in Houston and Fort Bend County.', """
 Women are increasingly arrested in family violence incidents, sometimes when both parties had injuries or when they acted to defend themselves. Officers responding to a chaotic scene often make quick judgments about who was the primary aggressor.
 
 We examine the history of the relationship, prior incidents, defensive injuries, and self-defense. We also address the practical concerns many of our clients face, such as caregiving responsibilities, custody, and employment.
-"""),
-S('domestic-violence-faqs', 'Domestic Violence FAQ', 'Frequently asked questions about family violence charges in Harris and Fort Bend County.', """
-Here are answers to questions clients often ask after a family violence arrest in Houston, Sugar Land, Richmond or Katy.
-""", faq=[
-  ('Can my partner drop the charges?', 'No. Only the prosecutor can dismiss the case, although the complaining witness\'s wishes can influence the decision.'),
-  ('Can I go home after I bond out?', 'Not if an emergency protective order or bond condition prohibits it. We can ask the court to modify those conditions.'),
-  ('Will I lose my right to own guns?', 'A family violence conviction triggers a federal firearm prohibition, and Texas law separately restricts possession for five years after a misdemeanor family violence conviction.'),
-  ('Can a family violence case be sealed?', 'If the case is dismissed or you are acquitted, you may qualify for expunction. Deferred adjudication with a family violence finding generally cannot be sealed.'),
-  ('Should I talk to the police to explain my side?', 'Not without a lawyer. Statements made to explain can easily become evidence for the State.'),
-]),
-S('expunging-domestic-violence', 'Expunging a Domestic Violence Arrest', 'When a family violence arrest can be expunged in Texas.', """
-A family violence arrest can be expunged if the case was dismissed under qualifying conditions, no-billed by a grand jury, or ended in acquittal. A conviction cannot be expunged, and deferred adjudication involving family violence is excluded from nondisclosure.
-
-Because the options are limited after a plea, the decisions made while the case is pending matter enormously. See [Expunctions & Record Sealing](/expunctions-record-sealing/).
 """),
 S('child-abuse-and-injury-to-a-child', 'Injury to a Child', 'Injury to a child and child abuse charges in Houston and Fort Bend County: penalties and defenses.', """
 Injury to a child under Penal Code § 22.04 covers causing bodily injury, serious bodily injury, or serious mental deficiency to a child 14 or younger, by act or by omission. The offense level depends on the injury and the mental state, ranging from a state jail felony to a first-degree felony.
 
 These cases often involve medical opinions about how an injury occurred, and those opinions can be wrong. Accidental injuries, medical conditions, and reasonable discipline are possible defenses. CPS investigations usually run alongside the criminal case, and we coordinate both.
 """, [('Bodily injury, reckless or negligent', 'SJF'), ('Bodily injury, intentional or knowing', 'F3'), ('Serious bodily injury, reckless', 'F2'), ('Serious bodily injury, intentional or knowing', 'F1')]),
-S('injury-to-elderly-or-disabled-individual', 'Injury to an Elderly or Disabled Person', 'Injury to an elderly or disabled individual charges in Texas.', """
-Section 22.04 also protects people 65 and older and people with disabilities. Charges often involve caregivers, family members, and healthcare workers, and they may be based on an omission, such as failing to provide care, as well as an act.
+S('injury-to-elderly-or-disabled-individual', 'Injury to an Elderly or Disabled Person', 'Injury to an elderly or disabled individual and elder neglect charges in Texas against family members and caregivers: legal duty, omission and defenses.', """
+Penal Code § 22.04 protects people 65 and older and people with disabilities from injury caused by an act or by an omission, such as failing to provide care. Charges often involve caregivers, family members, and healthcare workers, including elder neglect cases where a loved one is found in poor health or living conditions.
 
+## What the State Must Prove
 The State must prove the person had a legal duty to act and that the injury resulted from the conduct alleged. Medical records and care history are central to the defense.
-"""),
-S('elder-neglect', 'Elder Neglect', 'Elder neglect charges against family members and caregivers in Harris and Fort Bend County.', """
+
+## Elder Neglect Charges Against Family and Caregivers
 Neglect cases usually arise when an elderly person is found in poor health or living conditions. Prosecutors must show the accused had a legal duty, such as a statutory, contractual, or assumed caregiving responsibility, and failed to meet it in a way that caused injury.
 
 Many families are doing their best with limited resources and a loved one who refuses help. We gather medical, financial, and care records to show the full picture, and we coordinate with any Adult Protective Services investigation.
-"""),
+""", h1='Injury to an Elderly or Disabled Person & Elder Neglect'),
 S('abandoning-or-endangering-a-child', 'Abandoning or Endangering a Child', 'Child endangerment and abandonment charges in Texas: penalties and defenses.', """
 Endangering a child means intentionally, knowingly, recklessly, or with criminal negligence placing a child younger than 15 in imminent danger of death, bodily injury, or physical or mental impairment. It is generally a state jail felony. Abandonment is leaving a child under 15 in any place without reasonable and necessary care, and ranges from a state jail felony to a second-degree felony.
 

@@ -55,13 +55,13 @@ def table(rows, heads=('Offense', 'Statute', 'When it applies')):
 
 # ---------------------------------------------------------------- punishment ranges
 LEVEL_ROWS = [
-    ('Class C misdemeanor', 'misdemeanors/class-c-misdemeanor', 'Fine only, no jail', '$500', '12.23'),
-    ('Class B misdemeanor', 'misdemeanors/class-b-misdemeanor', 'Up to 180 days in county jail', '$2,000', '12.22'),
-    ('Class A misdemeanor', 'misdemeanors/class-a-misdemeanor', 'Up to 1 year in county jail', '$4,000', '12.21'),
-    ('State jail felony', 'felonies/state-jail-felony', '180 days to 2 years in a state jail', '$10,000', '12.35'),
-    ('Third degree felony', 'felonies/third-degree-felony', '2 to 10 years in prison', '$10,000', '12.34'),
-    ('Second degree felony', 'felonies/second-degree-felony', '2 to 20 years in prison', '$10,000', '12.33'),
-    ('First degree felony', 'felonies/first-degree-felony', '5 to 99 years or life in prison', '$10,000', '12.32'),
+    ('Class C misdemeanor', 'misdemeanors', 'Fine only, no jail', '$500', '12.23'),
+    ('Class B misdemeanor', 'misdemeanors', 'Up to 180 days in county jail', '$2,000', '12.22'),
+    ('Class A misdemeanor', 'misdemeanors', 'Up to 1 year in county jail', '$4,000', '12.21'),
+    ('State jail felony', 'felonies', '180 days to 2 years in a state jail', '$10,000', '12.35'),
+    ('Third degree felony', 'felonies', '2 to 10 years in prison', '$10,000', '12.34'),
+    ('Second degree felony', 'felonies', '2 to 20 years in prison', '$10,000', '12.33'),
+    ('First degree felony', 'felonies', '5 to 99 years or life in prison', '$10,000', '12.32'),
     ('Capital felony', 'felonies', 'Life without parole, or death if the State seeks it', 'None', '12.31'),
 ]
 C.FIGS['chart-levels'] = (
@@ -73,7 +73,7 @@ C.FIGS['chart-levels'] = (
 
 # ---------------------------------------------------------------- offenses by level
 CLASS_C = [
-    ('Assault by threat or offensive contact', 'violent-crimes/assault-by-contact', '22.01(a)(2), (3)', 'A threat of injury or an offensive touching, with no injury'),
+    ('Assault by threat or offensive contact', 'violent-crimes/assault-causing-bodily-injury', '22.01(a)(2), (3)', 'A threat of injury or an offensive touching, with no injury'),
     ('Criminal mischief', 'theft-property-crimes/criminal-mischief', '28.03', 'Damage under $100'),
     ('Disorderly conduct', 'violent-crimes/disorderly-conduct-deadly-conduct', '42.01', 'Most forms; Class B if a firearm is displayed or fired'),
     ('Gambling', None, '47.02', 'Betting on a game or contest'),
@@ -91,11 +91,11 @@ CLASS_B = [
     ('Striking an unattended vehicle', 'serious-traffic-offenses/accidents-involving-vehicles', 'TN:550.024', 'Damage of $200 or more'),
     ('Failure to identify', 'arrests/failure-to-identify', '38.02(b)', 'Giving a false name, address or birth date after an arrest or detention'),
     ('False report to a peace officer', None, '37.08', 'Base offense'),
-    ('Harassment', 'violent-crimes/cyberstalking', '42.07', 'First offense'),
+    ('Harassment', 'violent-crimes/stalking', '42.07', 'First offense'),
     ('Illegal entry from a foreign nation', None, '51.02', 'First offense'),
     ('Indecent exposure', 'sex-crimes/indecent-exposure', '21.08', 'First offense'),
     ('Interference with public duties', 'arrests/interference-with-public-duties', '38.15', 'Base offense'),
-    ('Obstruction of a highway or passageway', 'dwi-dui/obstruction-of-a-highway', '42.03', 'Base offense'),
+    ('Obstruction of a highway or passageway', 'dwi-dui/dwi-reduction-and-dismissal', '42.03', 'Base offense'),
     ('Possession of marijuana', 'marijuana-defense/possession-of-marijuana', 'HS:481.121', '2 ounces or less'),
     ('Prostitution', 'sex-crimes/prostitution', '43.02(c)', 'Selling, with no prior conviction'),
     ('Riot', None, '42.02', 'Base offense'),
@@ -116,7 +116,7 @@ CLASS_A = [
     ('Failure to identify as a fugitive', 'arrests/failure-to-identify', '38.02(d)(2)', 'False information given while a fugitive'),
     ('False alarm or report', 'student-defense/false-alarm-or-report', '42.06', 'Base offense'),
     ('False report to induce an emergency response ("swatting")', None, '42.0601', 'Base offense'),
-    ('Harassment', 'violent-crimes/cyberstalking', '42.07(c)', 'Prior conviction; online harassment of a minor meant to cause suicide or serious injury; or a utility worker or court employee victim'),
+    ('Harassment', 'violent-crimes/stalking', '42.07(c)', 'Prior conviction; online harassment of a minor meant to cause suicide or serious injury; or a utility worker or court employee victim'),
     ('Illegal reentry', None, '51.03', 'Base offense'),
     ('Indecent assault', 'sex-crimes/indecent-assault', '22.012', 'Base offense'),
     ('Indecent exposure', 'sex-crimes/indecent-exposure', '21.08', 'One prior conviction'),
@@ -128,13 +128,13 @@ CLASS_A = [
     ('Terroristic threat', 'violent-crimes/terroristic-threats', '22.07(c), (d)', 'Against a family member or public servant, or meant to interrupt use of a building or public place'),
     ('Theft', 'theft-property-crimes', '31.03(e)(3)', '$750 to under $2,500'),
     ('Unlawful carrying of a weapon', 'weapon-firearm-charges/unlawfully-carrying-a-weapon', '46.02(b)', 'Base offense, such as carrying while intoxicated; see the felony rows for people barred from having a firearm'),
-    ('Unlawful restraint', 'violent-crimes/unlawful-restraint', '20.02(c)', 'Base offense'),
+    ('Unlawful restraint', 'violent-crimes/kidnapping', '20.02(c)', 'Base offense'),
     ('Violation of a protective order or bond condition', 'domestic-family-violence/violation-of-protective-order', '25.07(g)', 'No more than one prior conviction'),
     ('Voyeurism', None, '21.17(b)', 'Base offense since September 1, 2025'),
 ]
 SJF = [
     ('Criminally negligent homicide', None, '19.05', 'Base offense'),
-    ('Unlawful restraint', 'violent-crimes/unlawful-restraint', '20.02(c)(1)', 'Child under 17'),
+    ('Unlawful restraint', 'violent-crimes/kidnapping', '20.02(c)(1)', 'Child under 17'),
     ('Indecent exposure', 'sex-crimes/indecent-exposure', '21.08', 'Two or more prior convictions'),
     ('Invasive visual recording', 'sex-crimes/invasive-visual-recording', '21.15', 'Base offense'),
     ('Voyeurism', None, '21.17(c)', 'Prior conviction, victim under 18, or on a college campus'),
@@ -175,7 +175,7 @@ SJF = [
 ]
 F3 = [
     ('Kidnapping', 'violent-crimes/kidnapping', '20.03', 'Base offense'),
-    ('Unlawful restraint', 'violent-crimes/unlawful-restraint', '20.02(c)(2)', 'Risk of serious bodily injury, a public servant victim, or by a person in custody'),
+    ('Unlawful restraint', 'violent-crimes/kidnapping', '20.02(c)(2)', 'Risk of serious bodily injury, a public servant victim, or by a person in custody'),
     ('Smuggling of persons', None, '20.05(b)', 'Base offense; 10 year minimum, or 5 years with cooperation or a close family relationship'),
     ('Indecency with a child by exposure', 'sex-crimes/indecency-with-a-child', '21.11(d)', 'Base offense'),
     ('Indecent exposure or public lewdness', 'sex-crimes/indecent-exposure', '21.08; 21.07', 'By a civilly committed sexually violent predator'),
@@ -215,15 +215,15 @@ F3 = [
     ('Online promotion of prostitution', None, '43.031', 'Base offense'),
     ('Unlawful possession of a firearm by a felon', 'weapon-firearm-charges/possession-of-a-weapon-by-a-felon', '46.04(a)', 'Base offense'),
     ('Unlawful carrying of a handgun by a prohibited person', 'weapon-firearm-charges/unlawfully-carrying-a-weapon', '46.02(e)(2)', 'Barred by a family violence conviction or protective order'),
-    ('Firearm on premises with 51 percent alcohol sales', 'weapon-firearm-charges/firearm-possession-at-a-bar-or-alcohol-establishment', '46.03(a)(7)', 'Base offense'),
-    ('DWI, third or more', 'dwi-dui/third-or-subsequent-dwi', '49.09(b)', 'Two prior intoxication convictions'),
+    ('Firearm on premises with 51 percent alcohol sales', 'weapon-firearm-charges/places-weapons-are-prohibited', '46.03(a)(7)', 'Base offense'),
+    ('DWI, third or more', 'dwi-dui/felony-dwi', '49.09(b)', 'Two prior intoxication convictions'),
     ('Intoxication assault', 'dwi-dui/intoxication-assault', '49.07', 'Base offense'),
 ]
 F2 = [
     ('Manslaughter', 'violent-crimes/manslaughter', '19.04', 'Base offense'),
     ('Murder under sudden passion', 'violent-crimes/murder', '19.02(d)', 'Found at punishment'),
     ('Aggravated kidnapping', 'violent-crimes/kidnapping', '20.04(d)', 'Victim voluntarily released in a safe place'),
-    ('Unlawful restraint', 'violent-crimes/unlawful-restraint', '20.02(c)(3)', 'Peace officer or judge victim'),
+    ('Unlawful restraint', 'violent-crimes/kidnapping', '20.02(c)(3)', 'Peace officer or judge victim'),
     ('Smuggling of persons', None, '20.05(b)(1)', 'Child, for profit, with a firearm, risk of serious injury or death, or fleeing police; 10 year minimum'),
     ('Continuous smuggling of persons', None, '20.06(e)', 'Base offense; 10 year minimum'),
     ('Trafficking of persons', None, '20A.02(b)', 'Base offense'),
@@ -293,7 +293,7 @@ F1 = [
     ('Intoxication manslaughter *', 'dwi-dui/dui-manslaughter', '49.09(b-2)', 'Death of a peace officer, judge, firefighter or EMS worker, two or more deaths, or a prior DWI-type conviction'),
     ('Sexual performance by a child', None, '43.25(c)', 'Child under 14'),
     ('Possession of child pornography', 'sex-crimes/child-pornography', '43.26', 'Two or more priors, 50 or more depictions, or depictions of the sexual assault of a child'),
-    ('Promotion of child pornography *', 'sex-crimes/promotion-of-child-pornography', '43.26(g)', 'Base offense under one of two 2025 versions'),
+    ('Promotion of child pornography *', 'sex-crimes/child-pornography', '43.26(g)', 'Base offense under one of two 2025 versions'),
     ('Promotion of prostitution involving a minor', 'sex-crimes/prostitution', '43.03(b)(2)', 'Base offense'),
     ('Aggravated promotion of prostitution', 'sex-crimes/prostitution', '43.04', 'Base offense'),
     ('Compelling prostitution', 'sex-crimes/prostitution', '43.05', 'Base offense'),
@@ -334,7 +334,7 @@ DRUGS = [
      tiers('Under 1 g: third degree', '1 g to under 4 g: second degree', '4 g to under 200 g: 10 to 99 years or life, fine up to $20,000',
            '200 g to under 400 g: 15 to 99 years or life, fine up to $200,000', '400 g or more: 20 to 99 years or life, fine up to $500,000',
            f'Delivery that causes a death: murder, {law("19.02")}(b)(4)')),
-    ('Penalty Group 1-A', 'drug-charges/texas-penalty-groups', '481.1021',
+    ('Penalty Group 1-A', 'drug-charges/possession-of-a-controlled-substance', '481.1021',
      'LSD, measured in abuse units',
      tiers('Under 20 units: state jail felony', '20 to under 80: third degree', '80 to under 4,000: second degree',
            '4,000 to under 8,000: first degree', '8,000 or more: 15 to 99 years or life, fine up to $250,000'),
@@ -357,7 +357,7 @@ DRUGS = [
            '400 g or more: 5 to 99 years or life, fine up to $50,000'),
      tiers('Under 28 g: state jail felony', '28 g to under 200 g: second degree', '200 g to under 400 g: first degree',
            '400 g or more: 10 to 99 years or life, fine up to $100,000')),
-    ('Penalty Group 4', 'drug-charges/texas-penalty-groups', '481.105',
+    ('Penalty Group 4', 'drug-charges/possession-of-a-controlled-substance', '481.105',
      'Low-dose codeine compounds, such as some cough syrups',
      tiers('Under 28 g: Class B', 'Higher tiers: same as Penalty Group 3'),
      tiers('Same tiers as Penalty Group 3')),
@@ -445,7 +445,7 @@ A first degree felony is punishable by 5 to 99 years or life in prison and a fin
 {{{{fig:chart-f1}}}}
 
 ## What Are the Texas Drug Penalties by Penalty Group and Weight?
-Texas drug penalties depend on the penalty group, the weight including any cutting agents, and whether the charge is possession or manufacture and delivery. The [Texas Drug Penalty Groups](/drug-charges/texas-penalty-groups/) page explains which drugs fall in each group.
+Texas drug penalties depend on the penalty group, the weight including any cutting agents, and whether the charge is possession or manufacture and delivery. Our [possession of a controlled substance](/drug-charges/possession-of-a-controlled-substance/#what-are-the-texas-drug-penalty-groups) page explains which drugs fall in each group.
 
 {{{{fig:chart-drugs}}}}
 

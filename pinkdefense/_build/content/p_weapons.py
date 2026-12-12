@@ -17,21 +17,22 @@ Unlawfully carrying a weapon under Penal Code § 46.02 still applies to people y
 
 People convicted of unlawful carrying before permitless carry took effect may qualify to have that record expunged. See [Expunging Unlawful Carrying](/expunctions-record-sealing/expunging-unlawful-carry-of-a-firearm/).
 """, [('Unlawful carrying', 'A'), ('Barred by a family violence conviction or protective order', 'F3'), ('Firearm at a 51 percent alcohol business (§ 46.03)', 'F3'), ('Barred by a felony conviction (5-year minimum)', 'F2')]),
-S('places-weapons-are-prohibited', 'Places Weapons Are Prohibited', 'Where guns are prohibited in Texas: schools, courts, polling places, airports and posted businesses.', """
-Penal Code §§ 46.03 and 46.035 list places where weapons are prohibited, including schools and school events, polling places on election day, courts and court offices, racetracks, secured areas of airports such as Bush Intercontinental and Hobby, and certain other locations. Many of these violations are third-degree felonies.
+S('places-weapons-are-prohibited', 'Places Weapons Are Prohibited', 'Where guns are prohibited in Texas: schools, courts, polling places, airports, bars and 51% establishments, and posted businesses.', """
+Penal Code §§ 46.03 and 46.035 list places where weapons are prohibited, including schools and school events, polling places on election day, courts and court offices, racetracks, secured areas of airports such as Bush Intercontinental and Hobby, and businesses that earn 51 percent or more of their income from on-site alcohol sales. Many of these violations are third-degree felonies. Airport checkpoint cases are common, and many can be resolved without a conviction.
 
-Private businesses can also prohibit carry through properly worded signs under §§ 30.06 and 30.07. Signs that do not meet the statutory requirements may not provide effective notice. Airport checkpoint cases are common, and many can be resolved without a conviction.
-""", [('Most prohibited-place violations', 'F3'), ('Trespass by license holder after proper notice', 'C')]),
+## Bars and 51% Establishments
+Carrying a handgun on premises that earn 51 percent or more of their income from on-site alcohol sales is a third-degree felony, whether or not the person has a License to Carry. Those businesses must post a red "51%" sign.
+
+Whether the business actually qualified, whether proper signage was displayed, and whether the person knew where they were are all legitimate defense issues. Carrying while intoxicated carries separate consequences.
+
+## Posted Private Businesses
+Private businesses can also prohibit carry through properly worded signs under §§ 30.06 and 30.07. Signs that do not meet the statutory requirements may not provide effective notice.
+""", [('Most prohibited-place violations', 'F3'), ('Carrying at a 51% establishment', 'F3'), ('Trespass by license holder after proper notice', 'C')], h1='Places Guns Are Prohibited in Texas'),
 S('possession-of-a-weapon-by-a-felon', 'Felon in Possession of a Firearm', 'Unlawful possession of a firearm by a felon: Texas and federal charges in Houston.', """
 Under Penal Code § 46.04, a person convicted of a felony cannot possess a firearm until five years after release from confinement or supervision, whichever is later, and after that only at their home. A violation is a third-degree felony. People convicted of misdemeanor family violence are prohibited for five years after supervision ends.
 
 Federal law, 18 U.S.C. § 922(g), imposes a separate and broader prohibition, and federal prosecutors in Houston frequently adopt these cases. We examine the prior conviction, the timing, knowledge of possession, and the legality of the search.
 """, [('Unlawful possession by a felon', 'F3')]),
-S('firearm-possession-at-a-bar-or-alcohol-establishment', 'Firearms at Bars & 51% Establishments', 'Carrying a gun in a bar or 51% establishment in Texas: felony penalties and defenses.', """
-Carrying a handgun on premises that earn 51 percent or more of their income from on-site alcohol sales is a third-degree felony, whether or not the person has a License to Carry. Those businesses must post a red "51%" sign.
-
-Whether the business actually qualified, whether proper signage was displayed, and whether the person knew where they were are all legitimate defense issues. Carrying while intoxicated carries separate consequences.
-""", [('Carrying at a 51% establishment', 'F3')]),
 S('deadly-conduct-with-a-firearm', 'Deadly Conduct With a Firearm', 'Deadly conduct with a firearm charges in Houston: pointing or discharging a gun.', """
 Pointing a firearm at someone, whether or not it is loaded, is presumed to be reckless deadly conduct, a Class A misdemeanor. Knowingly discharging a firearm at or in the direction of people, a house, a building, or a vehicle is a third-degree felony.
 
@@ -63,6 +64,8 @@ P(FED, 'Federal Crimes', 'Houston federal criminal defense lawyer: drug conspira
 Federal cases in Houston are prosecuted by the U.S. Attorney's Office for the Southern District of Texas and heard at the Bob Casey U.S. Courthouse downtown. Federal investigations by the FBI, DEA, ATF, HSI, IRS-CI, and the Postal Inspection Service are typically long and thorough, and by the time charges are filed, the government has built its case.
 
 Augustin T. Pink has obtained dismissals, jury acquittals, and sentence reductions in federal court over a career that began in 1992. We engage early, evaluate the discovery and the Sentencing Guidelines exposure, litigate suppression issues, and prepare every case for trial.
+
+Federal wire, mail, bank, securities and health care fraud cases are covered on our [White-Collar & Fraud](/white-collar-crimes/#federal-fraud-charges) and [Healthcare Fraud](/healthcare-fraud/) pages.
 """),
 FC('federal-investigations-target-letters', 'Federal Investigations & Target Letters', 'What to do if you receive a federal target letter, grand jury subpoena, or visit from federal agents in Houston.', """
 A target letter means federal prosecutors consider you a likely defendant. A grand jury subpoena or a visit from agents may mean you are a witness, a subject, or a target. In every case, it is time to speak with a lawyer before you speak with the government.
@@ -83,10 +86,5 @@ FC('federal-sentencing', 'Federal Sentencing', 'How federal sentencing works: th
 Federal sentences are calculated under the U.S. Sentencing Guidelines, which assign an offense level and criminal history category. The Guidelines are advisory, and judges must consider the factors in 18 U.S.C. § 3553(a), including the person's history and characteristics.
 
 Effective sentencing advocacy starts long before the hearing. We challenge Guideline enhancements, prepare a detailed mitigation presentation, and address objections to the presentence report. Our Affiliate has obtained significant federal sentence reductions.
-"""),
-FC('federal-fraud', 'Federal Fraud Charges', 'Federal fraud defense in Houston: wire, mail, bank, health care and securities fraud.', """
-Federal fraud charges include wire and mail fraud, bank and loan fraud, health care fraud, securities fraud, and conspiracy. Loss amount drives much of the Sentencing Guidelines calculation, so the government's loss figure is often the most important number in the case.
-
-See our [White-Collar & Fraud](/white-collar-crimes/) practice for more detail on these investigations.
 """),
 ]

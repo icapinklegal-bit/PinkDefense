@@ -54,12 +54,20 @@ Every case is different, but these are the issues we examine first.
 
 ## Outcomes Worth Fighting For
 The goal is the result that protects your record, your gun rights, and your job. Depending on the facts, that can be:
-1. **Dismissal** of the charge, which can open the door to [expunction](/domestic-family-violence/expunging-domestic-violence/).
+1. **Dismissal** of the charge, which can open the door to [expunction](/expunctions-record-sealing/).
 2. **A reduction** to an offense with no family violence finding, such as Class C assault by contact or disorderly conduct.
 3. **A pretrial intervention or diversion agreement**, when available, that ends in dismissal.
 4. **A not guilty verdict** at trial.
 
-What we work hardest to avoid is a quick plea that carries a family violence finding. Many people accept that kind of plea at their first setting to get out of jail or back home, without understanding that it can never be sealed. Learn more about [how family violence charges get dismissed](/domestic-family-violence/dismissing-a-family-violence-charge/).
+What we work hardest to avoid is a quick plea that carries a family violence finding. Many people accept that kind of plea at their first setting to get out of jail or back home, without understanding that it can never be sealed.
+
+## Can a Family Violence Charge Be Dismissed if the Accuser Wants to Drop It?
+Only the prosecutor can dismiss a criminal case. A complaining witness cannot "drop the charges," although their wishes and an affidavit of non-prosecution are often considered. In Harris and Fort Bend Counties, prosecutors may try to proceed using 911 recordings, body-camera video, photographs, and officer testimony.
+
+Many of those pieces of evidence are hearsay that can be excluded unless an exception applies, and the Confrontation Clause limits the use of testimonial statements when the witness does not testify. We build the case for dismissal through investigation, motions practice, and trial preparation.
+
+## Can a Family Violence Arrest Be Expunged or Sealed?
+A family violence arrest can be expunged if the case was dismissed under qualifying conditions, no-billed by a grand jury, or ended in acquittal. A conviction cannot be expunged, and deferred adjudication involving family violence is excluded from nondisclosure. Because the options are limited after a plea, the decisions made while the case is pending matter enormously. See [Expunctions & Record Sealing](/expunctions-record-sealing/).
 
 ## What to Do Right Now
 - Do not contact the accuser, directly or through friends, if a protective order or bond condition prohibits it.
@@ -74,5 +82,6 @@ What we work hardest to avoid is a quick plea that carries a family violence fin
   ('Can I go home after I bond out?', 'Not if an emergency protective order or bond condition bars it. We can ask the court to modify those conditions, and judges in Harris and Fort Bend County will sometimes allow a return home or limited contact.'),
   ('Is deferred adjudication a good deal for an AFV charge?', 'Often it is not. Deferred adjudication with a family violence finding still enhances future charges and can never be sealed by nondisclosure. A reduction or dismissal is usually worth fighting for first.'),
   ('Can an assault family violence charge be expunged?', 'Yes, if it is dismissed under qualifying conditions, no-billed by a grand jury, or ends in acquittal. It cannot be expunged after a conviction or deferred adjudication.'),
+  ('Should I talk to the police to explain my side?', 'Not without a lawyer. Statements made to explain can easily become evidence for the State.'),
   ('What if we were only dating?', 'Dating relationships count under Texas Family Code § 71.0021. The State still has to prove the relationship was a continuing romantic or intimate one, which is sometimes disputed.'),
 ])

@@ -18,21 +18,22 @@ Texas consolidates most property offenses into a single theft statute, Penal Cod
 
 Many first-time theft cases in Harris and Fort Bend Counties qualify for pretrial intervention, which can lead to dismissal and expunction. We also evaluate value, ownership, and intent defenses and, where appropriate, restitution-based resolutions.
 """, levels=THEFT),
-S('shoplifting', 'Shoplifting', 'Shoplifting charges at Houston-area stores and malls: penalties, civil demand letters and diversion.', """
-Shoplifting is charged as theft, and the value of the merchandise determines the level. Most cases involve items under $750, a Class B or Class C misdemeanor, but a theft conviction still has serious long-term consequences.
+S('shoplifting', 'Shoplifting & Self-Checkout Theft', 'Shoplifting and self-checkout theft charges at Houston-area stores: penalties by value, cite-and-release tickets, civil demand letters and diversion.', """
+Shoplifting is charged as theft under Penal Code § 31.03, and the value of the merchandise determines the level. Most cases involve items under $750, a Class B or Class C misdemeanor, but a theft conviction still has serious long-term consequences. Many first-time cases qualify for diversion or dismissal.
 
+## Shoplifting at Houston Stores and Malls
 Retailers at the Galleria, Memorial City, First Colony Mall and other locations often rely on loss-prevention video and staff testimony. Mistakes happen, especially with self-checkout lanes and items carried between departments. Retailers may also send a civil demand letter seeking money; that is separate from the criminal case. Diversion programs are often available for first-time cases.
-""", THEFT[:4]),
-S('self-checkout-theft', 'Self-Checkout Theft', 'Self-checkout theft accusations in Houston and Fort Bend County: intent and defenses.', """
+
+## Self-Checkout Theft Accusations
 Self-checkout lanes have produced a wave of theft accusations involving items that did not scan, were scanned at the wrong price, or were left in a cart. Theft requires intent to deprive the owner of property; an honest mistake with a scanner is not a crime.
 
 We obtain the transaction log, store video, and receipts to show what actually happened. Many of these cases are good candidates for dismissal.
-"""),
-S('cite-and-release-theft-tickets', 'Cite and Release for Theft', 'Theft citations instead of arrest in Texas: what a cite-and-release theft ticket means.', """
+
+## Cite and Release Theft Tickets
 For some low-level theft offenses, Texas law allows officers to issue a citation instead of making an arrest, depending on local policy. A citation is still a criminal charge, and failing to appear can lead to a warrant.
 
 Treat a theft citation as seriously as an arrest. We can often resolve these cases through dismissal or deferred disposition that keeps the record eligible for expunction.
-"""),
+""", THEFT[:4], h1='Houston Shoplifting & Self-Checkout Theft Lawyer'),
 S('burglary', 'Burglary', 'Burglary of a habitation, building and vehicle charges in Houston and Fort Bend County.', """
 Burglary is entering a building or habitation without consent with intent to commit a felony, theft, or assault, or committing one of those offenses after entering. Burglary of a vehicle is a separate offense.
 
@@ -51,11 +52,17 @@ Texas prosecutes receiving stolen property as theft. The State must prove you kn
 
 Pawn shop, online marketplace, and resale cases often turn on what the buyer was told and what they reasonably believed.
 """, THEFT[:5]),
-S('employee-theft', 'Employee Theft', 'Employee theft and internal theft accusations in Houston businesses.', """
+S('employee-theft', 'Employee Theft & Embezzlement', 'Employee theft and embezzlement charges in Houston: aggregated theft, fiduciary cases, workplace confrontations, forensic accounting and restitution.', """
+Texas prosecutes embezzlement and employee theft as theft or misapplication of fiduciary property, graded by the total amount. Because separate takings can be aggregated into one charge, small amounts over time can become a serious felony.
+
+## How Employee Theft Accusations Start
 Employers often discover alleged employee theft through audits, inventory shrinkage, or video. Some confront the employee and request a written statement before calling police. Do not sign anything without legal advice.
 
 Many workplace theft allegations are civil or contractual disputes over commissions, reimbursements, or authority. We push back on premature criminal referrals and, where appropriate, negotiate resolutions that avoid prosecution.
-"""),
+
+## Defending Embezzlement Charges
+We work with forensic accountants to test the State's calculations, identify authorized transactions, and evaluate restitution-based resolutions. Trustees, executors, agents and contractors accused of mishandling funds should also see [misapplication of fiduciary property](/theft-property-crimes/misapplication-of-fiduciary-property/).
+""", THEFT[3:], h1='Houston Employee Theft & Embezzlement Lawyer'),
 S('theft-by-check', 'Theft by Check', 'Theft by check and issuance of a bad check charges in Texas.', """
 Writing a check that bounces can lead to two different charges. Issuance of a bad check is a Class C misdemeanor. Theft by check, which requires proof that the check was used to obtain property with intent to deprive, is graded by value like other theft.
 
@@ -91,16 +98,11 @@ This offense involves deceiving someone into signing or executing a document tha
 
 Contract disputes are often recast as criminal deception. We examine what was represented, what the parties understood, and whether a civil remedy is the appropriate path.
 """),
-P(F, 'Fraud & Forgery', 'Fraud and forgery defense in Houston and Fort Bend County: embezzlement, insurance fraud, forgery and tampering charges.', hub=True, cat=D, hub_label='Fraud & Forgery Topics', body="""
+P(F, 'Fraud & Forgery', 'Fraud and forgery defense in Houston and Fort Bend County: forgery, insurance fraud, false statements, online impersonation and tampering charges.', hub=True, cat=D, hub_label='Fraud & Forgery Topics', body="""
 Fraud and forgery charges usually involve documents, financial records, and digital evidence, and they often follow months of investigation. Getting a lawyer involved before charges are filed can make the difference between a civil resolution and a criminal case.
 
 See also our [White-Collar & Fraud](/white-collar-crimes/) practice for investigations involving businesses, securities, and federal agencies.
 """),
-FF('embezzlement', 'Embezzlement', 'Embezzlement charges in Houston: theft by employees, officers and fiduciaries.', """
-Texas prosecutes embezzlement as theft or misapplication of fiduciary property, graded by the total amount. Because separate takings can be aggregated into one charge, small amounts over time can become a serious felony.
-
-We work with forensic accountants to test the State's calculations, identify authorized transactions, and evaluate restitution-based resolutions.
-""", THEFT[3:]),
 FF('forgery-of-a-financial-instrument', 'Forgery', 'Forgery of checks and financial instruments in Texas: penalties and defenses.', """
 Forgery is altering, making, completing, or passing a writing with intent to defraud or harm. Forging a check or other financial instrument is a state jail felony; forging government records or money is more serious.
 
@@ -138,7 +140,10 @@ White-collar cases are won with documents, preparation, and early strategy. Many
 
 Ishmael G. A. Pink brings a combined litigation and transactional background to these cases. Having advised startups and privately held companies on SaaS agreements, B2B disputes, and securities matters, he understands how businesses actually operate. That matters, because investigators often misread ordinary business conduct as something sinister.
 
-Medical providers facing Medicare, Medicaid or kickback investigations should see our [Healthcare Fraud](/healthcare-fraud/) page.
+Medical providers facing Medicare, Medicaid or kickback investigations should see our [Healthcare Fraud](/healthcare-fraud/) page. Employees accused of taking from an employer should see [Employee Theft & Embezzlement](/theft-property-crimes/employee-theft/).
+
+## Federal Fraud Charges
+Federal fraud charges include wire and mail fraud, bank and loan fraud, health care fraud, securities fraud, and conspiracy. Loss amount drives much of the Sentencing Guidelines calculation, so the government's loss figure is often the most important number in the case. Federal fraud cases in Houston are prosecuted in the Southern District of Texas. See [Federal Crimes](/federal-crimes/) and [Federal Sentencing](/federal-crimes/federal-sentencing/).
 
 ## How We Help
 - Respond to subpoenas, target letters, and agent contacts.

@@ -17,16 +17,17 @@ Sexual assault under Penal Code § 22.011 involves sexual contact or penetration
 
 Consent, identity, and credibility are the most common issues. We review the timeline of reports, text and social-media communications, SANE examination findings, DNA results, and witness accounts. Conviction requires registration as a sex offender.
 """, [('Sexual assault', 'F2'), ('Aggravated sexual assault', 'F1')]),
-S('sexual-assault-of-a-child', 'Sexual Assault of a Child', 'Sexual assault of a child charges in Texas: penalties, registration and defenses.', """
+S('sexual-assault-of-a-child', 'Sexual Assault of a Child', 'Sexual assault of a child and statutory rape charges in Texas: the age of consent, the close-in-age defense, penalties, registration and defenses.', """
 Sexual contact with a person under 17 is charged as sexual assault of a child, a second-degree felony, regardless of consent. If the child is under 14, the offense is aggravated sexual assault of a child, a first-degree felony. Under Penal Code § 22.021(f), as amended September 1, 2025, the minimum sentence is 25 years when the child is younger than 10, or younger than 14 when the offense involves an aggravating factor such as serious bodily injury, threats, a deadly weapon, or a drug.
 
-These cases often rest on a child's statements in a forensic interview at a children's advocacy center. Interview techniques, delayed outcry, outside influences, and inconsistent accounts are critical areas of investigation. We work with forensic psychologists and other experts when needed.
-""", [('Child under 17', 'F2'), ('Child under 14', 'F1'), ('Child under 10, or under 14 with an aggravating factor (25-year minimum)', 'F1')]),
-S('statutory-rape', 'Statutory Rape', 'Statutory rape in Texas: age of consent, the close-in-age defense and penalties.', """
+## Statutory Rape and the Age of Consent in Texas
 Texas does not use the term "statutory rape," but the age of consent is 17. Sexual activity with a person younger than 17 is prosecuted as sexual assault of a child even if the minor agreed.
 
 There is a limited close-in-age affirmative defense when the accused was no more than three years older, the minor was at least 14, and the accused was not a registered sex offender. Other restrictions apply. Many of these cases involve young people in relationships, and early intervention can make a significant difference.
-"""),
+
+## How These Cases Are Investigated
+These cases often rest on a child's statements in a forensic interview at a children's advocacy center. Interview techniques, delayed outcry, outside influences, and inconsistent accounts are critical areas of investigation. We work with forensic psychologists and other experts when needed.
+""", [('Child under 17', 'F2'), ('Child under 14', 'F1'), ('Child under 10, or under 14 with an aggravating factor (25-year minimum)', 'F1')], h1='Sexual Assault of a Child & Statutory Rape Defense'),
 S('indecency-with-a-child', 'Indecency With a Child', 'Indecency with a child by contact or exposure: Texas penalties and defenses.', """
 Indecency with a child involves sexual contact with, or exposure to, a child younger than 17. Indecency by contact is a second-degree felony; indecency by exposure is a third-degree felony. Both generally require sex-offender registration upon conviction or deferred adjudication.
 
@@ -52,16 +53,15 @@ Online solicitation of a minor under Penal Code § 33.021 involves communicating
 
 Many cases come from undercover sting operations in which an adult officer poses as a teenager. We analyze the full chat history, who initiated sexual topics, age representations, and whether law enforcement induced conduct the person was not otherwise disposed to commit.
 """),
-S('child-pornography', 'Child Pornography Possession', 'Possession of child sexual abuse material charges: state and federal defense in Houston.', """
-Possessing or accessing visual material depicting a child engaged in sexual conduct is a serious felony under Texas law, with higher ranges for larger amounts, very young children, and repeat offenses. Federal prosecutors also bring these cases, often with mandatory minimum sentences.
+S('child-pornography', 'Child Pornography Charges', 'Possession and promotion of child sexual abuse material: Texas and federal charges in Houston, digital forensics and defenses.', """
+Possessing or accessing visual material depicting a child engaged in sexual conduct is a serious felony under Texas law, with higher ranges for larger amounts, very young children, and repeat offenses. Promoting or distributing the material, or possessing it with intent to promote, is punished more severely than possession. Federal prosecutors also bring these cases, often with mandatory minimum sentences.
 
+## How These Investigations Begin
 These investigations typically begin with a cybertip or peer-to-peer monitoring and lead to a search warrant for devices. Key issues include who had access to the device, whether files were knowingly possessed, how files were downloaded, and the reliability of forensic tools. We work with independent digital forensic examiners.
-"""),
-S('promotion-of-child-pornography', 'Promotion of Child Pornography', 'Promotion and distribution charges involving child sexual abuse material in Texas.', """
-Promoting, distributing, or possessing with intent to promote such material is punished more severely than possession, and it is commonly alleged when files are found in shared folders on peer-to-peer networks.
 
-Automatic file sharing does not always prove knowing promotion. Forensic analysis of software settings and user activity is critical. These cases often have parallel federal exposure.
-"""),
+## Promotion and Distribution Charges
+Promotion is commonly alleged when files are found in shared folders on peer-to-peer networks. Automatic file sharing does not always prove knowing promotion. Forensic analysis of software settings and user activity is critical. These cases often have parallel federal exposure.
+""", h1='Child Pornography Possession & Promotion Defense'),
 S('invasive-visual-recording', 'Invasive Visual Recording', 'Invasive visual recording charges in Texas: state jail felony penalties and defenses.', """
 Invasive visual recording involves photographing or recording another person's intimate areas without consent, under circumstances where the person had a reasonable expectation of privacy, or recording in a bathroom or changing room. It is a state jail felony.
 

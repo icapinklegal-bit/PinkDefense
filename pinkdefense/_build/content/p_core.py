@@ -248,7 +248,7 @@ These official resources can help you look up laws, court records and agency inf
 - [The Texas Criminal Process](/texas-criminal-process/)
 - [Jail Release & Bond](/jail-release/)
 - [DWI Process](/dwi-dui/dwi-process/)
-- [Expunction vs. Nondisclosure](/expunctions-record-sealing/expunction-vs-nondisclosure/)
+- [Expunction vs. Nondisclosure](/expunctions-record-sealing/#expunction-vs-nondisclosure)
 """),
     P('other-practices', 'Other Divisions', 'Other Pink Law Enterprise divisions: PinkInjuryGroup.com for personal injury and PinkBusinessGroup.com for business, transactional and commercial matters.',
       kind='info', h1='Pink Law Enterprise Divisions', body="""
